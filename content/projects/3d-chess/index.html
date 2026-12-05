@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Chess · Hok Wai Chan</title>
+    <meta name="description" content="Chess on a board floating in space, against a computer opponent drawn as a pencil-sketch giant who moves the pieces by hand." />
+    <meta property="og:title" content="3D Chess · Hok Wai Chan" />
+    <meta property="og:description" content="Chess on a board floating in space, against a computer opponent drawn as a pencil-sketch giant who moves the pieces by hand." />
+    <meta property="og:image" content="https://github.com/hokwaichan.png" />
+    <meta name="theme-color" content="#0a0e13" />
+    <link rel="icon" href="https://github.com/hokwaichan.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="../../../styles/main.css" />
+    <script src="../../../js/theme.js"></script>
+  </head>
+  <body data-page="projects">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a href="../../../index.html" class="mark" aria-label="Hok Wai Chan, home">hwc<span>.dev</span></a>
+        <div class="nav-links" id="nav-links">
+          <a href="../../../index.html#experience" data-nav="experience">Experience</a>
+          <a href="../../../projects.html" data-nav="projects">Projects</a>
+          <a href="../../../papers.html" data-nav="papers">Research</a>
+          <a href="../../../life.html" data-nav="life">Life</a>
+          <a href="../../../index.html#contact">Contact</a>
+          <a href="../../../content/resume/Resume.pdf" target="_blank" class="only-mobile">Résumé</a>
+        </div>
+        <div class="nav-end">
+          <a href="../../../content/resume/Resume.pdf" class="btn btn-ghost btn-sm" target="_blank"><i class="fas fa-file-arrow-down"></i> Résumé</a>
+          <button class="theme-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"><i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i></button>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
+        </div>
+      </div>
+    </nav>
+
+    <header class="page-head">
+      <canvas class="net" aria-hidden="true"></canvas>
+      <div class="wrap" data-enter>
+        <a href="../../../projects.html" class="back"><i class="fas fa-arrow-left"></i> All projects</a>
+        <p class="eyebrow">Game · 3D</p>
+        <h1>3D Chess</h1>
+        <p class="lede">Chess on a board floating in space, against a computer opponent drawn as a pencil-sketch giant who moves the pieces by hand.</p>
+        <div class="facts"><div><span>When</span><b>Oct 2026</b></div><div><span>Type</span><b>Personal project</b></div><div><span>Stack</span><b>Three.js · chess.js · WebSockets</b></div></div>
+        <div class="detail-actions"><a class="btn btn-primary" href="https://hokwaichan.github.io/3D-Chess/" target="_blank" rel="noopener"><i class="fas fa-play"></i> Play now</a><a class="btn btn-ghost" href="https://github.com/hokwaichan/3D-Chess" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a></div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="detail">
+        <div class="wrap">
+          <nav class="toc" aria-label="On this page"><a href="#modes">Three ways to play</a><a href="#engine">The chess engine</a><a href="#scene">The scene</a></nav>
+          <article class="prose">
+          <figure class="shot reveal"><img src="images/cover.jpg" alt="3D chess board in space with the sketched giant opponent behind it" loading="lazy" /></figure>
+          <h2 id="modes" class="reveal"><span class="n">01</span>Three ways to play</h2>
+          <div class="reveal"><ul class="ticks"><li><b>Against the computer</b> on easy, medium or hard, as either side.</li><li><b>Two players</b> on one screen.</li><li><b>Online</b> with a friend, using a room code and a small Node.js WebSocket server.</li></ul></div>
+          <h2 id="engine" class="reveal"><span class="n">02</span>The chess engine</h2>
+          <div class="reveal"><p>The computer's search runs in a <b>Web Worker</b>, so the scene keeps animating while it thinks. Each level sets a search depth and a time limit, from depth 1 in half a second up to depth 4 in three seconds, with a quiescence search so it doesn't stop in the middle of a trade. On the easier levels it picks at random among moves close to the best one, so games don't repeat. chess.js checks the rules.</p></div>
+          <h2 id="scene" class="reveal"><span class="n">03</span>The scene</h2>
+          <div class="reveal"><p>Everything is generated when the page loads, with no image files: the stars and their tints, the nebula and the spiral galaxy. The opponent is built from simple shapes and drawn as a translucent pencil sketch, reaching over to move its own pieces.</p><p>Drag to orbit the board and scroll to zoom. Click a piece and its legal squares light up; click one to move.</p><figure class="shot reveal"><img src="images/game.jpg" alt="3D Chess: playing black against the computer, with the mode, difficulty and side menu at top left" loading="lazy" /></figure></div>
+          <a class="next" href="../mahjong-table/"><div><span>Next project</span><b>Mahjong Table</b></div><i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> Hok Wai Chan</span><a href="https://github.com/hokwaichan" target="_blank" rel="noopener">github.com/hokwaichan</a></div>
+    </footer>
+
+    <script src="../../../js/main.js"></script>
+  </body>
+</html>

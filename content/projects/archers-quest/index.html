@@ -3,185 +3,75 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Archer's Quest - Hok Wai Chan</title>
+    <title>Archer&#x27;s Quest · Hok Wai Chan</title>
+    <meta name="description" content="A skill-based archery game where the training grounds you choose decide how you fight the final boss." />
+    <meta property="og:title" content="Archer&#x27;s Quest · Hok Wai Chan" />
+    <meta property="og:description" content="A skill-based archery game where the training grounds you choose decide how you fight the final boss." />
+    <meta property="og:image" content="https://github.com/hokwaichan.png" />
+    <meta name="theme-color" content="#0a0e13" />
+    <link rel="icon" href="https://github.com/hokwaichan.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="../../../styles/main.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
-    <style>
-      .project-detail {
-        max-width: 1000px;
-        margin: 0 auto;
-        padding: 20px;
-        text-align: left;
-      }
-      .project-content {
-        text-align: left;
-      }
-      .project-content h2 {
-        text-align: center;
-        margin-bottom: 20px;
-      }
-      .project-content h3 {
-        color: #333;
-        margin-top: 20px;
-        font-size: 1.5em;
-      }
-      .project-content p {
-        line-height: 1.6;
-        margin-bottom: 15px;
-        color: #555;
-      }
-      .project-content ul {
-        margin-bottom: 20px;
-        padding-left: 20px;
-      }
-      .project-content li {
-        margin-bottom: 10px;
-        color: #555;
-      }
-      .project-content img {
-        border-radius: 8px;
-        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-      }
-    </style>
+    <script src="../../../js/theme.js"></script>
   </head>
-  <body>
-    <header class="header-container">
-      <nav>
-        <ul>
-          <li><a href="../../../index.html#about">About</a></li>
-          <li><a href="../../../projects.html">Projects</a></li>
-          <li><a href="../../../papers.html">Papers</a></li>
-          <li><a href="../../../index.html#experience">Experience</a></li>
-          <li>
-            <a href="../../../content/resume/Resume.pdf" target="_blank"
-              >Resume</a
-            >
-          </li>
-        </ul>
-      </nav>
-    </header>
+  <body data-page="projects">
+    <a class="skip" href="#main">Skip to content</a>
 
-    <main>
-      <div class="project-detail">
-        <a href="../../../projects.html" class="back-button">
-          <i class="fas fa-arrow-left"></i> Back to Projects
-        </a>
-
-        <h2>Archer's Quest</h2>
-        <p class="project-meta">
-          <span class="tag">Game Design</span>
-          <span class="tag">Unity</span>
-          <span class="tag">C#</span>
-        </p>
-
-        <div class="project-content">
-          <div class="project-images">
-            <img
-              src="images/shooting.png"
-              alt="Archer's Quest Shooting"
-              class="featured-image"
-            />
-          </div>
-
-          <h3>Project Overview</h3>
-          <p>
-            In Archer's Quest, players must strategically choose which skills to
-            pursue based on their gameplay style or the challenges they
-            anticipate facing with the final boss. Each player begins with a
-            basic bow and a set of arrows, setting the stage for an engaging
-            adventure.
-          </p>
-          <h3>Key Features</h3>
-          <div class="feature-list">
-            <div class="feature-item">
-              <div>
-                <h4>Catch the Capsule</h4>
-                <p>
-                  This field requires precision and timing to catch moving
-                  targets, challenging players to hone their reflexes.
-                </p>
-              </div>
-            </div>
-
-            <div class="feature-item">
-              <div>
-                <h4>Maze Runner</h4>
-                <p>
-                  Focuses on navigation and quick decision-making, as players
-                  navigate through complex mazes.
-                </p>
-              </div>
-            </div>
-
-            <div class="feature-item">
-              <div>
-                <h4>Shooting Arena</h4>
-                <p>
-                  Players refine their aiming and shooting skills in this field,
-                  preparing for the challenges ahead.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <h3>Skill Acquisition</h3>
-          <p>
-            Players are allowed to choose only two fields to enter, where they
-            gain skills or items that significantly influence their abilities in
-            the final battle. This strategic choice adds depth to the gameplay,
-            as players must consider which skills will best serve them against
-            the final boss.
-          </p>
-          <h3>Final Boss</h3>
-          <p>
-            The final boss presents a challenging encounter that requires a
-            combination of the skills learned throughout the game. This
-            climactic battle tests the player's strategic planning and
-            execution, making for an exciting conclusion to the quest.
-          </p>
-          <div class="project-images">
-            <img
-              src="images/combat.png"
-              alt="Archer's Quest Combat"
-              class="featured-image"
-            />
-          </div>
-          <h3>Feedback</h3>
-          <p>
-            Implementing six fields and a final boss field is too time-consuming
-            as each field is like a new game.
-          </p>
-          <p>
-            Aiming and shooting without a crosshair is very challenging and
-            needs a mouse.
-          </p>
-          <p>
-            Improvements are needed on teleports, as there are too many
-            accidents in teleporting between fields.
-          </p>
-
-          <div class="project-links" style="margin-top: 2rem">
-            <a
-              href="https://ics691e.github.io/project2.github.io/"
-              target="_blank"
-              class="button"
-            >
-              <i class="fas fa-globe"></i> View Website
-            </a>
-            <a
-              href="https://github.com/orgs/ics691E/repositories"
-              target="_blank"
-              class="button"
-            >
-              <i class="fab fa-github"></i> View Repository
-            </a>
-          </div>
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a href="../../../index.html" class="mark" aria-label="Hok Wai Chan, home">hwc<span>.dev</span></a>
+        <div class="nav-links" id="nav-links">
+          <a href="../../../index.html#experience" data-nav="experience">Experience</a>
+          <a href="../../../projects.html" data-nav="projects">Projects</a>
+          <a href="../../../papers.html" data-nav="papers">Research</a>
+          <a href="../../../life.html" data-nav="life">Life</a>
+          <a href="../../../index.html#contact">Contact</a>
+          <a href="../../../content/resume/Resume.pdf" target="_blank" class="only-mobile">Résumé</a>
+        </div>
+        <div class="nav-end">
+          <a href="../../../content/resume/Resume.pdf" class="btn btn-ghost btn-sm" target="_blank"><i class="fas fa-file-arrow-down"></i> Résumé</a>
+          <button class="theme-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"><i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i></button>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
         </div>
       </div>
+    </nav>
+
+    <header class="page-head">
+      <canvas class="net" aria-hidden="true"></canvas>
+      <div class="wrap" data-enter>
+        <a href="../../../projects.html" class="back"><i class="fas fa-arrow-left"></i> All projects</a>
+        <p class="eyebrow">Game · Unity</p>
+        <h1>Archer&#x27;s Quest</h1>
+        <p class="lede">A skill-based archery game where the training grounds you choose decide how you fight the final boss.</p>
+        <div class="facts"><div><span>Type</span><b>Game</b></div><div><span>Course</span><b>Video Game Design</b></div><div><span>Engine</span><b>Unity · C#</b></div></div>
+        <div class="detail-actions"><a class="btn btn-primary" href="https://ics691e.github.io/project2.github.io/" target="_blank" rel="noopener"><i class="fas fa-gamepad"></i> Play / project site</a><a class="btn btn-ghost" href="https://github.com/orgs/ics691E/repositories" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a></div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="detail">
+        <div class="wrap">
+          <nav class="toc" aria-label="On this page"><a href="#play">How it plays</a><a href="#boss">The boss</a><a href="#feedback">What playtesting taught us</a></nav>
+          <article class="prose">
+          <figure class="shot reveal"><img src="images/shooting.png" alt="Aiming a bow in Archer&#x27;s Quest" loading="lazy" /></figure>
+          <h2 id="play" class="reveal"><span class="n">01</span>How it plays</h2>
+          <div class="reveal"><p>You start with a basic bow and a quiver of arrows. Before the boss, you can visit only <b>two</b> of three training grounds, and each one gives you a different skill or item. Choose based on how you like to play, or on what you expect the boss to throw at you.</p><ul class="ticks"><li><b>Catch the Capsule:</b> timing and precision against moving targets.</li><li><b>Maze Runner:</b> navigation and quick decisions.</li><li><b>Shooting Arena:</b> aiming and shooting practice.</li></ul><p>A hub arena links the grounds: step on a coloured pad to teleport to one.</p><div class="shots wide"><figure class="shot reveal"><img src="images/arena.jpg" alt="Archer&#x27;s Quest hub: the archer in a stone arena with coloured teleport pads" loading="lazy" /></figure><figure class="shot reveal"><img src="images/archer.jpg" alt="Archer&#x27;s Quest: the hooded archer character facing the camera" loading="lazy" /></figure></div></div>
+          <h2 id="boss" class="reveal"><span class="n">02</span>The boss</h2>
+          <div class="reveal"><p>The final fight tests everything you picked up along the way. Two players with different choices face the same boss in different ways.</p><figure class="shot reveal"><img src="images/combat.png" alt="Fighting the final boss in Archer&#x27;s Quest" loading="lazy" /></figure></div>
+          <h2 id="feedback" class="reveal"><span class="n">03</span>What playtesting taught us</h2>
+          <div class="reveal"><ul class="ticks"><li>Six fields plus a boss field was too much to build: each field is really its own small game.</li><li>Aiming without a crosshair is very hard, and really needs a mouse.</li><li>Teleporting between fields caused too many accidents and needed work.</li></ul></div>
+          <a class="next" href="../mintmark/"><div><span>Next project</span><b>Mintmark</b></div><i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </section>
     </main>
+
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> Hok Wai Chan</span><a href="https://github.com/hokwaichan" target="_blank" rel="noopener">github.com/hokwaichan</a></div>
+    </footer>
 
     <script src="../../../js/main.js"></script>
   </body>

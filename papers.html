@@ -3,181 +3,139 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hok Wai Chan - Research Papers</title>
+    <title>Research · Hok Wai Chan</title>
+    <meta name="description" content="Research by Hok Wai Chan: an ICCV 2025 workshop paper on distortion simulation for autonomous driving, plus work on Mars terrain segmentation, document retrieval and notebook testing." />
+    <meta property="og:title" content="Research · Hok Wai Chan" />
+    <meta property="og:image" content="https://github.com/hokwaichan.png" />
+    <meta name="theme-color" content="#0a0e13" />
+    <link rel="icon" href="https://github.com/hokwaichan.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="styles/main.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
-    <style>
-      h2 {
-        font-size: 2.5em;
-        margin-bottom: 20px;
-      }
-    </style>
+    <script src="js/theme.js"></script>
   </head>
-  <body>
-    <header class="header-container">
-      <nav>
-        <ul>
-          <li><a href="index.html#about">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="papers.html">Papers</a></li>
-          <li>
-            <a href="content/resume/Resume.pdf" target="_blank">Resume</a>
-          </li>
-        </ul>
-      </nav>
+  <body data-page="papers">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a href="index.html" class="mark" aria-label="Hok Wai Chan, home">hwc<span>.dev</span></a>
+        <div class="nav-links" id="nav-links">
+          <a href="index.html#experience" data-nav="experience">Experience</a>
+          <a href="projects.html" data-nav="projects">Projects</a>
+          <a href="papers.html" data-nav="papers">Research</a>
+          <a href="life.html" data-nav="life">Life</a>
+          <a href="index.html#contact">Contact</a>
+          <a href="content/resume/Resume.pdf" target="_blank" class="only-mobile">Résumé</a>
+        </div>
+        <div class="nav-end">
+          <a href="content/resume/Resume.pdf" class="btn btn-ghost btn-sm" target="_blank"><i class="fas fa-file-arrow-down"></i> Résumé</a>
+          <button class="theme-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"><i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i></button>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
+        </div>
+      </div>
+    </nav>
+
+    <header class="page-head">
+      <canvas class="net" aria-hidden="true"></canvas>
+      <div class="wrap" data-enter>
+        <p class="eyebrow">~/research</p>
+        <h1>Papers &amp; <span class="grad">experiments</span></h1>
+        <p class="lede">Computer vision for places that get left out of datasets, plus a few questions about search and software quality. Each entry has a one-line summary; open the abstract for the detail.</p>
+      </div>
     </header>
 
-    <main>
-      <section id="papers" class="papers-section">
-        <h2>Research Papers</h2>
-        <div class="papers-grid animate-on-scroll">
-          <article class="paper-card">
-            <h3>Simulating Refractive Distortions and Weather-Induced Artifacts for
-Resource-Constrained Autonomous Perception</h3>
-            <p class="authors">
-              Moseli Mots'oehli, Feimei Chen, Hok Wai Chan, Itumeleng Tlali, Thulani Babeli, Kyungim Baek, Huaijin Chen
-            </p>
-            <p class="paper-meta">Research Paper</p>
-            <p class="publication-date">Published: July 2025</p>
-            <div class="paper-content">
-              <p class="abstract">
-                The lack of publicly available autonomous vehicle datasets from developing regions—particularly across diverse African road environments including urban, rural, and unpaved terrain—hampers progress in robust perception for low-resource settings. We introduce a procedural augmentation pipeline that enriches low-cost monocular dashcam footage with realistic refractive distortions and weather-induced artifacts tailored to these challenging African driving scenarios. Our refractive module simulates distortions from low-quality lenses and air turbulence, including lens distortion, Perlin noise, Thin-Plate Spline (TPS), and divergence-free (incompressible) warps. The weather module adds homogeneous fog, heterogeneous fog, and lens flare. To support autonomous perception research in underrepresented African contexts—without the need for costly data collection, labeling, or simulation—we release our distortion toolkit and augmented dataset splits along with the baseline restoration model.
-              </p>
-            </div>
-            <div class="tags">
-              <span class="tag">ICCV 2025 Workshop</span>
-              <span class="tag">CV4DC</span>
-              <span class="tag">Data Augmentation</span>
-              <span class="tag">Distortion Synthesis</span>
-              <span class="tag">Autonomous Driving</span>
-              <span class="tag">Low-Resource Environments</span>
-              <span class="tag">Monocular Dashcam</span>
-            </div>
-            <div class="paper-links">
-              <a
-                href="content/papers/Simulating Refractive Distortions and Weather-Induced Artifacts for.pdf"
-                class="button"
-                ><i class="fas fa-file-pdf"></i> Read Paper</a
-              >
-              <a href="https://arxiv.org/abs/2507.05536" class="button"
-                ><i class="fas fa-book-open"></i> Arxiv</a
-              >
+    <main id="main">
+      <section style="padding-top:20px">
+        <div class="wrap">
+
+          <article class="paper-full reveal" id="refractive-distortions">
+            <div class="side"><b>2025</b>July</div>
+            <div>
+              <span class="star">ICCV 2025 · CV4DC Workshop</span>
+              <h2 style="margin-top:.7rem">Simulating Refractive Distortions and Weather-Induced Artifacts for Resource-Constrained Autonomous Perception</h2>
+              <p class="authors">Moseli Mots'oehli, Feimei Chen, <b>Hok Wai Chan</b>, Itumeleng Tlali, Thulani Babeli, Kyungim Baek, Huaijin Chen</p>
+              <p class="tldr">Driving datasets rarely include African roads, so we made a toolkit that turns cheap dashcam footage into realistic training data with lens warps, fog and flare.</p>
+              <details>
+                <summary><i class="fas fa-chevron-right"></i> Abstract</summary>
+                <p>Few public autonomous-driving datasets come from developing regions, and almost none cover the mix of urban, rural and unpaved roads found across Africa. That holds back perception models built for low-cost vehicles there. We built a procedural augmentation pipeline for ordinary monocular dashcam footage. Its refractive module imitates cheap lenses and air turbulence with lens distortion, Perlin noise, thin-plate spline (TPS) and divergence-free warps. Its weather module adds even fog, patchy fog and lens flare. We released the toolkit, the augmented dataset splits and a baseline restoration model, so researchers can train for these conditions without paying for new data collection, labeling or simulation.</p>
+              </details>
+              <div class="chips"><span class="chip">Data augmentation</span><span class="chip">Distortion synthesis</span><span class="chip">Autonomous driving</span><span class="chip">Low-resource settings</span></div>
+              <div class="actions">
+                <a class="btn btn-primary btn-sm" href="https://arxiv.org/abs/2507.05536" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> arXiv</a>
+                <a class="btn btn-ghost btn-sm" href="content/papers/Simulating Refractive Distortions and Weather-Induced Artifacts for.pdf" target="_blank"><i class="fas fa-file-pdf"></i> PDF</a>
+              </div>
             </div>
           </article>
 
-          <article class="paper-card">
-            <h3>Unit Testing Practices in Jupyter Notebooks</h3>
-            <p class="authors">
-              Hok Wai Chan, Jingyi He, Jesse Abdul, Tevin Takata
-            </p>
-            <p class="paper-meta">Research Paper</p>
-            <p class="publication-date">Published: January 2024</p>
-            <div class="paper-content">
-              <p class="abstract">
-                An investigation into testing practices and methodologies for
-                Jupyter Notebooks, exploring ways to improve code quality and
-                reliability in data science workflows.
-              </p>
-            </div>
-            <div class="tags">
-              <span class="tag">Testing</span>
-              <span class="tag">Jupyter</span>
-              <span class="tag">Data Science</span>
-            </div>
-            <div class="paper-links">
-              <a
-                href="content/papers/Unit Testing Practices in Jupyter Notebooks.pdf"
-                class="button"
-                ><i class="fas fa-file-pdf"></i> Read Paper</a
-              >
-              <a href="https://github.com/notebook-unit-testing" class="button"
-                ><i class="fab fa-github"></i> Repo</a
-              >
+          <article class="paper-full reveal" id="document-retrieval">
+            <div class="side"><b>2025</b>May</div>
+            <div>
+              <span class="star">Information retrieval</span>
+              <h2 style="margin-top:.7rem">Document Retrieval: Sparse, Dense and Hybrid Methods</h2>
+              <p class="authors"><b>Hok Wai Chan</b></p>
+              <p class="tldr">Keyword search or embeddings? I tested BM25, Sentence-BERT with FAISS, and a mix of the two on MS MARCO to see which finds the right passage, and how fast.</p>
+              <details>
+                <summary><i class="fas fa-chevron-right"></i> Abstract</summary>
+                <p>This project compares three ways of finding relevant documents. Sparse retrieval (TF-IDF and BM25) matches keywords. Dense retrieval encodes queries and passages with Sentence-BERT and searches them with FAISS nearest-neighbor indexes. A hybrid combines both scores. I evaluated each on the MS MARCO dataset, measuring quality with Mean Reciprocal Rank (MRR) and cost with retrieval time, then looked at where each method wins, how it scales, and when combining them is worth it.</p>
+              </details>
+              <div class="chips"><span class="chip">BM25</span><span class="chip">Sentence-BERT</span><span class="chip">FAISS</span><span class="chip">MS MARCO</span></div>
+              <div class="actions">
+                <a class="btn btn-primary btn-sm" href="content/papers/Document Retrieval.pdf" target="_blank"><i class="fas fa-file-pdf"></i> PDF</a>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/hokwaichan/Document-Retrieval" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+              </div>
             </div>
           </article>
 
-          <article class="paper-card">
-            <h3>Semantic Segmentation for Mars Terrain Analysis</h3>
-            <p class="authors">Hok Wai Chan</p>
-            <p class="paper-meta">Research Project</p>
-            <p class="publication-date">Published: May 2024</p>
-            <div class="paper-content">
-              <p class="abstract">
-                A comprehensive deep learning pipeline for object classification
-                and camera alignment on Mars rover imagery. The project
-                implements advanced semantic segmentation models including
-                DeepLabv3, LRASPP, and SAM for cross-domain object detection.
-                Key contributions include the development of custom data
-                loaders, unified label systems, and extensive data cleaning and
-                augmentation pipelines. The work also incorporates SLAM
-                techniques for 3D reconstruction and utilizes Infinigen for
-                synthetic data generation to enhance model training.
-              </p>
-            </div>
-            <div class="tags">
-              <span class="tag">Deep Learning</span>
-              <span class="tag">Computer Vision</span>
-              <span class="tag">Semantic Segmentation</span>
-              <span class="tag">3D Reconstruction</span>
-              <span class="tag">SLAM</span>
-            </div>
-            <div class="paper-links">
-              <a
-                href="content/papers/Semantic Segmentation for Mars Terrain Analysis.pdf"
-                class="button"
-              >
-                <i class="fas fa-file-pdf"></i> Read Paper
-              </a>
-              <a
-                href="https://github.com/hokwaichan/Mars-DeepLabV3"
-                class="button"
-              >
-                <i class="fab fa-github"></i> Code
-              </a>
+          <article class="paper-full reveal" id="mars-segmentation">
+            <div class="side"><b>2024</b>May</div>
+            <div>
+              <span class="star">Computer vision</span>
+              <h2 style="margin-top:.7rem">Semantic Segmentation for Mars Terrain Analysis</h2>
+              <p class="authors"><b>Hok Wai Chan</b></p>
+              <p class="tldr">Teaching models to label rocks, sand and ridges in Mars rover images, then lining up the rover's cameras to rebuild the ground in 3D.</p>
+              <details>
+                <summary><i class="fas fa-chevron-right"></i> Abstract</summary>
+                <p>A deep learning pipeline for classifying terrain and aligning cameras on Mars rover imagery. I compared DeepLabV3, LRASPP and SAM for segmentation and cross-domain detection, wrote custom data loaders, unified the label sets across datasets, and cleaned and augmented the data before fine-tuning on Mars-specific images. The project also aligns the rover's top and bottom camera views, reconstructs scenes in 3D with COLMAP and SLAM techniques, and uses Infinigen to generate synthetic Mars-like training data.</p>
+              </details>
+              <div class="chips"><span class="chip">DeepLabV3</span><span class="chip">SAM</span><span class="chip">COLMAP</span><span class="chip">SLAM</span><span class="chip">Infinigen</span></div>
+              <div class="actions">
+                <a class="btn btn-primary btn-sm" href="content/papers/Semantic Segmentation for Mars Terrain Analysis.pdf" target="_blank"><i class="fas fa-file-pdf"></i> PDF</a>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/hokwaichan/Mars-DeepLabV3" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                <a class="btn btn-ghost btn-sm" href="content/projects/semantic-segmentation-for-mars-terrain-analysis/"><i class="fas fa-arrow-right"></i> Project page</a>
+              </div>
             </div>
           </article>
 
-          <article class="paper-card">
-            <h3>Document Retrieval</h3>
-            <p class="authors">Hok Wai Chan</p>
-            <p class="paper-meta">Research Project</p>
-            <p class="publication-date">Published: May 2025</p>
-            <div class="paper-content">
-              <p class="abstract">
-                This project explores document retrieval techniques by implementing and comparing sparse, dense, and hybrid methods. Using BM25, Sentence-BERT, and FAISS for retrieval, we evaluate their effectiveness on the MS MARCO dataset. Performance is measured using Mean Reciprocal Rank (MRR) and retrieval time. The project highlights the strengths and limitations of each approach and examines how combining sparse and dense methods can improve retrieval quality.
-              </p>
-            </div>
-            <div class="tags">
-              <span class="tag">Document Retrieval</span>
-              <span class="tag">Sparse Retrieval</span>
-              <span class="tag">Dense Retrieval</span>
-              <span class="tag">Hybrid Retrieval</span>
-              <span class="tag">BM25</span>
-              <span class="tag">Sentence-BERT</span>
-              <span class="tag">FAISS</span>
-            </div>
-            <div class="paper-links">
-              <a
-                href="content/papers/Document Retrieval.pdf"
-                class="button"
-              >
-                <i class="fas fa-file-pdf"></i> Read Paper
-              </a>
-              <a
-                href="https://github.com/hokwaichan/Document-Retrieval"
-                class="button"
-              >
-                <i class="fab fa-github"></i> Code
-              </a>
+          <article class="paper-full reveal" id="jupyter-testing">
+            <div class="side"><b>2024</b>January</div>
+            <div>
+              <span class="star">Software engineering · Team of 4</span>
+              <h2 style="margin-top:.7rem">Unit Testing Practices in Jupyter Notebooks</h2>
+              <p class="authors"><b>Hok Wai Chan</b>, Jingyi He, Jesse Abdul, Tevin Takata</p>
+              <p class="tldr">Do data scientists test their notebooks? We dug through a large public notebook corpus to find out how often, and with which tools.</p>
+              <details>
+                <summary><i class="fas fa-chevron-right"></i> Abstract</summary>
+                <p>We studied unit testing in Python Jupyter notebooks at scale, using a code corpus from earlier academic research. We set up and tuned a PostgreSQL schema, wrote views to filter the data, and removed duplicate notebooks by tracking file hashes. We then traced imports of the four main testing libraries (unittest, pytest, ipytest and doctest) and split notebooks into testable and non-testable groups, using both code structure and manual review.</p>
+              </details>
+              <div class="chips"><span class="chip">PostgreSQL</span><span class="chip">Python</span><span class="chip">Empirical study</span></div>
+              <div class="actions">
+                <a class="btn btn-primary btn-sm" href="content/papers/Unit Testing Practices in Jupyter Notebooks.pdf" target="_blank"><i class="fas fa-file-pdf"></i> PDF</a>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/notebook-unit-testing" target="_blank" rel="noopener"><i class="fab fa-github"></i> Repo</a>
+              </div>
             </div>
           </article>
 
         </div>
       </section>
     </main>
+
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> Hok Wai Chan</span><a href="https://github.com/hokwaichan" target="_blank" rel="noopener">github.com/hokwaichan</a></div>
+    </footer>
+
     <script src="js/main.js"></script>
   </body>
 </html>

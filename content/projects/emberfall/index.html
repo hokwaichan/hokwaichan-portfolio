@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emberfall · Hok Wai Chan</title>
+    <meta name="description" content="A top-down 16-bit fantasy RPG with sword and magic that runs in the browser, with accounts, cloud saves and a shared online world." />
+    <meta property="og:title" content="Emberfall · Hok Wai Chan" />
+    <meta property="og:description" content="A top-down 16-bit fantasy RPG with sword and magic that runs in the browser, with accounts, cloud saves and a shared online world." />
+    <meta property="og:image" content="https://github.com/hokwaichan.png" />
+    <meta name="theme-color" content="#0a0e13" />
+    <link rel="icon" href="https://github.com/hokwaichan.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="../../../styles/main.css" />
+    <script src="../../../js/theme.js"></script>
+  </head>
+  <body data-page="projects">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a href="../../../index.html" class="mark" aria-label="Hok Wai Chan, home">hwc<span>.dev</span></a>
+        <div class="nav-links" id="nav-links">
+          <a href="../../../index.html#experience" data-nav="experience">Experience</a>
+          <a href="../../../projects.html" data-nav="projects">Projects</a>
+          <a href="../../../papers.html" data-nav="papers">Research</a>
+          <a href="../../../life.html" data-nav="life">Life</a>
+          <a href="../../../index.html#contact">Contact</a>
+          <a href="../../../content/resume/Resume.pdf" target="_blank" class="only-mobile">Résumé</a>
+        </div>
+        <div class="nav-end">
+          <a href="../../../content/resume/Resume.pdf" class="btn btn-ghost btn-sm" target="_blank"><i class="fas fa-file-arrow-down"></i> Résumé</a>
+          <button class="theme-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"><i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i></button>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
+        </div>
+      </div>
+    </nav>
+
+    <header class="page-head">
+      <canvas class="net" aria-hidden="true"></canvas>
+      <div class="wrap" data-enter>
+        <a href="../../../projects.html" class="back"><i class="fas fa-arrow-left"></i> All projects</a>
+        <p class="eyebrow">Game · Pixel-art RPG</p>
+        <h1>Emberfall</h1>
+        <p class="lede">A top-down 16-bit fantasy RPG with sword and magic that runs in the browser, with accounts, cloud saves and a shared online world.</p>
+        <div class="facts"><div><span>When</span><b>Nov 2026</b></div><div><span>Type</span><b>Personal project</b></div><div><span>Stack</span><b>JavaScript · Canvas · Postgres</b></div></div>
+        
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="detail">
+        <div class="wrap">
+          <nav class="toc" aria-label="On this page"><a href="#world">The world</a><a href="#play">How it plays</a><a href="#online">Online and permadeath</a><a href="#art">One art style</a></nav>
+          <article class="prose">
+          <figure class="shot reveal"><img src="images/cover.jpg" alt="Emberfall: the hero beside a pond in the forest, with the map and quest log" loading="lazy" /></figure>
+          <h2 id="world" class="reveal"><span class="n">01</span>The world</h2>
+          <div class="reveal"><p>You start in Dawnhold, the Town of Beginnings: a round plaza with a clock tower, a palace, and a market street with eight stalls. Every house can be entered. The east road leads on to Riverbend and the wider world, with caves, forests and bosses along the way.</p></div>
+          <h2 id="play" class="reveal"><span class="n">02</span>How it plays</h2>
+          <div class="reveal"><ul class="ticks"><li>Attack, spin, sprint, dash, parry, four skills and a weapon swap. The same attack button mines rock and chops trees.</li><li>Gear, bag, stats, skills and crafting menus, plus food that heals or gives timed buffs.</li><li>Keyboard, gamepad, or handheld-style touch controls on phones, in portrait (game on top, like a DS) or landscape.</li></ul></div>
+          <h2 id="online" class="reveal"><span class="n">03</span>Online and permadeath</h2>
+          <div class="reveal"><p>Players have accounts and cloud saves, and share one world over WebSockets: positions, attacks and chat sync through Postgres. Death is permanent. A fallen hero's save is deleted and their name goes into the Hall of the Fallen.</p></div>
+          <h2 id="art" class="reveal"><span class="n">04</span>One art style</h2>
+          <div class="reveal"><p>All the art is in one 16-bit fantasy style, run through a Python art pipeline. A build script assembles the game into a single <code>index.html</code>, and the starting town is painted procedurally by its own script.</p><p>Each area started as a full-screen mockup that set the look before any code: towns, a waterfall valley, a dragon fight, the gear menu and the world map.</p><div class="shots wide"><figure class="shot reveal"><img src="images/town.jpg" alt="Emberfall art mockup: a town square with a fountain, market stalls and townsfolk" loading="lazy" /></figure><figure class="shot reveal"><img src="images/dragon.jpg" alt="Emberfall art mockup: the hero facing a red dragon breathing fire in a lava cave" loading="lazy" /></figure><figure class="shot reveal"><img src="images/knights.jpg" alt="Emberfall art mockup: a forest valley with a waterfall, a bridge and a mine entrance" loading="lazy" /></figure><figure class="shot reveal"><img src="images/menu.jpg" alt="Emberfall art mockup: the gear menu with equipment slots, stats and the bag" loading="lazy" /></figure><figure class="shot reveal"><img src="images/worldmap.jpg" alt="Emberfall art mockup: the world map with towns, a crypt and Dragon Peak" loading="lazy" /></figure><figure class="shot reveal"><img src="images/aetherhold.jpg" alt="Emberfall art mockup: Aetherhold, a walled town with a glowing well" loading="lazy" /></figure></div></div>
+          <a class="next" href="../3d-chess/"><div><span>Next project</span><b>3D Chess</b></div><i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> Hok Wai Chan</span><a href="https://github.com/hokwaichan" target="_blank" rel="noopener">github.com/hokwaichan</a></div>
+    </footer>
+
+    <script src="../../../js/main.js"></script>
+  </body>
+</html>

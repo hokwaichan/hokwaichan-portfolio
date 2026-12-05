@@ -3,138 +3,77 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Manoa Trade Your Stuff - Hok Wai Chan</title>
+    <title>Mānoa Trade Your Stuff · Hok Wai Chan</title>
+    <meta name="description" content="A marketplace where UH Mānoa students, faculty and staff can buy, sell and trade campus things." />
+    <meta property="og:title" content="Mānoa Trade Your Stuff · Hok Wai Chan" />
+    <meta property="og:description" content="A marketplace where UH Mānoa students, faculty and staff can buy, sell and trade campus things." />
+    <meta property="og:image" content="https://github.com/hokwaichan.png" />
+    <meta name="theme-color" content="#0a0e13" />
+    <link rel="icon" href="https://github.com/hokwaichan.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="../../../styles/main.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
+    <script src="../../../js/theme.js"></script>
   </head>
-  <body>
-    <header class="header-container">
-      <nav>
-        <ul>
-          <li><a href="../../../index.html#about">About</a></li>
-          <li><a href="../../../projects.html">Projects</a></li>
-          <li><a href="../../../papers.html">Papers</a></li>
-          <li>
-            <a href="../../../content/resume/Resume.pdf" target="_blank"
-              >Resume</a
-            >
-          </li>
-        </ul>
-      </nav>
-    </header>
+  <body data-page="projects">
+    <a class="skip" href="#main">Skip to content</a>
 
-    <main>
-      <div class="project-detail">
-        <a href="../../../projects.html" class="back-button">
-          <i class="fas fa-arrow-left"></i> Back to Projects
-        </a>
-
-        <h2>Manoa Trade Your Stuff</h2>
-        <p class="project-meta">
-          <span class="tag">Meteor</span>
-          <span class="tag">React</span>
-          <span class="tag">MongoDB</span>
-          <span class="tag">TestCafe</span>
-        </p>
-
-        <div class="project-content">
-          <h3>About the Project</h3>
-          <p>
-            Manoa Trade Your Stuff is a team project for ICS 314 that creates a
-            specialized marketplace for the University of Hawaii at Manoa
-            community. The platform facilitates the buying and selling of
-            campus-specific goods and services, making it easier for students,
-            faculty, and staff to trade items within the UHM community.
-          </p>
-
-          <h3>Key Features</h3>
-          <p>
-            The platform offers a comprehensive set of features designed to
-            create a seamless trading experience. Users can easily browse and
-            search through available items using our intuitive interface. The
-            system includes a robust user profile system that allows members to
-            manage their listings and personal information. Items are carefully
-            categorized for easy navigation, and the platform includes secure
-            listing creation and management tools. To maintain a safe trading
-            environment, we implemented a reporting system for inappropriate
-            content, and the entire interface is designed to be responsive
-            across all devices.
-          </p>
-
-          <h3>My Contributions</h3>
-          <p>
-            As a key member of the development team, I was responsible for
-            several critical components of the platform:
-          </p>
-          <p>
-            In the Profile Management System, I developed the Add Profile page
-            for new user registration, created the Edit Profile functionality
-            for user information updates, and implemented the Profile Page for
-            displaying user information. These features were essential for
-            creating a personalized experience for each user.
-          </p>
-          <p>
-            For the User Interface Optimization, I focused on enhancing the
-            overall user experience. I improved the Item List to make browsing
-            more efficient, reorganized the Categories Page for better
-            navigation, and optimized the Item List Page to ensure smooth
-            performance. These improvements made the platform more user-friendly
-            and accessible to the UHM community.
-          </p>
-
-          <h3>What I Learned</h3>
-          <p>
-            This project provided me with valuable experience in full-stack web
-            development and team collaboration. I gained hands-on experience
-            with modern web technologies, including full-stack development using
-            Meteor and React, database management with MongoDB, and automated
-            testing with TestCafe. The project also taught me important skills
-            in version control and merge conflict resolution, as well as website
-            deployment and server management.
-          </p>
-          <p>
-            Beyond technical skills, I developed crucial professional
-            competencies through this project. I learned effective team
-            collaboration and communication strategies, gained experience in
-            project planning and milestone management, and developed skills in
-            code review and quality assurance. The project also deepened my
-            understanding of user experience design principles, which has been
-            valuable in my subsequent work.
-          </p>
-
-          <h3>Project Impact</h3>
-          <p>
-            The platform successfully created a sustainable marketplace for the
-            UHM community, promoting the reuse and recycling of campus-specific
-            items. The project demonstrated the practical application of web
-            development skills in creating a real-world solution that benefits
-            the university community. By providing a dedicated platform for
-            campus trading, we helped reduce waste and foster a more sustainable
-            campus environment.
-          </p>
-
-          <div class="project-links" style="margin-top: 2rem">
-            <a
-              href="https://manoa-trade-your-stuff.github.io/"
-              target="_blank"
-              class="button"
-            >
-              <i class="fas fa-external-link-alt"></i> Visit Website
-            </a>
-            <a
-              href="https://github.com/manoa-trade-your-stuff"
-              target="_blank"
-              class="button"
-            >
-              <i class="fab fa-github"></i> View Code
-            </a>
-          </div>
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a href="../../../index.html" class="mark" aria-label="Hok Wai Chan, home">hwc<span>.dev</span></a>
+        <div class="nav-links" id="nav-links">
+          <a href="../../../index.html#experience" data-nav="experience">Experience</a>
+          <a href="../../../projects.html" data-nav="projects">Projects</a>
+          <a href="../../../papers.html" data-nav="papers">Research</a>
+          <a href="../../../life.html" data-nav="life">Life</a>
+          <a href="../../../index.html#contact">Contact</a>
+          <a href="../../../content/resume/Resume.pdf" target="_blank" class="only-mobile">Résumé</a>
+        </div>
+        <div class="nav-end">
+          <a href="../../../content/resume/Resume.pdf" class="btn btn-ghost btn-sm" target="_blank"><i class="fas fa-file-arrow-down"></i> Résumé</a>
+          <button class="theme-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"><i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i></button>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
         </div>
       </div>
+    </nav>
+
+    <header class="page-head">
+      <canvas class="net" aria-hidden="true"></canvas>
+      <div class="wrap" data-enter>
+        <a href="../../../projects.html" class="back"><i class="fas fa-arrow-left"></i> All projects</a>
+        <p class="eyebrow">Full stack · ICS 314</p>
+        <h1>Mānoa Trade Your Stuff</h1>
+        <p class="lede">A marketplace where UH Mānoa students, faculty and staff can buy, sell and trade campus things.</p>
+        <div class="facts"><div><span>Type</span><b>Team project</b></div><div><span>Course</span><b>ICS 314</b></div><div><span>Stack</span><b>Meteor · React · MongoDB · TestCafe</b></div></div>
+        <div class="detail-actions"><a class="btn btn-primary" href="https://manoa-trade-your-stuff.github.io/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Visit the site</a><a class="btn btn-ghost" href="https://github.com/manoa-trade-your-stuff" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a></div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="detail">
+        <div class="wrap">
+          <nav class="toc" aria-label="On this page"><a href="#about">About</a><a href="#features">Features</a><a href="#mine">My part</a><a href="#learned">What I learned</a></nav>
+          <article class="prose">
+          <div class="shot glyph reveal" aria-hidden="true" style="min-height:240px;font-size:1rem"><span class="big">⇄</span><span><span class="k">buy</span> · <span class="k">sell</span> · <span class="k">trade</span></span><span class="c">// for the UH Mānoa campus</span></div>
+          <h2 id="about" class="reveal"><span class="n">01</span>About</h2>
+          <div class="reveal"><p>Textbooks, dorm furniture, lab gear: a lot of what students need is already on campus. We built a marketplace just for the UH Mānoa community.</p></div>
+          <h2 id="features" class="reveal"><span class="n">02</span>Features</h2>
+          <div class="reveal"><ul class="ticks"><li>Browse and search listings, sorted into categories.</li><li>Create and manage your own listings.</li><li>User profiles.</li><li>Report inappropriate listings.</li><li>Works on phones as well as desktops.</li></ul><div class="shots wide"><figure class="shot reveal"><img src="images/landing.jpg" alt="Mānoa Trade Your Stuff homepage over a photo of the UH Mānoa campus" loading="lazy" /></figure><figure class="shot reveal"><img src="images/add-item.jpg" alt="Mānoa Trade Your Stuff Add Item form: name, quantity, price, condition, category, image and description" loading="lazy" /></figure></div></div>
+          <h2 id="mine" class="reveal"><span class="n">03</span>My part</h2>
+          <div class="reveal"><ul class="ticks"><li><b>Profiles:</b> built the Add Profile, Edit Profile and Profile pages.</li><li><b>Browsing:</b> improved the item list, reorganized the Categories page and made the item list page load faster.</li></ul></div>
+          <h2 id="learned" class="reveal"><span class="n">04</span>What I learned</h2>
+          <div class="reveal"><p>Meteor and React on the front end, MongoDB for data, TestCafe for automated tests, and deployment. Working in a team taught me to resolve merge conflicts calmly, plan around milestones, and review each other's code.</p></div>
+          <a class="next" href="../national-science-foundation-geopaths-impact/"><div><span>Next project</span><b>NSF Geopaths · GP-IMPACT</b></div><i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </section>
     </main>
+
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> Hok Wai Chan</span><a href="https://github.com/hokwaichan" target="_blank" rel="noopener">github.com/hokwaichan</a></div>
+    </footer>
 
     <script src="../../../js/main.js"></script>
   </body>

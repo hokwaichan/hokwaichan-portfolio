@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nihongo Nest · Hok Wai Chan</title>
+    <meta name="description" content="A cozy Japanese app for beginners: kana, 160+ words, 45 travel phrases and the first 40 kanji, in short lessons, games and flashcards." />
+    <meta property="og:title" content="Nihongo Nest · Hok Wai Chan" />
+    <meta property="og:description" content="A cozy Japanese app for beginners: kana, 160+ words, 45 travel phrases and the first 40 kanji, in short lessons, games and flashcards." />
+    <meta property="og:image" content="https://github.com/hokwaichan.png" />
+    <meta name="theme-color" content="#0a0e13" />
+    <link rel="icon" href="https://github.com/hokwaichan.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="../../../styles/main.css" />
+    <script src="../../../js/theme.js"></script>
+  </head>
+  <body data-page="projects">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a href="../../../index.html" class="mark" aria-label="Hok Wai Chan, home">hwc<span>.dev</span></a>
+        <div class="nav-links" id="nav-links">
+          <a href="../../../index.html#experience" data-nav="experience">Experience</a>
+          <a href="../../../projects.html" data-nav="projects">Projects</a>
+          <a href="../../../papers.html" data-nav="papers">Research</a>
+          <a href="../../../life.html" data-nav="life">Life</a>
+          <a href="../../../index.html#contact">Contact</a>
+          <a href="../../../content/resume/Resume.pdf" target="_blank" class="only-mobile">Résumé</a>
+        </div>
+        <div class="nav-end">
+          <a href="../../../content/resume/Resume.pdf" class="btn btn-ghost btn-sm" target="_blank"><i class="fas fa-file-arrow-down"></i> Résumé</a>
+          <button class="theme-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"><i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i></button>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
+        </div>
+      </div>
+    </nav>
+
+    <header class="page-head">
+      <canvas class="net" aria-hidden="true"></canvas>
+      <div class="wrap" data-enter>
+        <a href="../../../projects.html" class="back"><i class="fas fa-arrow-left"></i> All projects</a>
+        <p class="eyebrow">Learning app · Full stack</p>
+        <h1>Nihongo Nest</h1>
+        <p class="lede">A cozy Japanese app for beginners: kana, 160+ words, 45 travel phrases and the first 40 kanji, in short lessons, games and flashcards.</p>
+        <div class="facts"><div><span>When</span><b>Oct 2026</b></div><div><span>Type</span><b>Personal project</b></div><div><span>Stack</span><b>React · TypeScript · Supabase</b></div></div>
+        <div class="detail-actions"><a class="btn btn-primary" href="https://japanese-learning-pearl.vercel.app" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Try it</a></div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="detail">
+        <div class="wrap">
+          <nav class="toc" aria-label="On this page"><a href="#learn">Lessons and practice</a><a href="#start">First visit</a><a href="#accounts">Accounts and sync</a><a href="#stack">How it&#x27;s built</a></nav>
+          <article class="prose">
+          <figure class="shot reveal"><img src="images/cover.jpg" alt="Nihongo Nest sign-in screen with its bird mascot" loading="lazy" /></figure>
+          <h2 id="learn" class="reveal"><span class="n">01</span>Lessons and practice</h2>
+          <div class="reveal"><ul class="ticks"><li>A winding path of 8 units and 41 lessons, each going from intro cards to exercises to results.</li><li>Kana charts with audio, example words and a writing pad.</li><li>Practice games: a kana speed quiz, listening, vocabulary match, fill in the blank and a mistakes review.</li><li>Flip cards scheduled with an SM-2-style algorithm, and a searchable dictionary and phrasebook.</li><li>Every screen and explanation in English and 繁體中文.</li></ul><div class="shots phones"><figure class="shot reveal"><img src="images/home.jpg" alt="Nihongo Nest home: daily goal, continue learning, words due for review and the word of the day" loading="lazy" /></figure><figure class="shot reveal"><img src="images/learn.jpg" alt="Nihongo Nest Learn path: Unit 1, Hiragana, with the first lessons along a winding path" loading="lazy" /></figure><figure class="shot reveal"><img src="images/kana.jpg" alt="Nihongo Nest hiragana chart with romaji under each character" loading="lazy" /></figure><figure class="shot reveal"><img src="images/practice.jpg" alt="Nihongo Nest Practice: kana speed quiz, listening challenge and vocabulary match, each with easy, normal and hard" loading="lazy" /></figure><figure class="shot reveal"><img src="images/phrasebook.jpg" alt="Nihongo Nest phrasebook: greetings with furigana, English and audio" loading="lazy" /></figure><figure class="shot reveal"><img src="images/dictionary.jpg" alt="Nihongo Nest dictionary: 207 entries with filters for basics, numbers, food and travel" loading="lazy" /></figure></div></div>
+          <h2 id="start" class="reveal"><span class="n">02</span>First visit</h2>
+          <div class="reveal"><p>Piyo, the bird mascot, walks new learners through a short setup: the interface language, their name, why they're learning (travel, anime and games, work, or just for fun), a daily goal, and where to start (complete beginner, or already knowing some kana). The home screen then shows the streak, XP and daily-goal ring, the next lesson, words due for review and a word of the day. Badges, levels and an avatar live on the profile.</p></div>
+          <h2 id="accounts" class="reveal"><span class="n">03</span>Accounts and sync</h2>
+          <div class="reveal"><p>Sign-in uses Supabase Auth: Google, or email and password confirmed with a 6-digit code. Progress is stored in one Postgres row per user, so it follows you across devices.</p></div>
+          <h2 id="stack" class="reveal"><span class="n">04</span>How it&#x27;s built</h2>
+          <div class="reveal"><p>React and TypeScript on Vite, with Zustand for state and Tailwind CSS.</p></div>
+          <a class="next" href="../tradeschool/"><div><span>Next project</span><b>TradeSchool</b></div><i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> Hok Wai Chan</span><a href="https://github.com/hokwaichan" target="_blank" rel="noopener">github.com/hokwaichan</a></div>
+    </footer>
+
+    <script src="../../../js/main.js"></script>
+  </body>
+</html>

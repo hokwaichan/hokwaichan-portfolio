@@ -3,156 +3,77 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-      Semantic Segmentation for Mars Terrain Analysis - Hok Wai Chan
-    </title>
+    <title>Semantic Segmentation for Mars Terrain Analysis · Hok Wai Chan</title>
+    <meta name="description" content="A segmentation pipeline that teaches models to tell rock from sand on Mars, plus a 3D reconstruction of the terrain from rover images." />
+    <meta property="og:title" content="Semantic Segmentation for Mars Terrain Analysis · Hok Wai Chan" />
+    <meta property="og:description" content="A segmentation pipeline that teaches models to tell rock from sand on Mars, plus a 3D reconstruction of the terrain from rover images." />
+    <meta property="og:image" content="https://github.com/hokwaichan.png" />
+    <meta name="theme-color" content="#0a0e13" />
+    <link rel="icon" href="https://github.com/hokwaichan.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="../../../styles/main.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
+    <script src="../../../js/theme.js"></script>
   </head>
-  <body>
-    <header class="header-container">
-      <nav>
-        <ul>
-          <li><a href="../../../index.html#about">About</a></li>
-          <li><a href="../../../projects.html">Projects</a></li>
-          <li><a href="../../../papers.html">Papers</a></li>
-          <li>
-            <a href="../../../content/resume/Resume.pdf" target="_blank"
-              >Resume</a
-            >
-          </li>
-        </ul>
-      </nav>
-    </header>
+  <body data-page="projects">
+    <a class="skip" href="#main">Skip to content</a>
 
-    <main>
-      <div class="project-detail">
-        <a href="../../../projects.html" class="back-button">
-          <i class="fas fa-arrow-left"></i> Back to Projects
-        </a>
-
-        <h2>Semantic Segmentation for Mars Terrain Analysis</h2>
-        <p class="project-meta">
-          <span class="tag">Deep Learning</span>
-          <span class="tag">Computer Vision</span>
-          <span class="tag">Semantic Segmentation</span>
-          <span class="tag">3D Reconstruction</span>
-        </p>
-
-        <div class="project-content">
-          <div class="project-images">
-            <div class="image-container">
-              <h4>DeepLabV3 Model Performance on Mars Terrain</h4>
-              <img
-                src="images/model-example.png"
-                alt="Model Example"
-                class="featured-image"
-              />
-              <p class="image-caption">
-                Example of semantic segmentation results showing different
-                terrain classifications
-              </p>
-            </div>
-            <div class="image-container">
-              <h4>3D Reconstruction Using COLMAP</h4>
-              <img
-                src="images/colmap-example.png"
-                alt="COLMAP Example"
-                class="featured-image"
-              />
-              <p class="image-caption">
-                3D reconstruction of Mars terrain using COLMAP for enhanced
-                terrain analysis
-              </p>
-            </div>
-          </div>
-
-          <h3>About the Project</h3>
-          <p>
-            This research project focuses on developing advanced perception
-            systems for autonomous planetary exploration through semantic
-            segmentation of Mars terrain. The goal was to improve terrain
-            classification and analysis capabilities for Mars rovers using deep
-            learning techniques. By implementing state-of-the-art computer
-            vision models and 3D reconstruction techniques, we aimed to create a
-            robust system for analyzing and understanding Martian terrain
-            features.
-          </p>
-
-          <h3>What I Learned</h3>
-          <p>
-            Through this project, I gained extensive experience in computer
-            vision and deep learning applications. I developed a deep
-            understanding of semantic segmentation models and their practical
-            applications in analyzing complex terrain features. The project
-            provided hands-on experience with 3D reconstruction techniques using
-            COLMAP, allowing me to understand how to create detailed terrain
-            models from 2D images. I also learned about synthetic data
-            generation using Infinigen, which proved crucial for augmenting our
-            training dataset with realistic Mars-like terrains.
-          </p>
-          <p>
-            The implementation of DeepLabV3 gave me practical experience in
-            fine-tuning deep learning models for specific use cases. I learned
-            to handle challenges unique to planetary terrain analysis, such as
-            dealing with low contrast images and similar textures across
-            different surface elements. This project significantly enhanced my
-            understanding of how to apply computer vision techniques to
-            real-world problems in space exploration.
-          </p>
-
-          <h3>Tools & Technologies</h3>
-          <p>
-            The project utilized a comprehensive set of tools and technologies.
-            DeepLabV3 served as our primary model for semantic segmentation,
-            chosen for its effectiveness in handling complex visual tasks. We
-            implemented COLMAP for 3D reconstruction, which helped us better
-            understand terrain structures from 2D images. For data augmentation,
-            we used Infinigen, a procedural generator that created synthetic
-            training data with realistic Mars-like features.
-          </p>
-          <p>
-            The S5Mars dataset, containing 6,000 images with ground truth masks,
-            formed the foundation of our training data. We implemented the
-            project using Python as our primary programming language and PyTorch
-            as our deep learning framework. This combination of tools allowed us
-            to create a robust and efficient system for Mars terrain analysis.
-          </p>
-
-          <h3>Key Achievements</h3>
-          <p>
-            The project achieved several significant milestones. We successfully
-            implemented a semantic segmentation system that achieved 74%
-            validation accuracy on Mars terrain classification, a promising
-            result given the challenges of the task. The system demonstrated
-            robust performance in identifying various terrain features, from
-            rocks and sand to more complex elements like ridges and holes.
-          </p>
-          <p>
-            We successfully evaluated and compared multiple state-of-the-art
-            models, ultimately developing a comprehensive pipeline for Mars
-            terrain analysis. The system proved capable of handling complex
-            terrain features and provided valuable insights for future planetary
-            exploration missions. These achievements demonstrate the potential
-            of deep learning techniques in advancing autonomous planetary
-            exploration capabilities.
-          </p>
-
-          <div class="project-links" style="margin-top: 2rem">
-            <a
-              href="https://github.com/hokwaichan/Mars-DeepLabV3"
-              target="_blank"
-              class="button"
-            >
-              <i class="fab fa-github"></i> View Code
-            </a>
-          </div>
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a href="../../../index.html" class="mark" aria-label="Hok Wai Chan, home">hwc<span>.dev</span></a>
+        <div class="nav-links" id="nav-links">
+          <a href="../../../index.html#experience" data-nav="experience">Experience</a>
+          <a href="../../../projects.html" data-nav="projects">Projects</a>
+          <a href="../../../papers.html" data-nav="papers">Research</a>
+          <a href="../../../life.html" data-nav="life">Life</a>
+          <a href="../../../index.html#contact">Contact</a>
+          <a href="../../../content/resume/Resume.pdf" target="_blank" class="only-mobile">Résumé</a>
+        </div>
+        <div class="nav-end">
+          <a href="../../../content/resume/Resume.pdf" class="btn btn-ghost btn-sm" target="_blank"><i class="fas fa-file-arrow-down"></i> Résumé</a>
+          <button class="theme-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"><i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i></button>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
         </div>
       </div>
+    </nav>
+
+    <header class="page-head">
+      <canvas class="net" aria-hidden="true"></canvas>
+      <div class="wrap" data-enter>
+        <a href="../../../projects.html" class="back"><i class="fas fa-arrow-left"></i> All projects</a>
+        <p class="eyebrow">Computer vision · Research</p>
+        <h1>Mars terrain segmentation</h1>
+        <p class="lede">A segmentation pipeline that teaches models to tell rock from sand on Mars, plus a 3D reconstruction of the terrain from rover images.</p>
+        <div class="facts"><div><span>Type</span><b>Research project</b></div><div><span>When</span><b>May – Dec 2024</b></div><div><span>Role</span><b>Solo</b></div><div><span>Stack</span><b>PyTorch · DeepLabV3 · COLMAP</b></div></div>
+        <div class="detail-actions"><a class="btn btn-primary" href="https://github.com/hokwaichan/Mars-DeepLabV3" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a><a class="btn btn-ghost" href="../../../content/papers/Semantic Segmentation for Mars Terrain Analysis.pdf" target="_blank"><i class="fas fa-file-pdf"></i> Read the paper</a></div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="detail">
+        <div class="wrap">
+          <nav class="toc" aria-label="On this page"><a href="#why">Why it matters</a><a href="#built">What I built</a><a href="#results">Results</a><a href="#learned">What I learned</a></nav>
+          <article class="prose">
+          <figure class="shot reveal"><img src="images/model-example.png" alt="Segmentation masks over Mars rover images" loading="lazy" /></figure>
+          <h2 id="why" class="reveal"><span class="n">01</span>Why it matters</h2>
+          <div class="reveal"><p>A rover that drives itself has to know what is in front of it: solid rock, loose sand, a ridge, a hole. Mars images are hard for models trained on Earth photos. The contrast is low, and very different surfaces share the same texture.</p></div>
+          <h2 id="built" class="reveal"><span class="n">02</span>What I built</h2>
+          <div class="reveal"><ul class="ticks"><li>Fine-tuned <b>DeepLabV3</b> as the main model and compared it with <b>LRASPP</b> and <b>SAM</b>.</li><li>Trained on <b>S5Mars</b>, 6,000 rover images with ground-truth masks, using custom data loaders and one unified label set.</li><li>Cleaned and augmented the data, and added synthetic Mars-like scenes generated with <b>Infinigen</b>.</li><li>Aligned the rover's top and bottom camera views and rebuilt the terrain in 3D with <b>COLMAP</b> and SLAM techniques.</li><li>Tracked every training run in TensorBoard.</li></ul></div>
+          <h2 id="results" class="reveal"><span class="n">03</span>Results</h2>
+          <div class="reveal"><p class="callout"><b>74% validation accuracy</b> across Mars terrain classes, from rocks and sand to ridges and holes.</p><p>COLMAP turned sequences of flat rover photos into a 3D point cloud of the terrain, adding depth to what the segmentation masks show.</p><figure class="shot reveal"><img src="images/colmap-example.png" alt="3D reconstruction of Mars terrain made with COLMAP" loading="lazy" /></figure></div>
+          <h2 id="learned" class="reveal"><span class="n">04</span>What I learned</h2>
+          <div class="reveal"><p>Fine-tuning a large model for a narrow domain is mostly data work: loaders, label unification, cleaning and synthetic data. I also learned how 3D reconstruction recovers structure from ordinary 2D images, and how computer vision applies to planetary exploration.</p></div>
+          <a class="next" href="../distortion-generation-and-restoration/"><div><span>Next project</span><b>Distortion generation &amp; restoration</b></div><i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </section>
     </main>
+
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> Hok Wai Chan</span><a href="https://github.com/hokwaichan" target="_blank" rel="noopener">github.com/hokwaichan</a></div>
+    </footer>
 
     <script src="../../../js/main.js"></script>
   </body>

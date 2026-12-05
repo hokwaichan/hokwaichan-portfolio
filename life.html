@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Life · Hok Wai Chan</title>
+    <meta name="description" content="Hok Wai Chan outside of software: trips across nine countries in Europe and North America; Grade 8 violin, Performance Grade erhu and Grade 5 piano; school teams in Hong Kong for basketball, badminton and swimming; LCSD windsurfing courses and Kayak 3 Star; tennis and drawing." />
+    <meta property="og:title" content="Life · Hok Wai Chan" />
+    <meta property="og:image" content="https://github.com/hokwaichan.png" />
+    <meta name="theme-color" content="#0a0e13" />
+    <link rel="icon" href="https://github.com/hokwaichan.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="styles/main.css" />
+    <script src="js/theme.js"></script>
+  </head>
+  <body data-page="life">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a href="index.html" class="mark" aria-label="Hok Wai Chan, home">hwc<span>.dev</span></a>
+        <div class="nav-links" id="nav-links">
+          <a href="index.html#experience" data-nav="experience">Experience</a>
+          <a href="projects.html" data-nav="projects">Projects</a>
+          <a href="papers.html" data-nav="papers">Research</a>
+          <a href="life.html" data-nav="life">Life</a>
+          <a href="index.html#contact">Contact</a>
+          <a href="content/resume/Resume.pdf" target="_blank" class="only-mobile">Résumé</a>
+        </div>
+        <div class="nav-end">
+          <a href="content/resume/Resume.pdf" class="btn btn-ghost btn-sm" target="_blank"><i class="fas fa-file-arrow-down"></i> Résumé</a>
+          <button class="theme-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"><i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i></button>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
+        </div>
+      </div>
+    </nav>
+
+    <header class="page-head">
+      <canvas class="net" aria-hidden="true"></canvas>
+      <div class="wrap" data-enter>
+        <p class="eyebrow">~/life</p>
+        <h1>Life outside <span class="grad">code</span></h1>
+        <p class="lede">I love traveling. Away from the keyboard I also play music and sports, get out on the water and draw. Here are the trips, grades, teams and courses so far.</p>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="life" style="padding-top:20px">
+        <div class="wrap">
+
+          <nav class="life-jump" aria-label="Sections on this page">
+            <a href="#travel"><i class="fas fa-plane-departure" aria-hidden="true"></i>Travel</a>
+            <a href="#music"><i class="fas fa-music" aria-hidden="true"></i>Music</a>
+            <a href="#sports"><i class="fas fa-basketball" aria-hidden="true"></i>Sports</a>
+            <a href="#water"><i class="fas fa-water" aria-hidden="true"></i>On the water</a>
+            <a href="#art"><i class="fas fa-pencil" aria-hidden="true"></i>Art</a>
+          </nav>
+
+          <!-- ============================ TRAVEL ============================
+            HOW TO ADD A TRIP: copy one <li class="trip"> block. Each trip is a ticket (.tk): the trip
+            number, title, From/To (the first and last stop), the .tk-fields row and the route, where each
+            country is one .leg. A trip with no photos leaves out .tk-fly, the Photos field, the stub's
+            button, .tk-grid and .trip-more.
+            HOW TO ADD PHOTOS TO A TRIP: put two copies in content/life/travel/, NAME.jpg (1600px on the
+            long side) and NAME-sm.jpg (640px). Every photo goes, in date order, in the trip's
+            <details class="trip-more"> list:
+              <img src="content/life/travel/NAME-sm.jpg" data-full="content/life/travel/NAME.jpg" alt="What the photo shows" loading="lazy" decoding="async" />
+            (update the Photos field and "See all N photos"; the stub's button opens the list, its
+            aria-controls is the list's id, and hides the favourites while the list is open). The .tk-grid under the ticket shows 7 favourites in this
+            order: one "big", two small, two "wide", two small; class "alt" puts the big one on the right.
+            Photos open full size when clicked; arrows step through the whole trip in date order.
+          -->
+          <section class="cat life-cat" id="travel">
+            <div class="cat-head reveal"><h2>Travel</h2><span class="rule"></span><span class="cat-n">3 trips</span></div>
+            <p class="cat-intro reveal">I love traveling. Three trips so far, across Europe and North America.</p>
+
+            <div class="trip-stats reveal">
+              <div><b>3</b><span>trips</span></div>
+              <div><b>9</b><span>countries</span></div>
+              <div><b>33</b><span>stops</span></div>
+              <div><b>2</b><span>continents</span></div>
+            </div>
+
+            <ol class="trips">
+              <li class="trip reveal">
+                <div class="trip-when"><span class="trip-y">2017</span><span class="trip-m">October</span></div>
+                <div class="tk-wrap">
+                  <div class="tk">
+                    <div class="tk-main">
+                      <span class="kind">Trip 01</span>
+                      <h3>Europe</h3>
+                      <div class="tk-fly"><div class="tk-city"><small>From</small><strong>London</strong></div><div class="tk-path" aria-hidden="true"><i class="fas fa-plane"></i></div><div class="tk-city"><small>To</small><strong>Paris</strong></div></div>
+                      <div class="tk-fields"><div class="tk-f"><small>Date</small><b>Oct 2017</b></div><div class="tk-f"><small>Countries</small><b>7</b></div><div class="tk-f"><small>Stops</small><b>14</b></div><div class="tk-f"><small>Photos</small><b>34</b></div></div>
+                      <ol class="route" aria-label="Stops">
+                        <li class="leg"><span class="leg-c">United Kingdom</span><ul><li>London</li></ul></li>
+                        <li class="leg"><span class="leg-c">Italy</span><ul><li>Rome</li><li>Florence</li><li>Pisa</li><li>Venice</li><li>Milan</li></ul></li>
+                        <li class="leg"><span class="leg-c">Switzerland</span><ul><li>Lucerne</li></ul></li>
+                        <li class="leg"><span class="leg-c">Germany</span><ul><li>Heidelberg</li><li>Frankfurt</li><li>Cologne</li></ul></li>
+                        <li class="leg"><span class="leg-c">Netherlands</span><ul><li>Amsterdam</li></ul></li>
+                        <li class="leg"><span class="leg-c">Belgium</span><ul><li>Brussels</li><li>Bruges</li></ul></li>
+                        <li class="leg"><span class="leg-c">France</span><ul><li>Paris</li></ul></li>
+                      </ol>
+                    </div>
+                    <div class="tk-stub">
+                      <div class="tk-f"><small>Trip</small><b>01 · Oct 2017</b></div>
+                      <button type="button" class="tk-more" aria-expanded="false" aria-controls="photos-2017"><span class="show">See all 34 photos</span><span class="hide">Hide the list</span></button>
+                    </div>
+                  </div>
+                  <div class="tk-grid">
+                    <figure class="big"><img src="content/life/travel/2017-rome-colosseum-sm.jpg" data-full="content/life/travel/2017-rome-colosseum.jpg" alt="The Colosseum in Rome under a pink evening sky" loading="lazy" decoding="async" /><figcaption>Rome</figcaption></figure>
+                    <figure class="wide"><img src="content/life/travel/2017-florence-panorama-sm.jpg" data-full="content/life/travel/2017-florence-panorama.jpg" alt="Florence's rooftops and the Duomo, seen from the hills" loading="lazy" decoding="async" /><figcaption>Florence</figcaption></figure>
+                    <figure><img src="content/life/travel/2017-venice-bridge-of-sighs-sm.jpg" data-full="content/life/travel/2017-venice-bridge-of-sighs.jpg" alt="A gondola passing under the Bridge of Sighs in Venice" loading="lazy" decoding="async" /><figcaption>Venice</figcaption></figure>
+                    <figure><img src="content/life/travel/2017-milan-duomo-sm.jpg" data-full="content/life/travel/2017-milan-duomo.jpg" alt="Milan Cathedral lit up at dusk" loading="lazy" decoding="async" style="object-position: center 40%" /><figcaption>Milan</figcaption></figure>
+                    <figure class="wide"><img src="content/life/travel/2017-swiss-alps-lake-sm.jpg" data-full="content/life/travel/2017-swiss-alps-lake.jpg" alt="A blue lake below snowy peaks in the Swiss Alps" loading="lazy" decoding="async" style="object-position: center 60%" /><figcaption>Swiss Alps</figcaption></figure>
+                    <figure><img src="content/life/travel/2017-lucerne-chapel-bridge-sm.jpg" data-full="content/life/travel/2017-lucerne-chapel-bridge.jpg" alt="Chapel Bridge and its water tower in Lucerne at sunset" loading="lazy" decoding="async" style="object-position: center 60%" /><figcaption>Lucerne</figcaption></figure>
+                    <figure><img src="content/life/travel/2017-paris-eiffel-night-sm.jpg" data-full="content/life/travel/2017-paris-eiffel-night.jpg" alt="The Eiffel Tower lit up at night" loading="lazy" decoding="async" /><figcaption>Paris</figcaption></figure>
+                  </div>
+                  <details class="trip-more" id="photos-2017">
+                    <summary>All photos</summary>
+                    <div class="trip-photos">
+                      <img src="content/life/travel/2017-london-tower-bridge-sm.jpg" data-full="content/life/travel/2017-london-tower-bridge.jpg" alt="Tower Bridge over the River Thames in London" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-london-trafalgar-square-sm.jpg" data-full="content/life/travel/2017-london-trafalgar-square.jpg" alt="Nelson's Column in Trafalgar Square, London" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-london-canton-shields-sm.jpg" data-full="content/life/travel/2017-london-canton-shields.jpg" alt="A pole of Swiss canton shields in London" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-london-victoria-memorial-sm.jpg" data-full="content/life/travel/2017-london-victoria-memorial.jpg" alt="The gilded Victoria Memorial in London" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-london-westminster-abbey-sm.jpg" data-full="content/life/travel/2017-london-westminster-abbey.jpg" alt="The west towers of Westminster Abbey" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-london-big-ben-sm.jpg" data-full="content/life/travel/2017-london-big-ben.jpg" alt="Parliament Square in London, with Big Ben under scaffolding" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-in-flight-sm.jpg" data-full="content/life/travel/2017-in-flight.jpg" alt="Snowy mountains below the plane's wing" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-rome-st-peters-square-sm.jpg" data-full="content/life/travel/2017-rome-st-peters-square.jpg" alt="St. Peter's Square, its obelisk and colonnade under a cloudy sky" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-rome-st-peters-basilica-sm.jpg" data-full="content/life/travel/2017-rome-st-peters-basilica.jpg" alt="St. Peter's Basilica seen across the square" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-rome-colonnade-sm.jpg" data-full="content/life/travel/2017-rome-colonnade.jpg" alt="The curved colonnade of St. Peter's Square, topped with statues" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-rome-colosseum-sm.jpg" data-full="content/life/travel/2017-rome-colosseum.jpg" alt="The Colosseum in Rome under a pink evening sky" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-rome-trevi-fountain-sm.jpg" data-full="content/life/travel/2017-rome-trevi-fountain.jpg" alt="The Trevi Fountain lit at night" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-florence-david-sm.jpg" data-full="content/life/travel/2017-florence-david.jpg" alt="A bronze copy of Michelangelo's David above Florence" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-florence-panorama-sm.jpg" data-full="content/life/travel/2017-florence-panorama.jpg" alt="Florence's rooftops and the Duomo, seen from the hills" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-pisa-leaning-tower-sm.jpg" data-full="content/life/travel/2017-pisa-leaning-tower.jpg" alt="The Leaning Tower of Pisa" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-venice-bridge-of-sighs-sm.jpg" data-full="content/life/travel/2017-venice-bridge-of-sighs.jpg" alt="A gondola passing under the Bridge of Sighs in Venice" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-venice-gondola-sm.jpg" data-full="content/life/travel/2017-venice-gondola.jpg" alt="A narrow Venice canal seen from the bow of a gondola" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-milan-duomo-sm.jpg" data-full="content/life/travel/2017-milan-duomo.jpg" alt="Milan Cathedral lit up at dusk" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-swiss-alps-valley-sm.jpg" data-full="content/life/travel/2017-swiss-alps-valley.jpg" alt="A green valley and lake below rocky peaks in the Swiss Alps" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-swiss-alps-lake-sm.jpg" data-full="content/life/travel/2017-swiss-alps-lake.jpg" alt="A blue lake below snowy peaks in the Swiss Alps" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-lucerne-chapel-bridge-sm.jpg" data-full="content/life/travel/2017-lucerne-chapel-bridge.jpg" alt="Chapel Bridge and its water tower in Lucerne at sunset" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-lucerne-lion-monument-sm.jpg" data-full="content/life/travel/2017-lucerne-lion-monument.jpg" alt="The Lion Monument carved into the rock in Lucerne" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-cologne-cathedral-sm.jpg" data-full="content/life/travel/2017-cologne-cathedral.jpg" alt="The twin spires of Cologne Cathedral" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-netherlands-windmills-sm.jpg" data-full="content/life/travel/2017-netherlands-windmills.jpg" alt="Windmills beside a canal in the Netherlands" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-brussels-grand-place-sm.jpg" data-full="content/life/travel/2017-brussels-grand-place.jpg" alt="The Town Hall on the Grand-Place in Brussels at dusk" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-brussels-manneken-pis-sm.jpg" data-full="content/life/travel/2017-brussels-manneken-pis.jpg" alt="The Manneken Pis statue in Brussels" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-paris-eiffel-night-sm.jpg" data-full="content/life/travel/2017-paris-eiffel-night.jpg" alt="The Eiffel Tower lit up at night" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-paris-eiffel-tower-sm.jpg" data-full="content/life/travel/2017-paris-eiffel-tower.jpg" alt="Looking up at the Eiffel Tower on a clear day" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-paris-arc-de-triomphe-sm.jpg" data-full="content/life/travel/2017-paris-arc-de-triomphe.jpg" alt="The Arc de Triomphe in Paris" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-paris-concorde-sm.jpg" data-full="content/life/travel/2017-paris-concorde.jpg" alt="The obelisk on the Place de la Concorde in Paris" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-paris-sacre-coeur-sm.jpg" data-full="content/life/travel/2017-paris-sacre-coeur.jpg" alt="Inside Sacré-Cœur Basilica in Paris, with its apse mosaic" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-paris-louvre-pyramid-sm.jpg" data-full="content/life/travel/2017-paris-louvre-pyramid.jpg" alt="The inverted glass pyramid at the Louvre" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-paris-mona-lisa-sm.jpg" data-full="content/life/travel/2017-paris-mona-lisa.jpg" alt="The Mona Lisa at the Louvre" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2017-paris-liberty-sm.jpg" data-full="content/life/travel/2017-paris-liberty.jpg" alt="Delacroix's Liberty Leading the People at the Louvre" loading="lazy" decoding="async" />
+                    </div>
+                  </details>
+                </div>
+              </li>
+
+              <li class="trip reveal">
+                <div class="trip-when"><span class="trip-y">2024</span><span class="trip-m">June</span></div>
+                <div class="tk-wrap">
+                  <div class="tk">
+                    <div class="tk-main">
+                      <span class="kind">Trip 02</span>
+                      <h3>Canada and the US</h3>
+                      <div class="tk-fly"><div class="tk-city"><small>From</small><strong>Vancouver</strong></div><div class="tk-path" aria-hidden="true"><i class="fas fa-plane"></i></div><div class="tk-city"><small>To</small><strong>Los Angeles</strong></div></div>
+                      <div class="tk-fields"><div class="tk-f"><small>Date</small><b>Jun 2024</b></div><div class="tk-f"><small>Countries</small><b>2</b></div><div class="tk-f"><small>Stops</small><b>10</b></div><div class="tk-f"><small>Photos</small><b>28</b></div></div>
+                      <ol class="route" aria-label="Stops">
+                        <li class="leg"><span class="leg-c">Canada</span><ul><li>Vancouver</li><li>Quebec</li><li>Montreal</li><li>Toronto</li><li>Niagara Falls</li></ul></li>
+                        <li class="leg"><span class="leg-c">United States</span><ul><li>Las Vegas</li><li>Antelope Canyon</li><li>Horseshoe Bend</li><li>Grand Canyon</li><li>Los Angeles</li></ul></li>
+                      </ol>
+                    </div>
+                    <div class="tk-stub">
+                      <div class="tk-f"><small>Trip</small><b>02 · Jun 2024</b></div>
+                      <button type="button" class="tk-more" aria-expanded="false" aria-controls="photos-2024"><span class="show">See all 28 photos</span><span class="hide">Hide the list</span></button>
+                    </div>
+                  </div>
+                  <div class="tk-grid">
+                    <figure class="big"><img src="content/life/travel/2024-quebec-river-sm.jpg" data-full="content/life/travel/2024-quebec-river.jpg" alt="Château Frontenac above the St. Lawrence River in Quebec City" loading="lazy" decoding="async" /><figcaption>Quebec City</figcaption></figure>
+                    <figure><img src="content/life/travel/2024-montreal-notre-dame-sm.jpg" data-full="content/life/travel/2024-montreal-notre-dame.jpg" alt="The lit altar and blue vaulted ceiling of Notre-Dame Basilica in Montreal" loading="lazy" decoding="async" /><figcaption>Montreal</figcaption></figure>
+                    <figure><img src="content/life/travel/2024-toronto-skyline-sm.jpg" data-full="content/life/travel/2024-toronto-skyline.jpg" alt="Toronto's skyline and the CN Tower at sunset, seen across the lake" loading="lazy" decoding="async" style="object-position: center 60%" /><figcaption>Toronto</figcaption></figure>
+                    <figure class="wide"><img src="content/life/travel/2024-niagara-horseshoe-sm.jpg" data-full="content/life/travel/2024-niagara-horseshoe.jpg" alt="Horseshoe Falls at Niagara, with mist rising" loading="lazy" decoding="async" /><figcaption>Niagara Falls</figcaption></figure>
+                    <figure><img src="content/life/travel/2024-vegas-strip-sm.jpg" data-full="content/life/travel/2024-vegas-strip.jpg" alt="The Las Vegas Strip at night, with the Paris hotel's Eiffel Tower and balloon" loading="lazy" decoding="async" /><figcaption>Las Vegas</figcaption></figure>
+                    <figure><img src="content/life/travel/2024-antelope-canyon-sm.jpg" data-full="content/life/travel/2024-antelope-canyon.jpg" alt="Light falling into the sandstone curves of Antelope Canyon" loading="lazy" decoding="async" style="object-position: center 30%" /><figcaption>Antelope Canyon</figcaption></figure>
+                    <figure class="wide"><img src="content/life/travel/2024-horseshoe-bend-sm.jpg" data-full="content/life/travel/2024-horseshoe-bend.jpg" alt="Horseshoe Bend, where the Colorado River loops around a sandstone butte" loading="lazy" decoding="async" /><figcaption>Horseshoe Bend</figcaption></figure>
+                  </div>
+                  <details class="trip-more" id="photos-2024">
+                    <summary>All photos</summary>
+                    <div class="trip-photos">
+                      <img src="content/life/travel/2024-vancouver-steam-clock-sm.jpg" data-full="content/life/travel/2024-vancouver-steam-clock.jpg" alt="The Gastown steam clock in Vancouver" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-quebec-frontenac-sm.jpg" data-full="content/life/travel/2024-quebec-frontenac.jpg" alt="Château Frontenac in Quebec City" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-quebec-river-sm.jpg" data-full="content/life/travel/2024-quebec-river.jpg" alt="Château Frontenac above the St. Lawrence River in Quebec City" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-montreal-notre-dame-sm.jpg" data-full="content/life/travel/2024-montreal-notre-dame.jpg" alt="The lit altar and blue vaulted ceiling of Notre-Dame Basilica in Montreal" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-toronto-skyline-sm.jpg" data-full="content/life/travel/2024-toronto-skyline.jpg" alt="Toronto's skyline and the CN Tower at sunset, seen across the lake" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-toronto-cn-tower-sm.jpg" data-full="content/life/travel/2024-toronto-cn-tower.jpg" alt="The CN Tower among Toronto's high-rises at dusk" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-toronto-sign-sm.jpg" data-full="content/life/travel/2024-toronto-sign.jpg" alt="The lit Toronto sign at Nathan Phillips Square at night" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-niagara-horseshoe-sm.jpg" data-full="content/life/travel/2024-niagara-horseshoe.jpg" alt="Horseshoe Falls at Niagara, with mist rising" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-niagara-edge-sm.jpg" data-full="content/life/travel/2024-niagara-edge.jpg" alt="Water pouring over the edge of Horseshoe Falls" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-vegas-strip-sm.jpg" data-full="content/life/travel/2024-vegas-strip.jpg" alt="The Las Vegas Strip at night, with the Paris hotel's Eiffel Tower and balloon" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-vegas-excalibur-sign-sm.jpg" data-full="content/life/travel/2024-vegas-excalibur-sign.jpg" alt="The Excalibur sign at dusk, with the full moon above its towers" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-vegas-excalibur-sm.jpg" data-full="content/life/travel/2024-vegas-excalibur.jpg" alt="The Excalibur hotel's castle lit up at night in Las Vegas" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-vegas-hard-rock-sm.jpg" data-full="content/life/travel/2024-vegas-hard-rock.jpg" alt="The Hard Rock Cafe and its giant neon guitar on the Las Vegas Strip at night" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-antelope-canyon-sm.jpg" data-full="content/life/travel/2024-antelope-canyon.jpg" alt="Light falling into the sandstone curves of Antelope Canyon" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-horseshoe-bend-sm.jpg" data-full="content/life/travel/2024-horseshoe-bend.jpg" alt="Horseshoe Bend, where the Colorado River loops around a sandstone butte" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-grand-canyon-sm.jpg" data-full="content/life/travel/2024-grand-canyon.jpg" alt="The Grand Canyon under a blue sky" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-vegas-palazzo-sm.jpg" data-full="content/life/travel/2024-vegas-palazzo.jpg" alt="The Palazzo tower and palm trees on the Las Vegas Strip at night" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-vegas-venetian-sm.jpg" data-full="content/life/travel/2024-vegas-venetian.jpg" alt="The indoor canal and a gondola at the Venetian in Las Vegas" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-vegas-fremont-sm.jpg" data-full="content/life/travel/2024-vegas-fremont.jpg" alt="Casino signs under the Fremont Street canopy in downtown Las Vegas" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-vegas-welcome-sm.jpg" data-full="content/life/travel/2024-vegas-welcome.jpg" alt="The Welcome to Fabulous Downtown Las Vegas sign" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-santa-monica-pier-sm.jpg" data-full="content/life/travel/2024-santa-monica-pier.jpg" alt="Santa Monica Pier's Ferris wheel and roller coaster at sunset" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-santa-monica-route-66-sm.jpg" data-full="content/life/travel/2024-santa-monica-route-66.jpg" alt="The Route 66 sign on Santa Monica Pier" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-walk-of-fame-sm.jpg" data-full="content/life/travel/2024-walk-of-fame.jpg" alt="Donald Trump's star on the Hollywood Walk of Fame" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-griffith-observatory-sm.jpg" data-full="content/life/travel/2024-griffith-observatory.jpg" alt="Los Angeles lit up at night, seen from Griffith Observatory" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-universal-sign-sm.jpg" data-full="content/life/travel/2024-universal-sign.jpg" alt="The neon Universal Studios Hollywood sign at night" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-universal-globe-sm.jpg" data-full="content/life/travel/2024-universal-globe.jpg" alt="The Universal globe lit blue at night" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-hollywood-sign-sm.jpg" data-full="content/life/travel/2024-hollywood-sign.jpg" alt="The Hollywood sign on the hills under a blue sky" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2024-irises-sm.jpg" data-full="content/life/travel/2024-irises.jpg" alt="Van Gogh's Irises on a gallery wall" loading="lazy" decoding="async" />
+                    </div>
+                  </details>
+                </div>
+              </li>
+
+              <li class="trip reveal">
+                <div class="trip-when"><span class="trip-y">2025</span><span class="trip-m">October</span></div>
+                <div class="tk-wrap">
+                  <div class="tk">
+                    <div class="tk-main">
+                      <span class="kind">Trip 03</span>
+                      <h3>The West Coast and national parks</h3>
+                      <div class="tk-fly"><div class="tk-city"><small>From</small><strong>San Francisco</strong></div><div class="tk-path" aria-hidden="true"><i class="fas fa-plane"></i></div><div class="tk-city"><small>To</small><strong>Helena</strong></div></div>
+                      <div class="tk-fields"><div class="tk-f"><small>Date</small><b>Oct 2025</b></div><div class="tk-f"><small>Country</small><b>United States</b></div><div class="tk-f"><small>Stops</small><b>9</b></div><div class="tk-f"><small>Photos</small><b>23</b></div></div>
+                      <ol class="route" aria-label="Stops">
+                        <li class="leg"><span class="leg-c">Cities</span><ul><li>San Francisco</li><li>Portland</li><li>Seattle</li><li>Bozeman</li><li>Helena</li></ul></li>
+                        <li class="leg"><span class="leg-c">Parks and nature</span><ul><li>Yosemite</li><li>Columbia River Gorge</li><li>Grand Teton</li><li>Yellowstone</li></ul></li>
+                      </ol>
+                    </div>
+                    <div class="tk-stub">
+                      <div class="tk-f"><small>Trip</small><b>03 · Oct 2025</b></div>
+                      <button type="button" class="tk-more" aria-expanded="false" aria-controls="photos-2025"><span class="show">See all 23 photos</span><span class="hide">Hide the list</span></button>
+                    </div>
+                  </div>
+                  <div class="tk-grid alt">
+                    <figure class="wide"><img src="content/life/travel/2025-golden-gate-sm.jpg" data-full="content/life/travel/2025-golden-gate.jpg" alt="The Golden Gate Bridge at sunset" loading="lazy" decoding="async" /><figcaption>San Francisco</figcaption></figure>
+                    <figure class="big"><img src="content/life/travel/2025-yosemite-tunnel-view-sm.jpg" data-full="content/life/travel/2025-yosemite-tunnel-view.jpg" alt="Yosemite Valley from Tunnel View, with El Capitan on the left" loading="lazy" decoding="async" /><figcaption>Yosemite</figcaption></figure>
+                    <figure><img src="content/life/travel/2025-multnomah-falls-sm.jpg" data-full="content/life/travel/2025-multnomah-falls.jpg" alt="Multnomah Falls and its footbridge" loading="lazy" decoding="async" style="object-position: center 30%" /><figcaption>Columbia River Gorge</figcaption></figure>
+                    <figure><img src="content/life/travel/2025-seattle-pike-place-sm.jpg" data-full="content/life/travel/2025-seattle-pike-place.jpg" alt="The Public Market sign at Pike Place Market at sunset" loading="lazy" decoding="async" style="object-position: center 45%" /><figcaption>Seattle</figcaption></figure>
+                    <figure class="wide"><img src="content/life/travel/2025-teton-barn-sm.jpg" data-full="content/life/travel/2025-teton-barn.jpg" alt="A barn on Mormon Row below the snowy Teton Range" loading="lazy" decoding="async" style="object-position: center 60%" /><figcaption>Grand Teton</figcaption></figure>
+                    <figure><img src="content/life/travel/2025-yellowstone-hot-spring-sm.jpg" data-full="content/life/travel/2025-yellowstone-hot-spring.jpg" alt="A blue hot spring in Yellowstone" loading="lazy" decoding="async" style="object-position: center 62%" /><figcaption>Yellowstone</figcaption></figure>
+                    <figure><img src="content/life/travel/2025-helena-cathedral-sm.jpg" data-full="content/life/travel/2025-helena-cathedral.jpg" alt="The Cathedral of St. Helena in Helena, Montana" loading="lazy" decoding="async" style="object-position: center 25%" /><figcaption>Helena</figcaption></figure>
+                  </div>
+                  <details class="trip-more" id="photos-2025">
+                    <summary>All photos</summary>
+                    <div class="trip-photos">
+                      <img src="content/life/travel/2025-sf-palace-of-fine-arts-sm.jpg" data-full="content/life/travel/2025-sf-palace-of-fine-arts.jpg" alt="The Palace of Fine Arts in San Francisco" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2025-golden-gate-sm.jpg" data-full="content/life/travel/2025-golden-gate.jpg" alt="The Golden Gate Bridge at sunset" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2025-yosemite-tunnel-view-sm.jpg" data-full="content/life/travel/2025-yosemite-tunnel-view.jpg" alt="Yosemite Valley from Tunnel View, with El Capitan on the left" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2025-yosemite-el-capitan-sm.jpg" data-full="content/life/travel/2025-yosemite-el-capitan.jpg" alt="El Capitan's granite face in Yosemite" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2025-yosemite-falls-sm.jpg" data-full="content/life/travel/2025-yosemite-falls.jpg" alt="Yosemite Falls between granite cliffs" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2025-sequoias-sm.jpg" data-full="content/life/travel/2025-sequoias.jpg" alt="Giant sequoias reaching into a blue sky" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2025-portland-mt-hood-sm.jpg" data-full="content/life/travel/2025-portland-mt-hood.jpg" alt="Downtown Portland with Mount Hood behind it" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2025-portland-beer-flight-sm.jpg" data-full="content/life/travel/2025-portland-beer-flight.jpg" alt="A flight of beer tasters on a wooden bar" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2025-vista-house-sm.jpg" data-full="content/life/travel/2025-vista-house.jpg" alt="Vista House above the Columbia River Gorge" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2025-latourell-falls-sm.jpg" data-full="content/life/travel/2025-latourell-falls.jpg" alt="Latourell Falls dropping over a mossy basalt cliff" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2025-multnomah-falls-sm.jpg" data-full="content/life/travel/2025-multnomah-falls.jpg" alt="Multnomah Falls and its footbridge" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2025-seattle-gum-wall-sm.jpg" data-full="content/life/travel/2025-seattle-gum-wall.jpg" alt="Seattle's gum wall" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2025-seattle-pike-place-sm.jpg" data-full="content/life/travel/2025-seattle-pike-place.jpg" alt="The Public Market sign at Pike Place Market at sunset" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2025-seattle-gas-works-sm.jpg" data-full="content/life/travel/2025-seattle-gas-works.jpg" alt="Old gas plant towers at Gas Works Park in Seattle" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2025-teton-barn-sm.jpg" data-full="content/life/travel/2025-teton-barn.jpg" alt="A barn on Mormon Row below the snowy Teton Range" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2025-cloud-sea-sm.jpg" data-full="content/life/travel/2025-cloud-sea.jpg" alt="Mountains rising above a sea of clouds" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2025-teton-chapel-sm.jpg" data-full="content/life/travel/2025-teton-chapel.jpg" alt="The Teton Range framed by a chapel window with a cross" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2025-teton-road-sm.jpg" data-full="content/life/travel/2025-teton-road.jpg" alt="A road leading toward the Teton Range under a dramatic sky" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2025-yellowstone-hot-spring-sm.jpg" data-full="content/life/travel/2025-yellowstone-hot-spring.jpg" alt="A blue hot spring in Yellowstone" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2025-yellowstone-runoff-sm.jpg" data-full="content/life/travel/2025-yellowstone-runoff.jpg" alt="Steam over the orange runoff of a Yellowstone hot spring" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2025-yellowstone-canyon-sm.jpg" data-full="content/life/travel/2025-yellowstone-canyon.jpg" alt="The Yellowstone River winding through its canyon" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2025-mammoth-hot-springs-sm.jpg" data-full="content/life/travel/2025-mammoth-hot-springs.jpg" alt="The white terraces of Mammoth Hot Springs" loading="lazy" decoding="async" />
+                      <img src="content/life/travel/2025-helena-cathedral-sm.jpg" data-full="content/life/travel/2025-helena-cathedral.jpg" alt="The Cathedral of St. Helena in Helena, Montana" loading="lazy" decoding="async" />
+                    </div>
+                  </details>
+                </div>
+              </li>
+
+              <li class="trip trip-next reveal">
+                <div class="trip-when"><span class="trip-y">next</span></div>
+                <p class="trip-loading">next_trip = <span>loading</span><i aria-hidden="true"></i></p>
+              </li>
+            </ol>
+          </section>
+
+          <!-- ============================ MUSIC ============================
+            Each instrument is an .inst card: a photo with the label, title and text over its lower part.
+            The three cards share rows, so their labels, titles and text line up.
+          -->
+          <section class="cat life-cat" id="music">
+            <div class="cat-head reveal"><h2>Music</h2><span class="rule"></span><span class="cat-n">3 instruments</span></div>
+            <p class="cat-intro reveal">Graded exams, orchestras in Hong Kong and Honolulu, and music contests on all three.</p>
+            <div class="inst-grid">
+              <article class="inst reveal">
+                <img src="content/life/violin.jpg" alt="A violin and bow on a small table" loading="lazy" decoding="async" style="object-position: 70% center" />
+                <span class="inst-tag">Orchestra 2016 – 2017 · Contests</span>
+                <h3>Violin</h3>
+                <p>I reached Grade 8 on violin. I played in the McKinley High School orchestra in Honolulu from 2016 to 2017, and in music contests.</p>
+              </article>
+              <article class="inst reveal">
+                <img src="content/life/erhu.jpg" alt="An erhu and its bow against a plain grey background" loading="lazy" decoding="async" style="object-position: center top" />
+                <span class="inst-tag">Chinese orchestra 2011 – 2015 · Contests</span>
+                <h3>Erhu <span lang="zh-Hant">二胡</span></h3>
+                <p>A two-string Chinese fiddle. I hold the Performance Grade (<span lang="zh-Hant">演奏級</span>), played in the Chinese orchestras at Hon Wah College and City University of Hong Kong from 2011 to 2015, and in music contests.</p>
+              </article>
+              <article class="inst reveal">
+                <img src="content/life/piano.jpg" alt="A black grand piano on a stage in front of a warm-lit curtain" loading="lazy" decoding="async" style="object-position: center top" />
+                <span class="inst-tag">Contests</span>
+                <h3>Piano</h3>
+                <p>I reached Grade 5 on piano, and have played it in music contests too.</p>
+              </article>
+            </div>
+          </section>
+
+          <!-- ============================ SPORTS ============================
+            The .lanes chart runs from 2006 to 2015. Each year is 10% of the track, so a run's --a and --b
+            are the middle of its first and last year: 2006 is 5%, 2007 is 15%, ... 2015 is 95%.
+          -->
+          <section class="cat life-cat" id="sports">
+            <div class="cat-head reveal"><h2>Sports</h2><span class="rule"></span><span class="cat-n">3 sports</span></div>
+            <p class="cat-intro reveal">Ten years of school teams in Hong Kong, and tennis.</p>
+
+            <figure class="lanes reveal" aria-label="Years on school teams in Hong Kong: swimming 2006 to 2010, basketball 2011 to 2015, badminton 2011 to 2015">
+              <figcaption><span class="kind">School teams · Hong Kong</span><span class="lanes-span">2006 <i></i> 2015</span></figcaption>
+              <a class="lane" href="#water" style="--c: #4cc3ff; --a: 5%; --b: 45%">
+                <span class="lane-n">01</span>
+                <span class="lane-name"><span><b>Swimming</b><small>Elementary school team</small></span></span>
+                <span class="track"><span class="run"><em>2006</em><em>2010</em></span></span>
+              </a>
+              <div class="lane" style="--c: #f5a524; --a: 55%; --b: 95%">
+                <span class="lane-n">02</span>
+                <span class="lane-name"><span><b>Basketball</b><small>School team</small></span></span>
+                <span class="track"><span class="run"><em>2011</em><em>2015</em></span></span>
+              </div>
+              <div class="lane" style="--c: #3ee6b0; --a: 55%; --b: 95%">
+                <span class="lane-n">03</span>
+                <span class="lane-name"><span><b>Badminton</b><small>School team</small></span></span>
+                <span class="track"><span class="run"><em>2011</em><em>2015</em></span></span>
+              </div>
+              <div class="lanes-axis" aria-hidden="true"><span></span><span class="axis"><b>2006</b><b>07</b><b>08</b><b>09</b><b>10</b><b>2011</b><b>12</b><b>13</b><b>14</b><b>15</b></span></div>
+            </figure>
+
+            <div class="sport-grid">
+              <article class="sport reveal">
+                <div class="sport-img"><img src="content/life/basketball.jpg" alt="A basketball hoop and net against a blue sky" loading="lazy" decoding="async" /><span class="board">2011<i>–</i>2015</span></div>
+                <div class="sport-body">
+                  <span class="kind">School team</span>
+                  <h3>Basketball</h3>
+                  <p>I played on my school's basketball team in Hong Kong from 2011 to 2015.</p>
+                </div>
+              </article>
+              <article class="sport reveal">
+                <div class="sport-img"><img src="content/life/badminton.jpg" alt="A white badminton shuttlecock on a wooden table" loading="lazy" decoding="async" /><span class="board">2011<i>–</i>2015</span></div>
+                <div class="sport-body">
+                  <span class="kind">School team</span>
+                  <h3>Badminton</h3>
+                  <p>I played on my school's badminton team in Hong Kong from 2011 to 2015.</p>
+                </div>
+              </article>
+              <article class="sport reveal">
+                <div class="sport-img"><img src="content/life/tennis.jpg" alt="A tennis racket and two balls on a court" loading="lazy" decoding="async" /></div>
+                <div class="sport-body">
+                  <span class="kind">Sport</span>
+                  <h3>Tennis</h3>
+                  <p>I play tennis as well.</p>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- ============================ ON THE WATER ============================
+            Each .feature has a photo and a .ladder of the levels finished, lowest first.
+          -->
+          <section class="cat life-cat" id="water">
+            <div class="cat-head reveal"><h2>On the water</h2><span class="rule"></span><span class="cat-n">3 sports</span></div>
+            <p class="cat-intro reveal">Windsurfing and kayaking courses with Hong Kong's Leisure and Cultural Services Department (LCSD), and a swimming team.</p>
+
+            <article class="feature reveal">
+              <div class="feature-img"><img src="content/life/windsurfing.jpg" alt="Windsurfers on choppy sea water" loading="lazy" decoding="async" /></div>
+              <div class="feature-body">
+                <span class="kind">LCSD courses · Hong Kong</span>
+                <h3>Windsurfing</h3>
+                <ol class="ladder">
+                  <li><b>Basic</b><span>Launching, landing, stance, rigging, self-rescue, tacking and gybing in lighter winds</span></li>
+                  <li><b>Intermediate</b><span>Stronger winds, harness and harness lines, foot straps, mast track adjustments</span></li>
+                  <li><b>Short Board / Fun Board</b><span>Around Beaufort Force 3+, water starts and carve gybes</span></li>
+                  <li class="top"><b>Advanced &amp; Wave Board</b></li>
+                </ol>
+              </div>
+            </article>
+
+            <article class="feature flip reveal">
+              <div class="feature-img"><img src="content/life/kayak.jpg" alt="A yellow sea kayak on the water below cliffs" loading="lazy" decoding="async" style="object-position: center 80%" /></div>
+              <div class="feature-body">
+                <span class="kind">LCSD Kayak Star Award · Hong Kong</span>
+                <h3>Kayaking</h3>
+                <ol class="ladder">
+                  <li><b>Kayak 1 Star</b><span>Basic paddling strokes on sheltered water</span></li>
+                  <li><b>Kayak 2 Star</b><span>More strokes and skills, including lifejacket knowledge</span></li>
+                  <li><b>Kayak 3 Star</b><span>The highest level of the Kayak Star Award scheme</span></li>
+                  <li class="top"><b>Elementary Kayak Clinic</b><span>The course for paddlers who already hold the 3 Star award</span></li>
+                </ol>
+              </div>
+            </article>
+
+            <article class="feature reveal">
+              <div class="feature-img"><img src="content/life/swimming.jpg" alt="An empty swimming pool with lane ropes in place" loading="lazy" decoding="async" /></div>
+              <div class="feature-body">
+                <span class="kind">School team · Hong Kong</span>
+                <h3>Swimming</h3>
+                <ol class="ladder">
+                  <li><b>Elementary school swimming team</b><span>2006 – 2010</span></li>
+                  <li class="top"><b>Swimming contests</b></li>
+                </ol>
+              </div>
+            </article>
+          </section>
+
+          <!-- ============================ ART ============================ -->
+          <section class="cat life-cat" id="art">
+            <div class="cat-head reveal"><h2>Art</h2><span class="rule"></span><span class="cat-n">1</span></div>
+            <p class="cat-intro reveal">Drawing: I was an art major, and have entered drawing contests.</p>
+            <article class="feature sketch reveal">
+              <div class="feature-img"><figure class="taped"><img src="content/life/drawing.jpg" alt="A row of coloured pencils on a pink surface" loading="lazy" decoding="async" /></figure></div>
+              <div class="feature-body">
+                <span class="kind">Art major · Contests</span>
+                <h3>Drawing</h3>
+                <ol class="ladder">
+                  <li><b>Art major</b></li>
+                  <li class="top"><b>Drawing contests</b></li>
+                </ol>
+              </div>
+            </article>
+          </section>
+
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <span>© <span data-year>2026</span> Hok Wai Chan</span><a href="https://github.com/hokwaichan" target="_blank" rel="noopener">github.com/hokwaichan</a>
+        <p class="credits">Photos from Wikimedia Commons:
+          <a href="https://commons.wikimedia.org/wiki/File:Badminton_shuttlecock_close-up_(47541589452).jpg" target="_blank" rel="noopener">badminton</a> by Ivan Radic (<a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Tennis_Racket_and_Balls.jpg" target="_blank" rel="noopener">tennis</a> by Vladsinger (<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Swimming_pool_with_lane_ropes_in_place.jpg" target="_blank" rel="noopener">swimming</a> by Xander from Yellowknife (<a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Lulu_windsurfing_d.JPG" target="_blank" rel="noopener">windsurfing</a> by Windsurf ro (<a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>);
+          <a href="https://commons.wikimedia.org/wiki/File:Erhu_in_the_Mets.jpg" target="_blank" rel="noopener">erhu</a>, <a href="https://commons.wikimedia.org/wiki/File:Young_Chang_grand_pianos_on_the_stage_(2016-08-27_11.22.27_pxhere_1380087).jpg" target="_blank" rel="noopener">piano</a>, <a href="https://commons.wikimedia.org/wiki/File:%C4%8Celo_and_Violin_with_bow_on_the_small_table_(2019-06-30_13.00.34_by_Marko_Milivojevic_@PIXNIO_2590929).jpg" target="_blank" rel="noopener">violin</a>, <a href="https://commons.wikimedia.org/wiki/File:Freestanding_basketball_net_(Unsplash).jpg" target="_blank" rel="noopener">basketball</a>, <a href="https://commons.wikimedia.org/wiki/File:Sea_Kayak_Kealakekua.jpg" target="_blank" rel="noopener">kayak</a> and <a href="https://commons.wikimedia.org/wiki/File:Colored_pencils_lined_up_on_pink_surface.jpg" target="_blank" rel="noopener">pencils</a> are public domain.
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

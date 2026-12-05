@@ -3,149 +3,91 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>SHA-1 Implementation - Hok Wai Chan</title>
+    <title>SHA-1 Implementation in C · Hok Wai Chan</title>
+    <meta name="description" content="The SHA-1 hash function, implemented in plain C from the FIPS 180-1 specification." />
+    <meta property="og:title" content="SHA-1 Implementation in C · Hok Wai Chan" />
+    <meta property="og:description" content="The SHA-1 hash function, implemented in plain C from the FIPS 180-1 specification." />
+    <meta property="og:image" content="https://github.com/hokwaichan.png" />
+    <meta name="theme-color" content="#0a0e13" />
+    <link rel="icon" href="https://github.com/hokwaichan.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="../../../styles/main.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
+    <script src="../../../js/theme.js"></script>
   </head>
-  <body>
-    <header class="header-container">
-      <nav>
-        <ul>
-          <li><a href="../../../index.html#about">About</a></li>
-          <li><a href="../../../projects.html">Projects</a></li>
-          <li><a href="../../../papers.html">Papers</a></li>
-          <li><a href="../../../index.html#experience">Experience</a></li>
-          <li>
-            <a href="../../../content/resume/Resume.pdf" target="_blank"
-              >Resume</a
-            >
-          </li>
-        </ul>
-      </nav>
-    </header>
+  <body data-page="projects">
+    <a class="skip" href="#main">Skip to content</a>
 
-    <main>
-      <div class="project-detail">
-        <a href="../../../projects.html" class="back-button">
-          <i class="fas fa-arrow-left"></i> Back to Projects
-        </a>
-
-        <h2>SHA-1 Implementation</h2>
-        <p class="project-meta">
-          <span class="tag">C Language</span>
-          <span class="tag">Computer Security</span>
-          <span class="tag">Hash Algorithm</span>
-        </p>
-
-        <div class="project-content">
-          <h3>Project Overview</h3>
-          <p>
-            The Secure Hash Algorithm 1 (SHA-1) is a cryptographic hash function
-            that takes a variable-size input, like a file or message, and
-            generates a hash or message digest from it. The National Institute
-            of Standards and Technology (NIST) of the US government developed it
-            in 1993.
-          </p>
-
-          <h3>What I Learned</h3>
-          <p>
-            This project was done in C during the spring semester of 2022 for
-            the class ICS 212. Working on SHA-1 has helped me to better
-            understand a number of fundamental concepts in computer science and
-            cryptography. The technique is a well-known illustration of a
-            cryptographic hash function and offers an excellent chance to
-            understand the characteristics that make hash functions secure.
-          </p>
-
-          <h3>What is SHA-1?</h3>
-          <p>
-            Using an input of arbitrary size, the SHA-1 cryptographic hash
-            algorithm creates a fixed-length output. It is a commonly used
-            algorithm for file integrity verification and digital signatures, as
-            well as for data security and integrity. Padding, initialization,
-            and processing are some of the stages involved in creating a hash
-            value using SHA-1.
-          </p>
-
-          <h3>Implementation Details</h3>
-          <p>
-            The input message must first be padded to a length that is a
-            multiple of 512 bits in order to generate a hash value using SHA-1
-            (64 bytes). This is done by first adding a 1-bit, then adding zero
-            or more 0-bits, and then adding the original message's bit count.
-            This ensures that the message size provided is one that can be
-            processed.
-          </p>
-
-          <p>
-            The next step is to set the starting values for each of the five
-            32-bit registers (A, B, C, D, and E). The complexity and security of
-            the algorithm depend on these registers, which are used to process
-            the input message.
-          </p>
-
-          <p>
-            Then, after being split into 512-bit (or 64-byte) segments, the
-            padded message is put through a variety of operations. The block is
-            divided into 16 32-bit words as part of these operations, and the
-            words and registers are subjected to a number of logical operations
-            and rotations. These procedures are designed to be intricate and
-            difficult to undo since the original message cannot be simply
-            reconstructed from the hash value. The five 32-bit registers are
-            also utilized, and unique values are used for each of them, which
-            increases the complexity of the procedure and makes it challenging
-            to reverse.
-          </p>
-
-          <h3>Code Example</h3>
-          <p>Here is some code that illustrates how shifting works:</p>
-          <pre><code>unsigned int f(unsigned int t, unsigned int B, unsigned int C, unsigned int D){    
-    if(0 <= t && t <= 19){
-        return (B & C) | ((~B) & D);
-    }
-    else if(20 <= t && t <= 39){
-        return (B ^ C ^ D);
-    }
-    else if(40 <= t && t <= 59){
-        return (B & C) | (B & D) | (C & D);
-    }
-    else if(60 <= t && t <= 79){
-        return (B ^ C ^ D);
-    }
-    return t;
-}
-
-//A sequence of constant words K(0), K(1), ... , K(79)
-unsigned int k(unsigned int t){
-    if(0 <= t && t <= 19){
-        return 0x5A827999;
-    }
-    else if(20 <= t && t <= 39){
-        return 0x6ED9EBA1;
-    }
-    else if(40 <= t && t <= 59){
-        return 0x8F1BBCDC;
-    }
-    else if(60 <= t && t <= 79){
-        return 0xCA62C1D6;
-    }
-    return t;
-}</code></pre>
-
-          <div class="project-links" style="margin-top: 2rem">
-            <a
-              href="https://github.com/hokwaichan/FIPS180-1-SecureHash"
-              class="button"
-            >
-              <i class="fab fa-github"></i> View on GitHub
-            </a>
-          </div>
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a href="../../../index.html" class="mark" aria-label="Hok Wai Chan, home">hwc<span>.dev</span></a>
+        <div class="nav-links" id="nav-links">
+          <a href="../../../index.html#experience" data-nav="experience">Experience</a>
+          <a href="../../../projects.html" data-nav="projects">Projects</a>
+          <a href="../../../papers.html" data-nav="papers">Research</a>
+          <a href="../../../life.html" data-nav="life">Life</a>
+          <a href="../../../index.html#contact">Contact</a>
+          <a href="../../../content/resume/Resume.pdf" target="_blank" class="only-mobile">Résumé</a>
+        </div>
+        <div class="nav-end">
+          <a href="../../../content/resume/Resume.pdf" class="btn btn-ghost btn-sm" target="_blank"><i class="fas fa-file-arrow-down"></i> Résumé</a>
+          <button class="theme-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"><i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i></button>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
         </div>
       </div>
+    </nav>
+
+    <header class="page-head">
+      <canvas class="net" aria-hidden="true"></canvas>
+      <div class="wrap" data-enter>
+        <a href="../../../projects.html" class="back"><i class="fas fa-arrow-left"></i> All projects</a>
+        <p class="eyebrow">C · Cryptography</p>
+        <h1>SHA-1 from scratch</h1>
+        <p class="lede">The SHA-1 hash function, implemented in plain C from the FIPS 180-1 specification.</p>
+        <div class="facts"><div><span>When</span><b>Spring 2022</b></div><div><span>Course</span><b>ICS 212</b></div><div><span>Language</span><b>C</b></div></div>
+        <div class="detail-actions"><a class="btn btn-primary" href="https://github.com/hokwaichan/FIPS180-1-SecureHash" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a></div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="detail">
+        <div class="wrap">
+          <nav class="toc" aria-label="On this page"><a href="#what">What SHA-1 does</a><a href="#how">How it works</a><a href="#code">A look at the code</a><a href="#learned">What I learned</a></nav>
+          <article class="prose">
+          <div class="shot glyph reveal" aria-hidden="true" style="min-height:240px;font-size:1rem"><span class="c">$ ./sha1 "abc"</span><span class="s">a9993e36 4706816a ba3e2571 7850c26c 9cd0d89d</span><span class="c">// 160 bits, 80 rounds, five 32-bit registers</span></div>
+          <h2 id="what" class="reveal"><span class="n">01</span>What SHA-1 does</h2>
+          <div class="reveal"><p>SHA-1 takes input of any size, a password or a whole file, and produces a fixed 160-bit digest. NIST published it in 1993, and it was used for years to check file integrity and sign data. It is no longer considered safe against collision attacks, but it is still a clear way to learn how hash functions are built.</p></div>
+          <h2 id="how" class="reveal"><span class="n">02</span>How it works</h2>
+          <div class="reveal"><ul class="ticks"><li><b>Padding:</b> append a 1 bit, then 0 bits, then the original length, so the message is a multiple of 512 bits.</li><li><b>Initialization:</b> set five 32-bit registers, A to E, to fixed starting values.</li><li><b>Processing:</b> split the message into 512-bit blocks, expand each into words, and run 80 rounds of logical operations and rotations over the registers.</li></ul></div>
+          <h2 id="code" class="reveal"><span class="n">03</span>A look at the code</h2>
+          <div class="reveal"><p>Each block of 20 rounds uses its own logic function and constant:</p><pre><code><span class="c">// Round function f(t; B, C, D), FIPS 180-1</span>
+<span class="k">unsigned int</span> f(<span class="k">unsigned int</span> t, <span class="k">unsigned int</span> B, <span class="k">unsigned int</span> C, <span class="k">unsigned int</span> D) {
+    <span class="k">if</span> (t &lt;= 19) <span class="k">return</span> (B &amp; C) | ((~B) &amp; D);
+    <span class="k">if</span> (t &lt;= 39) <span class="k">return</span> B ^ C ^ D;
+    <span class="k">if</span> (t &lt;= 59) <span class="k">return</span> (B &amp; C) | (B &amp; D) | (C &amp; D);
+    <span class="k">return</span> B ^ C ^ D;                    <span class="c">// 60..79</span>
+}
+
+<span class="c">// Constant word K(t) for each block of 20 rounds</span>
+<span class="k">unsigned int</span> k(<span class="k">unsigned int</span> t) {
+    <span class="k">if</span> (t &lt;= 19) <span class="k">return</span> <span class="s">0x5A827999</span>;
+    <span class="k">if</span> (t &lt;= 39) <span class="k">return</span> <span class="s">0x6ED9EBA1</span>;
+    <span class="k">if</span> (t &lt;= 59) <span class="k">return</span> <span class="s">0x8F1BBCDC</span>;
+    <span class="k">return</span> <span class="s">0xCA62C1D6</span>;
+}</code></pre></div>
+          <h2 id="learned" class="reveal"><span class="n">04</span>What I learned</h2>
+          <div class="reveal"><p>Bit manipulation in C, reading a formal specification closely, and what makes a hash function hard to reverse.</p></div>
+          <a class="next" href="../pokemon-gui/"><div><span>Next project</span><b>Pokémon GUI</b></div><i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </section>
     </main>
+
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> Hok Wai Chan</span><a href="https://github.com/hokwaichan" target="_blank" rel="noopener">github.com/hokwaichan</a></div>
+    </footer>
 
     <script src="../../../js/main.js"></script>
   </body>
