@@ -359,9 +359,9 @@ footer .credits a { text-decoration: underline; text-underline-offset: 2px; }
   .hero-actions .btn { width: 100%; justify-content: center; }
   .contact .btn-primary { font-size: .88rem; }
   .facts { gap: 1.5rem; }
-  .filters { flex-wrap: nowrap; overflow-x: auto; margin-inline: -1.5rem; padding: .3rem 1.5rem .6rem; scrollbar-width: none; -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity; }
-  .filters::-webkit-scrollbar { display: none; }
-  .filter { flex: none; scroll-snap-align: start; }
+  /* phones: the chips wrap onto a second line instead of running off the screen */
+  .filters { gap: .45rem; }
+  .filter { font-size: .78rem; padding: .45rem .85rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -572,9 +572,9 @@ a.lane:hover .lane-name b { color: var(--c); }
   .tk-stub::before, .tk-stub::after { display: none; }
 }
 @media (max-width: 620px) {
-  .life-jump { flex-wrap: nowrap; overflow-x: auto; margin-inline: -1.5rem; padding-inline: 1.5rem; scrollbar-width: none; }
-  .life-jump::-webkit-scrollbar { display: none; }
-  .life-jump a { flex: none; }
+  /* phones: the section chips wrap instead of running off the screen */
+  .life-jump { flex-wrap: wrap; gap: .4rem; padding: .6rem 0; }
+  .life-jump a { font-size: .76rem; padding: .35rem .8rem; min-height: 36px; gap: .4rem; }
   .trip-stats { grid-template-columns: 1fr 1fr; }
   .trip-stats div:nth-child(3) { border-left: 0; }
   .trip-stats div:nth-child(n+3) { border-top: 1px solid var(--line); }
