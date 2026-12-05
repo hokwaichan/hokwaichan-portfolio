@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gather · Hok Wai Chan</title>
+    <meta name="description" content="A church connection app: churches post events, members see what&#x27;s happening, and anyone can find a church near them, in four languages." />
+    <meta property="og:title" content="Gather · Hok Wai Chan" />
+    <meta property="og:description" content="A church connection app: churches post events, members see what&#x27;s happening, and anyone can find a church near them, in four languages." />
+    <meta property="og:image" content="https://github.com/hokwaichan.png" />
+    <meta name="theme-color" content="#0a0e13" />
+    <link rel="icon" href="https://github.com/hokwaichan.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="../../../styles/main.css" />
+    <script src="../../../js/theme.js"></script>
+  </head>
+  <body data-page="projects">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a href="../../../index.html" class="mark" aria-label="Hok Wai Chan, home">hwc<span>.dev</span></a>
+        <div class="nav-links" id="nav-links">
+          <a href="../../../index.html#experience" data-nav="experience">Experience</a>
+          <a href="../../../projects.html" data-nav="projects">Projects</a>
+          <a href="../../../papers.html" data-nav="papers">Research</a>
+          <a href="../../../life.html" data-nav="life">Life</a>
+          <a href="../../../index.html#contact">Contact</a>
+          <a href="../../../content/resume/Resume.pdf" target="_blank" class="only-mobile">Résumé</a>
+        </div>
+        <div class="nav-end">
+          <a href="../../../content/resume/Resume.pdf" class="btn btn-ghost btn-sm" target="_blank"><i class="fas fa-file-arrow-down"></i> Résumé</a>
+          <button class="theme-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"><i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i></button>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
+        </div>
+      </div>
+    </nav>
+
+    <header class="page-head">
+      <canvas class="net" aria-hidden="true"></canvas>
+      <div class="wrap" data-enter>
+        <a href="../../../projects.html" class="back"><i class="fas fa-arrow-left"></i> All projects</a>
+        <p class="eyebrow">Web app · Full stack</p>
+        <h1>Gather</h1>
+        <p class="lede">A church connection app: churches post events, members see what&#x27;s happening, and anyone can find a church near them, in four languages.</p>
+        <div class="facts"><div><span>When</span><b>Oct 2026</b></div><div><span>Status</span><b>Trial, on sample data</b></div><div><span>Stack</span><b>Next.js · Supabase · Leaflet</b></div></div>
+        <div class="detail-actions"><a class="btn btn-primary" href="https://gather-church-sigma.vercel.app" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Visit the app</a></div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="detail">
+        <div class="wrap">
+          <nav class="toc" aria-label="On this page"><a href="#what">What it does</a><a href="#roles">Five roles</a><a href="#languages">Four languages</a><a href="#stack">How it&#x27;s built</a></nav>
+          <article class="prose">
+          <figure class="shot reveal"><img src="images/cover.jpg" alt="Gather homepage: gather with your church family" loading="lazy" /></figure>
+          <h2 id="what" class="reveal"><span class="n">01</span>What it does</h2>
+          <div class="reveal"><ul class="ticks"><li><b>Events</b> are public or members-only, and always shown in the church's own time zone.</li><li><b>A church directory</b> by state and city or on a map. Real Hawaiʻi churches come from OpenStreetMap as unclaimed listings until a church registers.</li><li><b>Membership</b> by invite code, or by asking to join and waiting for approval.</li><li><b>Church admins</b> manage members, roles, invites, events and their church profile. A platform admin approves churches.</li></ul></div>
+          <h2 id="roles" class="reveal"><span class="n">02</span>Five roles</h2>
+          <div class="reveal"><p>A <b>visitor</b> sees public events, church pages and the directory. A <b>member</b> also sees their churches' members-only events. <b>Church staff</b> create events and approve ordinary members, a <b>church admin</b> also handles roles, invites and the church profile, and the <b>platform admin</b> approves or suspends churches. An event's address can stay hidden until someone RSVPs.</p></div>
+          <h2 id="languages" class="reveal"><span class="n">03</span>Four languages</h2>
+          <div class="reveal"><p>Every screen is in English, Traditional Chinese, Japanese and Korean. Churches write events in the languages they use; if a reader's language is missing, another is shown with an “original language” label.</p><div class="shots wide"><figure class="shot reveal"><img src="images/japanese.jpg" alt="Gather homepage in Japanese" loading="lazy" /></figure><figure class="shot reveal"><img src="images/about.jpg" alt="Gather About page: helping churches gather" loading="lazy" /></figure></div></div>
+          <h2 id="stack" class="reveal"><span class="n">04</span>How it&#x27;s built</h2>
+          <div class="reveal"><p>Next.js 16 with TypeScript, Tailwind CSS and shadcn/ui, next-intl for the languages, and Supabase for sign-in, file storage and a Postgres database with <b>row-level security</b> for the five roles. Maps use Leaflet with OpenStreetMap, tests use Vitest and Playwright, and it all runs on free tiers.</p><p>Next on the list: RSVPs, reminders and emails, then donations.</p></div>
+          <a class="next" href="../inspiralor/"><div><span>Next project</span><b>Inspiralor</b></div><i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> Hok Wai Chan</span><a href="https://github.com/hokwaichan" target="_blank" rel="noopener">github.com/hokwaichan</a></div>
+    </footer>
+
+    <script src="../../../js/main.js"></script>
+  </body>
+</html>

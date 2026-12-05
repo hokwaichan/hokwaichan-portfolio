@@ -3,237 +3,274 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hok Wai Chan - Portfolio</title>
+    <title>Hok Wai Chan · Software Developer &amp; ML Researcher</title>
+    <meta name="description" content="Hok Wai Chan is a software developer in Honolulu: systems analyst at the Honolulu Police Department, former developer at VolunteerAlly, and computer vision researcher." />
+    <meta property="og:title" content="Hok Wai Chan · Software Developer &amp; ML Researcher" />
+    <meta property="og:description" content="Internal tools at HPD, web apps for nonprofits, and computer vision research. Based in Honolulu." />
+    <meta property="og:image" content="https://github.com/hokwaichan.png" />
+    <meta name="theme-color" content="#0a0e13" />
+    <link rel="icon" href="https://github.com/hokwaichan.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="styles/main.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
-    <style>
-      h1 {
-        font-size: 1.5em;
-        margin-bottom: 10px;
-      }
-      p {
-        font-size: 0.9em;
-        line-height: 1.6;
-      }
-      .contact-info {
-        font-size: 0.8em;
-        margin-top: 20px;
-      }
-      h2 {
-        font-size: 1em;
-        margin-bottom: 20px;
-      }
-    </style>
+    <script src="js/theme.js"></script>
   </head>
-  <body>
-    <header class="header-container">
-      <nav>
-        <ul>
-          <li><a href="index.html#about">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="papers.html">Papers</a></li>
-          <li>
-            <a href="content/resume/Resume.pdf" target="_blank">Resume</a>
-          </li>
-        </ul>
-      </nav>
+  <body data-page="home">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a href="index.html" class="mark" aria-label="Hok Wai Chan, home">hwc<span>.dev</span></a>
+        <div class="nav-links" id="nav-links">
+          <a href="index.html#experience" data-nav="experience">Experience</a>
+          <a href="projects.html" data-nav="projects">Projects</a>
+          <a href="papers.html" data-nav="papers">Research</a>
+          <a href="life.html" data-nav="life">Life</a>
+          <a href="index.html#contact">Contact</a>
+          <a href="content/resume/Resume.pdf" target="_blank" class="only-mobile">Résumé</a>
+        </div>
+        <div class="nav-end">
+          <a href="content/resume/Resume.pdf" class="btn btn-ghost btn-sm" target="_blank"><i class="fas fa-file-arrow-down"></i> Résumé</a>
+          <button class="theme-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"><i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i></button>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero" id="top">
+      <canvas class="net" aria-hidden="true"></canvas>
+      <div class="wrap" data-enter>
+        <p class="eyebrow"><span class="dot"></span>Honolulu, HI · Software developer &amp; ML researcher</p>
+        <h1>Hok Wai<br /><span class="grad">Chan</span></h1>
+        <p class="typed" aria-live="off">&gt; <span class="t" id="typed" data-lines='["keeps the Honolulu Police Department&#39;s systems running","built gamification features for VolunteerAlly","trains vision models on Mars rover imagery","co-authored an ICCV 2025 workshop paper"]'>keeps the Honolulu Police Department's systems running</span><span class="caret">&nbsp;</span></p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">See my work <i class="fas fa-arrow-right"></i></a>
+          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b data-count="3">3</b><span>roles in Honolulu</span></div>
+          <div class="stat"><b data-count="4">4</b><span>research papers</span></div>
+          <div class="stat"><b data-count="25">25</b><span>projects shipped</span></div>
+        </div>
+      </div>
+      <a href="#experience" class="scroll-cue" aria-label="Scroll to experience"><i class="fas fa-chevron-down"></i></a>
     </header>
 
-    <main>
-      <section id="about" class="about-section">
-        <div class="about-content animate-on-scroll">
-          <div class="profile">
-            <img
-              src="https://github.com/hokwaichan.png"
-              alt="Hok Wai Chan"
-              class="profile-image"
-            />
-            <h1>Hok Wai Chan</h1>
-            <p class="title">Software Developer & Graduate Student</p>
-            <div class="contact-info">
-              <a href="mailto:hokwai@hawaii.edu"
-                ><i class="fas fa-envelope"></i> Email</a
-              >
-              <a href="https://www.linkedin.com/in/hok-wai-chan-91655525b/"
-                ><i class="fab fa-linkedin"></i> LinkedIn</a
-              >
-              <a href="https://github.com/hokwaichan"
-                ><i class="fab fa-github"></i> GitHub</a
-              >
-            </div>
-          </div>
-          <div class="bio">
-            <h2>Background</h2>
-            <p>
-              I am a passionate software developer with a Master's degree in Computer Science from the University of Hawaiʻi at Mānoa. My work focuses on web development, machine learning, and software engineering, with experience in both academic research and practical development.
-            </p>
+    <main id="main">
+      <section id="experience">
+        <div class="wrap">
+          <div class="sec-head reveal"><span class="num">01</span><h2>Experience</h2><span class="rule"></span></div>
+          <div class="timeline">
+            <span class="track"></span><span class="fill"></span>
+
+            <article class="job">
+              <div><p class="when">Jan 2026 — now</p><span class="badge">● current</span></div>
+              <div>
+                <h3>Data Processing Systems Analyst</h3>
+                <p class="org">Honolulu Police Department · IT Division</p>
+                <p class="about">I maintain and develop the internal applications and systems the department runs on.</p>
+                <ul class="ticks">
+                  <li><b>Application development:</b> internal department apps in PHP, Laravel and SQL Server.</li>
+                  <li><b>Systems support:</b> the dispatch (CAD) system, Snap365 and other vendor applications.</li>
+                  <li><b>Reporting:</b> build and maintain Crystal Reports for department staff.</li>
+                  <li><b>Access &amp; troubleshooting:</b> manage IT access for personnel and fix technical issues.</li>
+                </ul>
+                <div class="chips"><span class="chip">PHP</span><span class="chip">Laravel</span><span class="chip">SQL Server</span><span class="chip">Crystal Reports</span></div>
+              </div>
+            </article>
+
+            <article class="job">
+              <div><p class="when">Dec 2024 — Oct 2026</p></div>
+              <div>
+                <h3>Software Developer</h3>
+                <p class="org">VolunteerAlly · nonprofit</p>
+                <p class="about">VolunteerAlly connects volunteers with community organizations across Hawaiʻi.</p>
+                <ul class="ticks">
+                  <li>Built the gamification system for the new Next.js site, plus the pages around it.</li>
+                  <li>Designed the Node.js and MongoDB APIs that power it.</li>
+                  <li>Turned Figma designs from the design and marketing teams into working features.</li>
+                  <li>Improved event discovery, the RSVP flow and organization search.</li>
+                  <li>Planned weekly with a small team, and volunteered with them every month.</li>
+                </ul>
+                <div class="chips"><span class="chip">Next.js</span><span class="chip">React</span><span class="chip">Node.js</span><span class="chip">MongoDB</span><span class="chip">Vercel</span><span class="chip">Figma</span></div>
+              </div>
+            </article>
+
+            <article class="job">
+              <div><p class="when">Jul 2023 — May 2025</p></div>
+              <div>
+                <h3>Web App Developer</h3>
+                <p class="org">UH Groupings · University of Hawaiʻi</p>
+                <p class="about">UH Groupings manages the University of Hawaiʻi's group affiliations and access, built on Grouper.</p>
+                <ul class="ticks">
+                  <li>Added features to the Java APIs and made them faster.</li>
+                  <li>Wrote unit and integration tests in Java and Jasmine, Selenium tests, and BlazeMeter load tests.</li>
+                  <li>Checked the UI for ADA compliance.</li>
+                  <li>Kept the AngularJS UI running while helping build its React replacement.</li>
+                </ul>
+                <div class="chips"><span class="chip">Java</span><span class="chip">AngularJS</span><span class="chip">React</span><span class="chip">Jasmine</span><span class="chip">Selenium</span><span class="chip">JaCoCo</span></div>
+              </div>
+            </article>
+
+            <p class="tl-label reveal">Before software · part-time restaurant and bakery jobs in Honolulu</p>
+
+            <article class="job small">
+              <div><p class="when">Jan 2019 — Mar 2020</p></div>
+              <div>
+                <h3>Server and Busser</h3>
+                <p class="org">Tanaka of Tokyo · Waikīkī</p>
+                <p class="about">Took orders, served food and drinks, cleared and reset tables, and kept the water and drink stations stocked.</p>
+              </div>
+            </article>
+
+            <article class="job small">
+              <div><p class="when">Oct 2018 — Mar 2019</p></div>
+              <div>
+                <h3>Food Prep</h3>
+                <p class="org">Musubi Cafe · Waikīkī</p>
+                <p class="about">Prepared and cooked food, rolled musubi, and cleaned work areas and equipment.</p>
+              </div>
+            </article>
+
+            <article class="job small">
+              <div><p class="when">Aug 2018 — Dec 2018</p></div>
+              <div>
+                <h3>Food Prep</h3>
+                <p class="org">Tempura Fuji · Ala Moana</p>
+                <p class="about">Prepared ingredients, reheated dishes and kept the kitchen clean and organized through a busy season.</p>
+              </div>
+            </article>
+
+            <article class="job small">
+              <div><p class="when">May 2018 — Jun 2018</p></div>
+              <div>
+                <h3>Bakery Worker</h3>
+                <p class="org">Honu Bakery · Kalihi</p>
+                <p class="about">Prepared and rolled dough for bread and other baked goods.</p>
+              </div>
+            </article>
           </div>
         </div>
+      </section>
 
-        <div class="resume-content animate-on-scroll">
-          <div class="resume-header">
-            <a href="content/resume/Resume.pdf" class="download-button"
-              ><i class="fas fa-download"></i> Download Full Resume</a
-            >
+      <section id="work">
+        <div class="wrap">
+          <div class="sec-head reveal"><span class="num">02</span><h2>Selected work</h2><span class="rule"></span></div>
+          <div class="grid">
+            <a class="card wide reveal" href="content/projects/skyshard-online/">
+              <span class="go" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
+              <div class="img"><img src="content/projects/skyshard-online/images/world.jpg" alt="Skyshard Online: the player beside a waypoint crystal in a village on a floating isle" loading="lazy" /></div>
+              <div class="body"><span class="kind">Game · 3D MMORPG</span><h3>Skyshard Online</h3><p>A browser 3D action MMORPG: climb floating sky-isles and beat each floor's guardian, alone or with other players over WebSockets.</p></div>
+            </a>
+            <a class="card reveal" href="content/projects/neon-drift/">
+              <span class="go" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
+              <div class="img"><img src="content/projects/neon-drift/images/run.jpg" alt="Neon Drift: a ship racing between neon pillars towards a synthwave sun" loading="lazy" /></div>
+              <div class="body"><span class="kind">Game · WebGL2</span><h3>Neon Drift</h3><p>A synthwave runner in raw WebGL2 with instanced rendering and an anti-aliased neon grid, in one HTML file.</p></div>
+            </a>
+            <a class="card reveal" href="content/projects/3d-chess/">
+              <span class="go" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
+              <div class="img"><img src="content/projects/3d-chess/images/cover.jpg" alt="3D chess board floating in space with the sketched giant opponent behind it" loading="lazy" /></div>
+              <div class="body"><span class="kind">Game · 3D</span><h3>3D Chess</h3><p>Play the computer, a friend, or someone online, on a board floating in space. The AI searches in a Web Worker.</p></div>
+            </a>
+            <a class="card reveal" href="content/projects/tradeschool/">
+              <span class="go" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
+              <div class="img"><img src="content/projects/tradeschool/images/charts.jpg" alt="TradeSchool chart screen with BTC/USDT candles and a paper-trading order ticket" loading="lazy" /></div>
+              <div class="body"><span class="kind">Learning app · Trading</span><h3>TradeSchool</h3><p>86 lessons, live charts and paper trading with simulated money, all in the browser, in English and 繁體中文.</p></div>
+            </a>
+            <a class="card reveal" href="content/projects/gather-church/">
+              <span class="go" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
+              <div class="img"><img src="content/projects/gather-church/images/cover.jpg" alt="Gather homepage: gather with your church family" loading="lazy" /></div>
+              <div class="body"><span class="kind">Web app · Full stack</span><h3>Gather</h3><p>Churches post events, members follow along, and visitors find a church on the map. Four languages, with Supabase row-level security.</p></div>
+            </a>
           </div>
+          <p class="sec-foot reveal"><a href="projects.html" class="btn btn-ghost">All 25 projects <i class="fas fa-arrow-right"></i></a></p>
+        </div>
+      </section>
 
-          <div class="experience-section">
-            <h3 id="experience">
-              <i class="fas fa-briefcase"></i> Professional Experience
-            </h3>
-            <div class="timeline">
-              <div class="timeline-item">
-                <h4>Software Developer</h4>
-                <p class="company">VolunteerAlly | Honolulu, HI</p>
-                <p class="duration">December 2024 - Present</p>
-                <ul>
-                  <li>
-                    Developing front-end features using React and Next.js for a
-                    nonprofit volunteer-matching platform
-                  </li>
-                  <li>
-                    Enhancing UI/UX for event discovery, RSVP flow, and
-                    organization search
-                  </li>
-                  <li>
-                    Collaborating with an agile team to streamline the volunteer
-                    experience
-                  </li>
-                </ul>
+      <section id="research">
+        <div class="wrap">
+          <div class="sec-head reveal"><span class="num">03</span><h2>Research</h2><span class="rule"></span></div>
+          <div class="papers">
+            <a class="paper reveal" href="papers.html#refractive-distortions"><span class="yr">2025</span><div><h3>Simulating Refractive Distortions and Weather-Induced Artifacts for Resource-Constrained Autonomous Perception</h3><p class="venue">ICCV 2025 · CV4DC Workshop</p></div><i class="fas fa-arrow-right arrow" aria-hidden="true"></i></a>
+            <a class="paper reveal" href="papers.html#document-retrieval"><span class="yr">2025</span><div><h3>Document Retrieval: Sparse, Dense and Hybrid Methods</h3><p class="venue">Information retrieval · BM25, Sentence-BERT, FAISS</p></div><i class="fas fa-arrow-right arrow" aria-hidden="true"></i></a>
+            <a class="paper reveal" href="papers.html#mars-segmentation"><span class="yr">2024</span><div><h3>Semantic Segmentation for Mars Terrain Analysis</h3><p class="venue">Computer vision · UH Mānoa</p></div><i class="fas fa-arrow-right arrow" aria-hidden="true"></i></a>
+            <a class="paper reveal" href="papers.html#jupyter-testing"><span class="yr">2024</span><div><h3>Unit Testing Practices in Jupyter Notebooks</h3><p class="venue">Software engineering · Team of 4</p></div><i class="fas fa-arrow-right arrow" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </section>
+
+      <section id="toolkit">
+        <div class="wrap">
+          <div class="sec-head reveal"><span class="num">04</span><h2>Toolkit</h2><span class="rule"></span></div>
+          <div class="skills reveal">
+            <div class="skill-col"><h3>// languages</h3><ul><li>Java</li><li>Python</li><li>JavaScript · TypeScript</li><li>PHP</li><li>SQL</li><li>C · C++ · C#</li><li>R · Assembly</li></ul></div>
+            <div class="skill-col"><h3>// web</h3><ul><li>Next.js · React</li><li>Laravel</li><li>Node.js</li><li>AngularJS</li><li>React Native</li><li>Tailwind CSS</li><li>Framer Motion</li></ul></div>
+            <div class="skill-col"><h3>// ml &amp; data</h3><ul><li>PyTorch</li><li>TensorFlow</li><li>NumPy · pandas</li><li>OpenCV</li><li>FAISS</li><li>COLMAP</li></ul></div>
+            <div class="skill-col"><h3>// data &amp; tools</h3><ul><li>SQL Server</li><li>PostgreSQL · MongoDB</li><li>Supabase · Vercel</li><li>Crystal Reports</li><li>Git · GitHub</li><li>Figma · Unity</li></ul></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="education">
+        <div class="wrap">
+          <div class="sec-head reveal"><span class="num">05</span><h2>Education &amp; honors</h2><span class="rule"></span></div>
+          <div class="two">
+            <div class="stack">
+              <div class="panel reveal">
+                <p class="when">2024 — 2025</p>
+                <h3>M.S. Computer Science</h3>
+                <p class="org">University of Hawaiʻi at Mānoa</p>
+                <p>Machine learning, human-centered AI, advanced data visualization, software quality, video game design.</p>
               </div>
-              <div class="timeline-item">
-                <h4>Web App Developer</h4>
-                <p class="company">UH Groupings | Honolulu, HI</p>
-                <p class="duration">July 2023 - May 2025</p>
-                <ul>
-                  <li>
-                    Designing and enhancing Java-based APIs, adding new features
-                    and improving performance
-                  </li>
-                  <li>
-                    Writing unit and integration tests using Java, Jasmine, and
-                    Selenium
-                  </li>
-                  <li>
-                    Maintaining legacy AngularJS UI and contributing to new
-                    React-based UI
-                  </li>
-                </ul>
+              <div class="panel reveal">
+                <p class="when">2022 — 2024</p>
+                <h3>B.S. Computer Science</h3>
+                <p class="org">University of Hawaiʻi at Mānoa</p>
+                <p>Algorithms, operating systems, databases, security, data networks, systems programming.</p>
               </div>
             </div>
-          </div>
-
-          <div class="skills-section">
-            <h3><i class="fas fa-code"></i> Technical Skills</h3>
-            <div class="skills-grid">
-              <div class="skill-category">
-                <h4>Programming Languages</h4>
-                <ul>
-                  <li>Java</li>
-                  <li>Python</li>
-                  <li>JavaScript/TypeScript</li>
-                  <li>C/C++</li>
-                  <li>SQL</li>
-                  <li>R</li>
-                  <li>Assembly</li>
-                  <li>HTML/CSS</li>
-                </ul>
+            <div class="stack">
+              <div class="panel reveal">
+                <p class="when">Spring 2023 · Spring 2024</p>
+                <h3>Mānoa Dean's List</h3>
+                <p>Recognized twice for academic performance at UH Mānoa.</p>
               </div>
-              <div class="skill-category">
-                <h4>Frameworks & Libraries</h4>
-                <ul>
-                  <li>React/Next.js</li>
-                  <li>AngularJS</li>
-                  <li>React Native</li>
-                  <li>React-Bootstrap</li>
-                  <li>Meteor</li>
-                  <li>Tailwind CSS</li>
-                  <li>Spring Boot</li>
-                </ul>
+              <div class="panel reveal">
+                <p class="when">2020 — 2022</p>
+                <h3>Phi Theta Kappa Honor Society</h3>
+                <p>Member of the international honor society for two-year college students.</p>
               </div>
-              <div class="skill-category">
-                <h4>Tools & Technologies</h4>
-                <ul>
-                  <li>Git/GitHub</li>
-                  <li>Unity</li>
-                  <li>Machine Learning</li>
-                  <li>Selenium/Jasmine</li>
-                  <li>Jira/Confluence</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-
-          <div class="education-section">
-            <h3><i class="fas fa-graduation-cap"></i> Education</h3>
-            <div class="education-container">
-              <div class="education-item">
-                <h4>Master of Science in Computer Science</h4>
-                <p class="institution">
-                  University of Hawaiʻi at Mānoa | Honolulu, HI
-                </p>
-                <p class="duration">08/2024 – 05/2025</p>
-                <p class="coursework">Relevant Coursework:</p>
-                <ul>
-                  <li>Software Engineering II</li>
-                  <li>Machine Learning</li>
-                  <li>Video Game Design</li>
-                  <li>Human-Centered AI</li>
-                  <li>Advanced-Data Visualization</li>
-                  <li>Software Quality & Maintenance</li>
-                  <li>Advanced Data Management</li>
-                  <li>Intro to Fusion</li>
-                </ul>
-              </div>
-              <div class="education-item">
-                <h4>Bachelor of Science in Computer Science</h4>
-                <p class="institution">
-                  University of Hawaiʻi at Mānoa | Honolulu, HI
-                </p>
-                <p class="duration">08/2022 – 05/2024</p>
-                <p class="coursework">Relevant Coursework:</p>
-                <ul>
-                  <li>Algorithms</li>
-                  <li>Software Engineering I</li>
-                  <li>Database Systems I</li>
-                  <li>Security and Trust I</li>
-                  <li>Machine-Level & Systems Programming</li>
-                  <li>Operating Systems</li>
-                  <li>Data Networks</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-
-          <div class="honors-section">
-            <h3><i class="fas fa-award"></i> Honors and Awards</h3>
-            <div class="honors-container">
-              <div class="honor-item">
-                <h4>Phi Theta Kappa Honor Society</h4>
-                <p class="honor-date">August 2020 – August 2022</p>
-                <p class="honor-description">
-                  Phi Theta Kappa Honor Society (ΦΘΚ or PTK) is the
-                  international honor society of students attending open-access
-                  institutions and seeking associate degrees, bachelor's
-                  degrees, or other college credentials.
-                </p>
-              </div>
-              <div class="honor-item">
-                <h4>Manoa Dean's List</h4>
-                <p class="honor-date">Spring 2023, Spring 2024</p>
-                <p class="honor-description">
-                  Recognized for academic excellence and outstanding performance
-                  in coursework.
-                </p>
-              </div>
+              <a class="panel reveal" href="content/projects/national-science-foundation-geopaths-impact/" style="display:block">
+                <p class="when">2021 — 2022</p>
+                <h3>NSF Geopaths · GP-IMPACT <i class="fas fa-arrow-right" style="font-size:.85rem;color:var(--accent)"></i></h3>
+                <p>Web designer and volunteer for the KCC STEM Expo and SURF research fair.</p>
+              </a>
             </div>
           </div>
         </div>
       </section>
+
+      <section class="contact" id="contact">
+        <div class="wrap reveal">
+          <p class="eyebrow">06 · what's next</p>
+          <h2>Let's build something.</h2>
+          <p>Happy to talk about software, research, or a project you're working on.</p>
+          <a href="mailto:hokwai199924@gmail.com" class="btn btn-primary"><i class="fas fa-envelope"></i> hokwai199924@gmail.com</a>
+          <div class="socials">
+            <a href="https://github.com/hokwaichan" aria-label="GitHub" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/hok-wai-chan-91655525b/" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+            <a href="content/resume/Resume.pdf" aria-label="Résumé (PDF)" target="_blank"><i class="fas fa-file-lines"></i></a>
+          </div>
+        </div>
+      </section>
     </main>
+
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> Hok Wai Chan</span><span>Honolulu, HI</span></div>
+    </footer>
+
     <script src="js/main.js"></script>
   </body>
 </html>

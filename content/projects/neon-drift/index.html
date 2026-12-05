@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Drift · Hok Wai Chan</title>
+    <meta name="description" content="A synthwave runner: steer between neon pillars, dodge the blocks and grab the gold. Raw WebGL2, no libraries, one HTML file." />
+    <meta property="og:title" content="Neon Drift · Hok Wai Chan" />
+    <meta property="og:description" content="A synthwave runner: steer between neon pillars, dodge the blocks and grab the gold. Raw WebGL2, no libraries, one HTML file." />
+    <meta property="og:image" content="https://github.com/hokwaichan.png" />
+    <meta name="theme-color" content="#0a0e13" />
+    <link rel="icon" href="https://github.com/hokwaichan.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="../../../styles/main.css" />
+    <script src="../../../js/theme.js"></script>
+  </head>
+  <body data-page="projects">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a href="../../../index.html" class="mark" aria-label="Hok Wai Chan, home">hwc<span>.dev</span></a>
+        <div class="nav-links" id="nav-links">
+          <a href="../../../index.html#experience" data-nav="experience">Experience</a>
+          <a href="../../../projects.html" data-nav="projects">Projects</a>
+          <a href="../../../papers.html" data-nav="papers">Research</a>
+          <a href="../../../life.html" data-nav="life">Life</a>
+          <a href="../../../index.html#contact">Contact</a>
+          <a href="../../../content/resume/Resume.pdf" target="_blank" class="only-mobile">Résumé</a>
+        </div>
+        <div class="nav-end">
+          <a href="../../../content/resume/Resume.pdf" class="btn btn-ghost btn-sm" target="_blank"><i class="fas fa-file-arrow-down"></i> Résumé</a>
+          <button class="theme-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"><i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i></button>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
+        </div>
+      </div>
+    </nav>
+
+    <header class="page-head">
+      <canvas class="net" aria-hidden="true"></canvas>
+      <div class="wrap" data-enter>
+        <a href="../../../projects.html" class="back"><i class="fas fa-arrow-left"></i> All projects</a>
+        <p class="eyebrow">Game · WebGL2</p>
+        <h1>Neon Drift</h1>
+        <p class="lede">A synthwave runner: steer between neon pillars, dodge the blocks and grab the gold. Raw WebGL2, no libraries, one HTML file.</p>
+        <div class="facts"><div><span>When</span><b>Nov 2026</b></div><div><span>Type</span><b>Personal project</b></div><div><span>Stack</span><b>WebGL2 · GLSL</b></div></div>
+        <div class="detail-actions"><a class="btn btn-primary" href="https://hokwaichan.github.io/neon-drift/" target="_blank" rel="noopener"><i class="fas fa-play"></i> Play now</a><a class="btn btn-ghost" href="https://github.com/hokwaichan/neon-drift" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a></div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="detail">
+        <div class="wrap">
+          <nav class="toc" aria-label="On this page"><a href="#play">Playing</a><a href="#render">Rendering</a></nav>
+          <article class="prose">
+          <figure class="shot reveal"><img src="images/cover.jpg" alt="Neon Drift: a ship racing over a neon grid towards a synthwave sun" loading="lazy" /></figure>
+          <h2 id="play" class="reveal"><span class="n">01</span>Playing</h2>
+          <div class="reveal"><p>The track scrolls towards a setting synthwave sun. Steer with the arrow keys or A and D, or drag on a touch screen; Space or a tap starts and retries. A block ends the run, the speed climbs the longer you last, and your best score is saved in the browser.</p><figure class="shot reveal"><img src="images/run.jpg" alt="Neon Drift mid-run: the ship between glowing pillars, with the score and speed at the top" loading="lazy" /></figure></div>
+          <h2 id="render" class="reveal"><span class="n">02</span>Rendering</h2>
+          <div class="reveal"><ul class="ticks"><li>Instanced rendering (<code>drawArraysInstanced</code>) for every block, pillar, orb and particle.</li><li>A full-screen-triangle sky drawn from <code>gl_VertexID</code>, with no vertex buffer.</li><li>An anti-aliased grid using <code>fwidth</code>, neon edges drawn in the shader, and distance fog.</li></ul></div>
+          <a class="next" href="../archers-quest/"><div><span>Next project</span><b>Archer&#x27;s Quest</b></div><i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> Hok Wai Chan</span><a href="https://github.com/hokwaichan" target="_blank" rel="noopener">github.com/hokwaichan</a></div>
+    </footer>
+
+    <script src="../../../js/main.js"></script>
+  </body>
+</html>

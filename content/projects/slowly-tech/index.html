@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Slowly Tech · Hok Wai Chan</title>
+    <meta name="description" content="The website for Slowly Tech: patient, in-home tech help for seniors on Oʻahu, in English, Cantonese and Mandarin." />
+    <meta property="og:title" content="Slowly Tech · Hok Wai Chan" />
+    <meta property="og:description" content="The website for Slowly Tech: patient, in-home tech help for seniors on Oʻahu, in English, Cantonese and Mandarin." />
+    <meta property="og:image" content="https://github.com/hokwaichan.png" />
+    <meta name="theme-color" content="#0a0e13" />
+    <link rel="icon" href="https://github.com/hokwaichan.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="../../../styles/main.css" />
+    <script src="../../../js/theme.js"></script>
+  </head>
+  <body data-page="projects">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a href="../../../index.html" class="mark" aria-label="Hok Wai Chan, home">hwc<span>.dev</span></a>
+        <div class="nav-links" id="nav-links">
+          <a href="../../../index.html#experience" data-nav="experience">Experience</a>
+          <a href="../../../projects.html" data-nav="projects">Projects</a>
+          <a href="../../../papers.html" data-nav="papers">Research</a>
+          <a href="../../../life.html" data-nav="life">Life</a>
+          <a href="../../../index.html#contact">Contact</a>
+          <a href="../../../content/resume/Resume.pdf" target="_blank" class="only-mobile">Résumé</a>
+        </div>
+        <div class="nav-end">
+          <a href="../../../content/resume/Resume.pdf" class="btn btn-ghost btn-sm" target="_blank"><i class="fas fa-file-arrow-down"></i> Résumé</a>
+          <button class="theme-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"><i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i></button>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
+        </div>
+      </div>
+    </nav>
+
+    <header class="page-head">
+      <canvas class="net" aria-hidden="true"></canvas>
+      <div class="wrap" data-enter>
+        <a href="../../../projects.html" class="back"><i class="fas fa-arrow-left"></i> All projects</a>
+        <p class="eyebrow">Website · Small business</p>
+        <h1>Slowly Tech</h1>
+        <p class="lede">The website for Slowly Tech: patient, in-home tech help for seniors on Oʻahu, in English, Cantonese and Mandarin.</p>
+        <div class="facts"><div><span>When</span><b>Nov 2026</b></div><div><span>Role</span><b>Design and development</b></div><div><span>Stack</span><b>HTML · Vercel Functions · Neon Postgres</b></div></div>
+        <div class="detail-actions"><a class="btn btn-primary" href="https://slowly-tech.vercel.app" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Visit the site</a></div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="detail">
+        <div class="wrap">
+          <nav class="toc" aria-label="On this page"><a href="#site">The public site</a><a href="#design">Designed for older eyes and hands</a><a href="#behind">Behind the page</a></nav>
+          <article class="prose">
+          <figure class="shot reveal"><img src="images/cover.jpg" alt="Slowly Tech homepage: tech help at home for seniors" loading="lazy" /></figure>
+          <h2 id="site" class="reveal"><span class="n">01</span>The public site</h2>
+          <div class="reveal"><ul class="ticks"><li>One static page with no build step: services, prices, how a visit works, booking, about, and questions, in three languages.</li><li>The booking form turns a visitor's choices into a pre-filled text message or email.</li><li>Its illustrations are drawn by a script in the repo, and there's a printable flyer to match.</li></ul><div class="shots wide"><figure class="shot reveal"><img src="images/services.jpg" alt="Slowly Tech services: phones and tablets, video calls, scam checks, wifi and printers, photo backup and health apps" loading="lazy" /></figure><figure class="shot reveal"><img src="images/how.jpg" alt="Slowly Tech: how a visit works, in three steps" loading="lazy" /></figure><figure class="shot reveal"><img src="images/prices.jpg" alt="Slowly Tech prices: remote help, a home visit and the monthly Tech Buddy plan" loading="lazy" /></figure><figure class="shot reveal"><img src="images/flyer.jpg" alt="The top of the printable Slowly Tech flyer, in English and Chinese" loading="lazy" /></figure></div></div>
+          <h2 id="design" class="reveal"><span class="n">02</span>Designed for older eyes and hands</h2>
+          <div class="reveal"><p>The audience is seniors and their families, so the page stays calm: large type, high contrast, one idea per section, and plain words instead of tech terms. Booking is a four-step form that asks one thing at a time (what you need, which days, what time, how to reach you), and a language switch in the header changes every line between English, Traditional Chinese and Simplified Chinese. The services list speaks to real worries, such as spotting fake calls and texts, and setting up telehealth and Med-QUEST.</p></div>
+          <h2 id="behind" class="reveal"><span class="n">03</span>Behind the page</h2>
+          <div class="reveal"><p>A small private area runs as <b>Vercel serverless functions</b> on a <b>Neon Postgres</b> database: an admin dashboard with the client list, notes, CSV import, analytics and a map, and accounts where clients see their own details and visit log.</p><p>Client data lives only in the database. Every API route checks the session on the server, and a client can only ever read their own record.</p></div>
+          <a class="next" href="../gather-church/"><div><span>Next project</span><b>Gather</b></div><i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> Hok Wai Chan</span><a href="https://github.com/hokwaichan" target="_blank" rel="noopener">github.com/hokwaichan</a></div>
+    </footer>
+
+    <script src="../../../js/main.js"></script>
+  </body>
+</html>

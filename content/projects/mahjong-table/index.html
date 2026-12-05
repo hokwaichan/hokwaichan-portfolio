@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mahjong Table · Hok Wai Chan</title>
+    <meta name="description" content="Four-player Hong Kong-style mahjong in the browser. Host a table, share the link, and play with friends, with no accounts, installs or game server." />
+    <meta property="og:title" content="Mahjong Table · Hok Wai Chan" />
+    <meta property="og:description" content="Four-player Hong Kong-style mahjong in the browser. Host a table, share the link, and play with friends, with no accounts, installs or game server." />
+    <meta property="og:image" content="https://github.com/hokwaichan.png" />
+    <meta name="theme-color" content="#0a0e13" />
+    <link rel="icon" href="https://github.com/hokwaichan.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="../../../styles/main.css" />
+    <script src="../../../js/theme.js"></script>
+  </head>
+  <body data-page="projects">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a href="../../../index.html" class="mark" aria-label="Hok Wai Chan, home">hwc<span>.dev</span></a>
+        <div class="nav-links" id="nav-links">
+          <a href="../../../index.html#experience" data-nav="experience">Experience</a>
+          <a href="../../../projects.html" data-nav="projects">Projects</a>
+          <a href="../../../papers.html" data-nav="papers">Research</a>
+          <a href="../../../life.html" data-nav="life">Life</a>
+          <a href="../../../index.html#contact">Contact</a>
+          <a href="../../../content/resume/Resume.pdf" target="_blank" class="only-mobile">Résumé</a>
+        </div>
+        <div class="nav-end">
+          <a href="../../../content/resume/Resume.pdf" class="btn btn-ghost btn-sm" target="_blank"><i class="fas fa-file-arrow-down"></i> Résumé</a>
+          <button class="theme-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"><i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i></button>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
+        </div>
+      </div>
+    </nav>
+
+    <header class="page-head">
+      <canvas class="net" aria-hidden="true"></canvas>
+      <div class="wrap" data-enter>
+        <a href="../../../projects.html" class="back"><i class="fas fa-arrow-left"></i> All projects</a>
+        <p class="eyebrow">Game · Multiplayer</p>
+        <h1>Mahjong Table</h1>
+        <p class="lede">Four-player Hong Kong-style mahjong in the browser. Host a table, share the link, and play with friends, with no accounts, installs or game server.</p>
+        <div class="facts"><div><span>When</span><b>Nov 2026</b></div><div><span>Type</span><b>Personal project</b></div><div><span>Stack</span><b>JavaScript · MQTT · Web Crypto</b></div></div>
+        <div class="detail-actions"><a class="btn btn-primary" href="https://mahjong-table-two.vercel.app" target="_blank" rel="noopener"><i class="fas fa-play"></i> Play now</a></div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="detail">
+        <div class="wrap">
+          <nav class="toc" aria-label="On this page"><a href="#play">A game with friends</a><a href="#turn">A turn</a><a href="#rules">Real rules</a><a href="#tech">No game server</a></nav>
+          <article class="prose">
+          <figure class="shot reveal"><img src="images/cover.jpg" alt="Mahjong Table lobby: host a new table or join with a code" loading="lazy" /></figure>
+          <h2 id="play" class="reveal"><span class="n">01</span>A game with friends</h2>
+          <div class="reveal"><ul class="ticks"><li>Host a table and send the link. Each friend who opens it takes a seat.</li><li><b>Bots</b> fill empty seats, hand a seat back when a friend joins late, and play for anyone who disconnects until they return.</li><li>Table chat with one-tap reactions, a shuffle and dice animation, and a hand you can drag into your own order.</li><li>Laid out like a real table, and it fits on one phone screen.</li></ul><div class="shots wide"><figure class="shot reveal"><img src="images/table.jpg" alt="Mahjong Table: a hosted table with its invite link, one player seated and three seats waiting" loading="lazy" /></figure><figure class="shot reveal"><img src="images/shuffle.jpg" alt="Mahjong Table: the shuffle animation at the start of a hand" loading="lazy" /></figure><figure class="shot reveal"><img src="images/game.jpg" alt="Mahjong Table: a hand in progress against three bots, with the player&#x27;s tiles along the bottom" loading="lazy" /></figure></div></div>
+          <h2 id="turn" class="reveal"><span class="n">02</span>A turn</h2>
+          <div class="reveal"><p>On your turn, tap a tile, then tap the gold Discard button above it (or tap the tile again). When someone else discards, buttons appear for Win, Kong, Pung, Chow or Pass, and you have 20 seconds to choose.</p></div>
+          <h2 id="rules" class="reveal"><span class="n">03</span>Real rules</h2>
+          <div class="reveal"><p>136 tiles, chow from the left, pung and kong from anyone, and claim priority of win, then kong or pung, then chow. Winning hands include Seven Pairs and Thirteen Orphans, scored in faan (capped at 13) and paid at 2 to the power of the faan.</p></div>
+          <h2 id="tech" class="reveal"><span class="n">04</span>No game server</h2>
+          <div class="reveal"><p>The game logic runs in the host's browser. Moves travel through a public <b>MQTT</b> relay over secure WebSockets, with fallback brokers, and each player only receives their own hand. Every message is encrypted with <b>AES-GCM</b> using a key derived from the table code, so the relay only sees scrambled data. If the host refreshes, the game resumes from local storage.</p><p>The trade-off is that the host has to keep the tab open: if the host leaves, the table pauses until they come back. Flower and season tiles and robbing a kong aren't in yet.</p></div>
+          <a class="next" href="../red-sector/"><div><span>Next project</span><b>Red Sector</b></div><i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> Hok Wai Chan</span><a href="https://github.com/hokwaichan" target="_blank" rel="noopener">github.com/hokwaichan</a></div>
+    </footer>
+
+    <script src="../../../js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hibi Japanese · Hok Wai Chan</title>
+    <meta name="description" content="A Japanese learning app from zero to JLPT N4, made for Cantonese speakers who read Traditional Chinese, and styled like a kanji practice notebook." />
+    <meta property="og:title" content="Hibi Japanese · Hok Wai Chan" />
+    <meta property="og:description" content="A Japanese learning app from zero to JLPT N4, made for Cantonese speakers who read Traditional Chinese, and styled like a kanji practice notebook." />
+    <meta property="og:image" content="https://github.com/hokwaichan.png" />
+    <meta name="theme-color" content="#0a0e13" />
+    <link rel="icon" href="https://github.com/hokwaichan.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="../../../styles/main.css" />
+    <script src="../../../js/theme.js"></script>
+  </head>
+  <body data-page="projects">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a href="../../../index.html" class="mark" aria-label="Hok Wai Chan, home">hwc<span>.dev</span></a>
+        <div class="nav-links" id="nav-links">
+          <a href="../../../index.html#experience" data-nav="experience">Experience</a>
+          <a href="../../../projects.html" data-nav="projects">Projects</a>
+          <a href="../../../papers.html" data-nav="papers">Research</a>
+          <a href="../../../life.html" data-nav="life">Life</a>
+          <a href="../../../index.html#contact">Contact</a>
+          <a href="../../../content/resume/Resume.pdf" target="_blank" class="only-mobile">Résumé</a>
+        </div>
+        <div class="nav-end">
+          <a href="../../../content/resume/Resume.pdf" class="btn btn-ghost btn-sm" target="_blank"><i class="fas fa-file-arrow-down"></i> Résumé</a>
+          <button class="theme-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"><i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i></button>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
+        </div>
+      </div>
+    </nav>
+
+    <header class="page-head">
+      <canvas class="net" aria-hidden="true"></canvas>
+      <div class="wrap" data-enter>
+        <a href="../../../projects.html" class="back"><i class="fas fa-arrow-left"></i> All projects</a>
+        <p class="eyebrow">Learning app</p>
+        <h1>Hibi 日々</h1>
+        <p class="lede">A Japanese learning app from zero to JLPT N4, made for Cantonese speakers who read Traditional Chinese, and styled like a kanji practice notebook.</p>
+        <div class="facts"><div><span>When</span><b>Nov 2026</b></div><div><span>Type</span><b>Personal project</b></div><div><span>Stack</span><b>JavaScript · FSRS · Claude</b></div></div>
+        <div class="detail-actions"><a class="btn btn-primary" href="https://hibi-japanese-ochre.vercel.app" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Try it</a></div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="detail">
+        <div class="wrap">
+          <nav class="toc" aria-label="On this page"><a href="#inside">What&#x27;s inside</a><a href="#study">A day of study</a><a href="#claude">Claude features</a><a href="#design">Design</a></nav>
+          <article class="prose">
+          <figure class="shot reveal"><img src="images/cover.jpg" alt="Hibi&#x27;s Today screen: kana in notebook squares and the daily session" loading="lazy" /></figure>
+          <h2 id="inside" class="reveal"><span class="n">01</span>What&#x27;s inside</h2>
+          <div class="reveal"><ul class="ticks"><li>A daily session scheduled with the <b>FSRS-4.5</b> spaced-repetition algorithm: reviews first, then new items.</li><li>All 208 hiragana and katakana, each with a picture keyword and notes on look-alikes such as シ and ツ.</li><li>1,373 words in 129 lessons, with false-friend warnings (手紙, 勉強) and Traditional forms (学 → 學).</li><li><b>754 kanji</b> with stroke order, Cantonese readings (粵), on and kun readings, and the words you already know that use them.</li><li>55 grammar patterns, graded stories with tap-to-look-up, and a dictionary of about 23,000 words.</li></ul><div class="shots phones"><figure class="shot reveal"><img src="images/learn.jpg" alt="Hibi Learn tab: kana lessons in order, starting with the vowels and the K row" loading="lazy" /></figure><figure class="shot reveal"><img src="images/practice.jpg" alt="Hibi Practice tab: picture vocab, dictation and shadowing" loading="lazy" /></figure><figure class="shot reveal"><img src="images/read.jpg" alt="Hibi Read tab: short graded stories at N5 level" loading="lazy" /></figure><figure class="shot reveal"><img src="images/dictionary.jpg" alt="Hibi Dictionary: search 23,120 words by kanji, kana, romaji, English or Traditional Chinese" loading="lazy" /></figure></div></div>
+          <h2 id="study" class="reveal"><span class="n">02</span>A day of study</h2>
+          <div class="reveal"><ul class="ticks"><li>The <b>daily session</b> opens with what's due for review, rated Again, Hard, Good or Easy, and then a few new items. A week strip shows which days you studied.</li><li><b>Picture vocab</b> covers 359 words in sets of 12: a word list, picture-first flashcards and a 10-question quiz.</li><li><b>Practice</b> adds dictation, shadowing with speech scoring, a 60-second kana sprint and lesson flashcards. None of it changes your review schedule.</li><li><b>Read</b> has graded stories where tapping a word shows its dictionary form (行きます → 行く), and you can paste in any Japanese text to read the same way.</li></ul></div>
+          <h2 id="claude" class="reveal"><span class="n">03</span>Claude features</h2>
+          <div class="reveal"><p>The full version runs on claude.ai and adds a tutor that knows what you've learned, new stories written from your own vocabulary, fresh example sentences and speech scoring. The public website runs the same app with those features hidden.</p></div>
+          <h2 id="design" class="reveal"><span class="n">04</span>Design</h2>
+          <div class="reveal"><p>Every character sits in its own 原稿用紙 square, like a practice notebook. Romaji sits under each kana sound, so learners can see exactly which letters go with which character.</p></div>
+          <a class="next" href="../nihongo-nest/"><div><span>Next project</span><b>Nihongo Nest</b></div><i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> Hok Wai Chan</span><a href="https://github.com/hokwaichan" target="_blank" rel="noopener">github.com/hokwaichan</a></div>
+    </footer>
+
+    <script src="../../../js/main.js"></script>
+  </body>
+</html>

@@ -3,156 +3,79 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Voluntree - Hok Wai Chan</title>
+    <title>Voluntree · Volunteer Management System · Hok Wai Chan</title>
+    <meta name="description" content="A volunteer management system that helps people find nonprofits to help, and helps nonprofits find people." />
+    <meta property="og:title" content="Voluntree · Volunteer Management System · Hok Wai Chan" />
+    <meta property="og:description" content="A volunteer management system that helps people find nonprofits to help, and helps nonprofits find people." />
+    <meta property="og:image" content="https://github.com/hokwaichan.png" />
+    <meta name="theme-color" content="#0a0e13" />
+    <link rel="icon" href="https://github.com/hokwaichan.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="../../../styles/main.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
+    <script src="../../../js/theme.js"></script>
   </head>
-  <body>
-    <header class="header-container">
-      <nav>
-        <ul>
-          <li><a href="../../../index.html#about">About</a></li>
-          <li><a href="../../../projects.html">Projects</a></li>
-          <li><a href="../../../papers.html">Papers</a></li>
-          <li>
-            <a href="../../../content/resume/Resume.pdf" target="_blank"
-              >Resume</a
-            >
-          </li>
-        </ul>
-      </nav>
-    </header>
+  <body data-page="projects">
+    <a class="skip" href="#main">Skip to content</a>
 
-    <main>
-      <div class="project-detail">
-        <a href="../../../projects.html" class="back-button">
-          <i class="fas fa-arrow-left"></i> Back to Projects
-        </a>
-
-        <h2>Volunteer Management System (Voluntree)</h2>
-        <p class="project-meta">
-          <span class="tag">Web Development</span>
-          <span class="tag">User Experience</span>
-          <span class="tag">Database Management</span>
-          <span class="tag">Project Management</span>
-        </p>
-
-        <div class="project-content">
-          <div class="project-images">
-            <img
-              src="images/landing-page.png"
-              alt="Voluntree Landing Page"
-              class="featured-image"
-            />
-          </div>
-
-          <h3>Project Overview</h3>
-          <p>
-            Voluntree is a comprehensive volunteer management system developed
-            by a team of 8 members, designed to bridge the gap between willing
-            volunteers and nonprofit organizations. The platform provides an
-            intuitive interface for volunteers to discover opportunities and for
-            organizations to post and manage their volunteer needs effectively.
-          </p>
-
-          <h3>Key Features</h3>
-          <div class="feature-list">
-            <div class="feature-item">
-              <div>
-                <h4>Account & Profile Management</h4>
-                <p>
-                  Comprehensive user profiles for both volunteers and
-                  organizations with customizable settings and preferences.
-                </p>
-              </div>
-            </div>
-
-            <div class="feature-item">
-              <div>
-                <h4>Advanced Opportunity Search</h4>
-                <p>
-                  Powerful search and filtering system to help volunteers find
-                  the perfect opportunities.
-                </p>
-              </div>
-            </div>
-
-            <div class="feature-item">
-              <div>
-                <h4>Real-time Communication</h4>
-                <p>
-                  Integrated messaging system for seamless interaction between
-                  volunteers and organizations.
-                </p>
-              </div>
-            </div>
-
-            <div class="feature-item">
-              <div>
-                <h4>Organization Analytics</h4>
-                <p>
-                  Comprehensive statistics and event management tools for
-                  organizations to track their impact.
-                </p>
-              </div>
-            </div>
-
-            <div class="feature-item">
-              <div>
-                <h4>Smart Matching System</h4>
-                <p>
-                  Automated matching algorithm based on skills, preferences, and
-                  availability.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <h3>Technical Implementation</h3>
-          <p>
-            The project was built using modern web development technologies and
-            best practices. We implemented a secure user authentication system,
-            developed a responsive frontend interface, and created a robust
-            backend with efficient database management. The system architecture
-            was designed to be scalable and maintainable, with continuous
-            integration practices ensuring code quality and reliability.
-          </p>
-
-          <h3>What I Learned</h3>
-          <p>
-            This project provided invaluable experience in full-stack web
-            development and team collaboration. I gained hands-on experience
-            with user experience design principles, database management, and
-            project management methodologies. Working in a team of 8 members
-            taught me the importance of effective communication, task
-            delegation, and version control.
-          </p>
-          <p>
-            The project also enhanced my understanding of continuous integration
-            practices and the importance of writing maintainable,
-            well-documented code. I learned to balance technical requirements
-            with user needs, ensuring the platform was both powerful and
-            user-friendly.
-          </p>
-
-          <div class="project-links" style="margin-top: 2rem">
-            <a href="https://ube-dev.github.io/" target="_blank" class="button">
-              <i class="fas fa-globe"></i> View Website
-            </a>
-            <a
-              href="https://github.com/Ube-Dev/Voluntree"
-              target="_blank"
-              class="button"
-            >
-              <i class="fab fa-github"></i> View Repository
-            </a>
-          </div>
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a href="../../../index.html" class="mark" aria-label="Hok Wai Chan, home">hwc<span>.dev</span></a>
+        <div class="nav-links" id="nav-links">
+          <a href="../../../index.html#experience" data-nav="experience">Experience</a>
+          <a href="../../../projects.html" data-nav="projects">Projects</a>
+          <a href="../../../papers.html" data-nav="papers">Research</a>
+          <a href="../../../life.html" data-nav="life">Life</a>
+          <a href="../../../index.html#contact">Contact</a>
+          <a href="../../../content/resume/Resume.pdf" target="_blank" class="only-mobile">Résumé</a>
+        </div>
+        <div class="nav-end">
+          <a href="../../../content/resume/Resume.pdf" class="btn btn-ghost btn-sm" target="_blank"><i class="fas fa-file-arrow-down"></i> Résumé</a>
+          <button class="theme-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"><i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i></button>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
         </div>
       </div>
+    </nav>
+
+    <header class="page-head">
+      <canvas class="net" aria-hidden="true"></canvas>
+      <div class="wrap" data-enter>
+        <a href="../../../projects.html" class="back"><i class="fas fa-arrow-left"></i> All projects</a>
+        <p class="eyebrow">Full stack · Team of 8</p>
+        <h1>Voluntree</h1>
+        <p class="lede">A volunteer management system that helps people find nonprofits to help, and helps nonprofits find people.</p>
+        <div class="facts"><div><span>Type</span><b>Team project</b></div><div><span>Team</span><b>8 developers</b></div><div><span>Stack</span><b>Meteor · React · MongoDB · TestCafe</b></div></div>
+        <div class="detail-actions"><a class="btn btn-primary" href="https://ube-dev.github.io/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Visit the site</a><a class="btn btn-ghost" href="https://github.com/Ube-Dev/Voluntree" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a></div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="detail">
+        <div class="wrap">
+          <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#features">Features</a><a href="#flow">How it works</a><a href="#team">How we worked</a><a href="#learned">What I learned</a></nav>
+          <article class="prose">
+          <figure class="shot reveal"><img src="images/landing-page.png" alt="Voluntree landing page" loading="lazy" /></figure>
+          <h2 id="problem" class="reveal"><span class="n">01</span>The problem</h2>
+          <div class="reveal"><p>People who want to volunteer often don't know where to start, and small organizations have no easy place to post what they need. Voluntree puts both sides in one place.</p></div>
+          <h2 id="features" class="reveal"><span class="n">02</span>Features</h2>
+          <div class="reveal"><ul class="ticks"><li>Account registration and profiles for volunteers and organizations.</li><li>Organizations post volunteer opportunities; volunteers search and filter them.</li><li>Messaging between volunteers and organizations.</li><li>Statistics and event management for organizations.</li></ul><div class="shots wide"><figure class="shot reveal"><img src="images/find-events.jpg" alt="Voluntree Find Events: filter by category and browse the latest events" loading="lazy" /></figure><figure class="shot reveal"><img src="images/event.jpg" alt="Voluntree event page: Walk for Alzheimer&#x27;s, with the host, time, needed skills and a Register button" loading="lazy" /></figure><figure class="shot reveal"><img src="images/org-dashboard.jpg" alt="Voluntree organization dashboard with the profile and charts of volunteers and hours served by month" loading="lazy" /></figure><figure class="shot reveal"><img src="images/log-hours.jpg" alt="Voluntree QR code a volunteer shows the event organizer to log their hours" loading="lazy" /></figure></div></div>
+          <h2 id="flow" class="reveal"><span class="n">03</span>How it works</h2>
+          <div class="reveal"><p>A volunteer finds an event by category or search, registers, and on the day shows the organizer a QR code to log their hours, which then appear on their profile. An organization gets a dashboard with its profile, its events and charts of volunteers and hours served by month.</p></div>
+          <h2 id="team" class="reveal"><span class="n">04</span>How we worked</h2>
+          <div class="reveal"><p>Eight of us built it together with issue-based planning and continuous integration, so every change was tested before it merged.</p></div>
+          <h2 id="learned" class="reveal"><span class="n">05</span>What I learned</h2>
+          <div class="reveal"><p>Full-stack web development, user experience design and database management, plus what it takes to keep eight people moving in the same direction: clear communication, splitting the work well, and disciplined version control.</p></div>
+          <a class="next" href="../manoa-trade-your-stuff/"><div><span>Next project</span><b>Mānoa Trade Your Stuff</b></div><i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </section>
     </main>
+
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> Hok Wai Chan</span><a href="https://github.com/hokwaichan" target="_blank" rel="noopener">github.com/hokwaichan</a></div>
+    </footer>
 
     <script src="../../../js/main.js"></script>
   </body>

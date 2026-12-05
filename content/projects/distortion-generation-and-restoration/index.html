@@ -3,161 +3,77 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Distortion Generation and Restoration - Hok Wai Chan</title>
+    <title>Distortion Generation and Restoration · Hok Wai Chan</title>
+    <meta name="description" content="A tool that warps images in controlled ways, and a neural network trained to predict each warp so it can be reversed." />
+    <meta property="og:title" content="Distortion Generation and Restoration · Hok Wai Chan" />
+    <meta property="og:description" content="A tool that warps images in controlled ways, and a neural network trained to predict each warp so it can be reversed." />
+    <meta property="og:image" content="https://github.com/hokwaichan.png" />
+    <meta name="theme-color" content="#0a0e13" />
+    <link rel="icon" href="https://github.com/hokwaichan.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="../../../styles/main.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
+    <script src="../../../js/theme.js"></script>
   </head>
-  <body>
-    <header class="header-container">
-      <nav>
-        <ul>
-          <li><a href="../../../index.html#about">About</a></li>
-          <li><a href="../../../projects.html">Projects</a></li>
-          <li><a href="../../../papers.html">Papers</a></li>
-          <li>
-            <a href="../../../content/resume/Resume.pdf" target="_blank"
-              >Resume</a
-            >
-          </li>
-        </ul>
-      </nav>
-    </header>
+  <body data-page="projects">
+    <a class="skip" href="#main">Skip to content</a>
 
-    <main>
-      <div class="project-detail">
-        <a href="../../../projects.html" class="back-button">
-          <i class="fas fa-arrow-left"></i> Back to Projects
-        </a>
-
-        <h2>Distortion Generation and Restoration</h2>
-        <p class="project-meta">
-          <span class="tag">Computer Vision</span>
-          <span class="tag">Deep Learning</span>
-          <span class="tag">Image Processing</span>
-          <span class="tag">OpenCV</span>
-        </p>
-
-        <div class="project-content">
-          <div class="project-images">
-            <div class="image-container">
-              <h4>Example 1: Original vs Distorted Image</h4>
-              <img
-                src="images/example1.png"
-                alt="Distortion Example 1"
-                class="featured-image"
-              />
-              <p class="image-caption">
-                Comparison of original image and its distorted version using our
-                generation techniques
-              </p>
-            </div>
-            <div class="image-container">
-              <h4>Example 2: Original vs Distorted Image</h4>
-              <img
-                src="images/example2.png"
-                alt="Distortion Example 2"
-                class="featured-image"
-              />
-              <p class="image-caption">
-                Another example showing the effect of our distortion generation
-                on a different image
-              </p>
-            </div>
-            <div class="image-container">
-              <h4>Example 3: Original vs Distorted Image</h4>
-              <img
-                src="images/example3.png"
-                alt="Distortion Example 3"
-                class="featured-image"
-              />
-              <p class="image-caption">
-                Final example demonstrating the range of distortions our system
-                can generate
-              </p>
-            </div>
-          </div>
-
-          <h3>About the Project</h3>
-          <p>
-            This project focused on developing a comprehensive solution for
-            complex image distortion restoration, contributing to an ICIP
-            conference publication. The work involved creating a large-scale
-            dataset and implementing a neural model capable of predicting and
-            correcting various types of image distortions. The project aimed to
-            advance the field of image restoration by providing both the tools
-            for generating synthetic distortions and the means to restore them.
-          </p>
-
-          <h3>What I Learned</h3>
-          <p>
-            Through this project, I gained extensive experience in image
-            processing and deep learning techniques. I developed expertise in
-            implementing various distortion algorithms, including radial and
-            vortex distortions, as well as smooth random field generation. The
-            project enhanced my understanding of UV mapping and displacement
-            fields, crucial concepts in image processing and computer vision.
-          </p>
-          <p>
-            Working with OpenCV and Perlin noise for distortion generation gave
-            me practical experience in creating complex image transformations. I
-            also learned about the challenges and solutions in training
-            regression models for image restoration tasks, particularly in
-            handling different types of distortions and evaluating model
-            performance using various metrics.
-          </p>
-
-          <h3>Tools & Technologies</h3>
-          <p>
-            The project utilized a sophisticated stack of tools and
-            technologies. OpenCV served as the primary library for implementing
-            distortion techniques and image processing operations. We developed
-            custom algorithms for generating radial and vortex distortions, as
-            well as smooth random fields using Perlin noise. The UV displacement
-            maps were carefully designed to capture the complex nature of image
-            distortions.
-          </p>
-          <p>
-            For the neural network implementation, we used a ResNet-based
-            architecture (UVNet) specifically designed for regression tasks. The
-            model was trained using supervised learning techniques, with the
-            generated UV displacement maps serving as ground truth data. We
-            implemented comprehensive evaluation metrics including L1 loss, MSE,
-            and PSNR to assess model performance.
-          </p>
-
-          <h3>Key Achievements</h3>
-          <p>
-            The project successfully created a large-scale dataset for complex
-            image distortion restoration, which has been prepared for internal
-            team use and ICIP conference submission. The UVNet model
-            demonstrated promising results in predicting distortion fields from
-            RGB input images, showing the potential for practical applications
-            in image restoration.
-          </p>
-          <p>
-            The automated distortion pipeline we developed streamlined the
-            process of generating synthetic datasets, making it easier for the
-            team to create and experiment with different types of distortions.
-            The project's contributions to the field of image restoration have
-            been recognized through its acceptance for presentation at the ICIP
-            conference.
-          </p>
-
-          <div class="project-links" style="margin-top: 2rem">
-            <a
-              href="https://github.com/hokwaichan/Distortion-Generation-and-Restoration"
-              target="_blank"
-              class="button"
-            >
-              <i class="fab fa-github"></i> View Code
-            </a>
-          </div>
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a href="../../../index.html" class="mark" aria-label="Hok Wai Chan, home">hwc<span>.dev</span></a>
+        <div class="nav-links" id="nav-links">
+          <a href="../../../index.html#experience" data-nav="experience">Experience</a>
+          <a href="../../../projects.html" data-nav="projects">Projects</a>
+          <a href="../../../papers.html" data-nav="papers">Research</a>
+          <a href="../../../life.html" data-nav="life">Life</a>
+          <a href="../../../index.html#contact">Contact</a>
+          <a href="../../../content/resume/Resume.pdf" target="_blank" class="only-mobile">Résumé</a>
+        </div>
+        <div class="nav-end">
+          <a href="../../../content/resume/Resume.pdf" class="btn btn-ghost btn-sm" target="_blank"><i class="fas fa-file-arrow-down"></i> Résumé</a>
+          <button class="theme-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"><i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i></button>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
         </div>
       </div>
+    </nav>
+
+    <header class="page-head">
+      <canvas class="net" aria-hidden="true"></canvas>
+      <div class="wrap" data-enter>
+        <a href="../../../projects.html" class="back"><i class="fas fa-arrow-left"></i> All projects</a>
+        <p class="eyebrow">Deep learning · Research</p>
+        <h1>Distortion generation &amp; restoration</h1>
+        <p class="lede">A tool that warps images in controlled ways, and a neural network trained to predict each warp so it can be reversed.</p>
+        <div class="facts"><div><span>Type</span><b>Research project</b></div><div><span>When</span><b>Dec 2024 – May 2025</b></div><div><span>Stack</span><b>OpenCV · PyTorch · ResNet</b></div></div>
+        <div class="detail-actions"><a class="btn btn-primary" href="https://github.com/hokwaichan/Distortion-Generation-and-Restoration" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a></div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="detail">
+        <div class="wrap">
+          <nav class="toc" aria-label="On this page"><a href="#idea">The idea</a><a href="#generate">Generating distortions</a><a href="#model">The model</a><a href="#learned">What I learned</a></nav>
+          <article class="prose">
+          <figure class="shot reveal"><img src="images/example1.png" alt="An original image beside its distorted version" loading="lazy" /></figure>
+          <h2 id="idea" class="reveal"><span class="n">01</span>The idea</h2>
+          <div class="reveal"><p>To undo a distortion, a model has to know exactly how every pixel moved. Real photos don't come with that answer, so I generated it: take a clean image, warp it with a known displacement map, and train a network to recover the map.</p></div>
+          <h2 id="generate" class="reveal"><span class="n">02</span>Generating distortions</h2>
+          <div class="reveal"><ul class="ticks"><li>Wrote <b>radial</b>, <b>vortex</b> and <b>smooth random field</b> distortions; the random fields use Perlin noise.</li><li>Automated the whole pipeline with <b>OpenCV</b>, so a large dataset can be produced in one run.</li><li>Saved each UV displacement map next to its image as the ground truth for supervised training.</li></ul><div class="shots"><figure class="shot reveal"><img src="images/example2.png" alt="A second image and its distorted version" loading="lazy" /></figure><figure class="shot reveal"><img src="images/example3.png" alt="A third image showing another kind of distortion" loading="lazy" /></figure></div></div>
+          <h2 id="model" class="reveal"><span class="n">03</span>The model</h2>
+          <div class="reveal"><p><b>UVNet</b> is a ResNet-based regression model. It takes the warped RGB image and predicts the displacement field. I measured it with L1 loss, MSE and PSNR, and plotted predicted fields next to the true ones to check them by eye.</p><p>The dataset and models were prepared for the team's internal use and its ICIP conference submission.</p></div>
+          <h2 id="learned" class="reveal"><span class="n">04</span>What I learned</h2>
+          <div class="reveal"><p>UV mapping and displacement fields, procedural noise, and how to frame a regression problem when the target is a whole image-sized field instead of a single label.</p></div>
+          <a class="next" href="../digital-ammo-counter/"><div><span>Next project</span><b>Digital ammo counter</b></div><i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </section>
     </main>
+
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> Hok Wai Chan</span><a href="https://github.com/hokwaichan" target="_blank" rel="noopener">github.com/hokwaichan</a></div>
+    </footer>
 
     <script src="../../../js/main.js"></script>
   </body>

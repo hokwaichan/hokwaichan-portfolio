@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PC Remote · Hok Wai Chan</title>
+    <meta name="description" content="Monitor and control a Windows PC from your phone&#x27;s browser." />
+    <meta property="og:title" content="PC Remote · Hok Wai Chan" />
+    <meta property="og:description" content="Monitor and control a Windows PC from your phone&#x27;s browser." />
+    <meta property="og:image" content="https://github.com/hokwaichan.png" />
+    <meta name="theme-color" content="#0a0e13" />
+    <link rel="icon" href="https://github.com/hokwaichan.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="../../../styles/main.css" />
+    <script src="../../../js/theme.js"></script>
+  </head>
+  <body data-page="projects">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a href="../../../index.html" class="mark" aria-label="Hok Wai Chan, home">hwc<span>.dev</span></a>
+        <div class="nav-links" id="nav-links">
+          <a href="../../../index.html#experience" data-nav="experience">Experience</a>
+          <a href="../../../projects.html" data-nav="projects">Projects</a>
+          <a href="../../../papers.html" data-nav="papers">Research</a>
+          <a href="../../../life.html" data-nav="life">Life</a>
+          <a href="../../../index.html#contact">Contact</a>
+          <a href="../../../content/resume/Resume.pdf" target="_blank" class="only-mobile">Résumé</a>
+        </div>
+        <div class="nav-end">
+          <a href="../../../content/resume/Resume.pdf" class="btn btn-ghost btn-sm" target="_blank"><i class="fas fa-file-arrow-down"></i> Résumé</a>
+          <button class="theme-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"><i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i></button>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
+        </div>
+      </div>
+    </nav>
+
+    <header class="page-head">
+      <canvas class="net" aria-hidden="true"></canvas>
+      <div class="wrap" data-enter>
+        <a href="../../../projects.html" class="back"><i class="fas fa-arrow-left"></i> All projects</a>
+        <p class="eyebrow">Tool · Python</p>
+        <h1>PC Remote</h1>
+        <p class="lede">Monitor and control a Windows PC from your phone&#x27;s browser.</p>
+        <div class="facts"><div><span>When</span><b>Nov 2026</b></div><div><span>Type</span><b>Personal project</b></div><div><span>Stack</span><b>Python · FastAPI · psutil</b></div></div>
+        
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="detail">
+        <div class="wrap">
+          <nav class="toc" aria-label="On this page"><a href="#features">What it does</a><a href="#safe">Kept private</a><a href="#limits">Known limits</a></nav>
+          <article class="prose">
+          <div class="shot glyph reveal" aria-hidden="true" style="min-height:240px;font-size:1rem"><span class="c">$ start.bat</span><span><span class="k">PC Remote</span> is running</span><span>cpu <span class="s">12%</span> · gpu <span class="s">8%</span> · ram <span class="s">41%</span></span><span class="c">// open it on your phone</span></div>
+          <h2 id="features" class="reveal"><span class="n">01</span>What it does</h2>
+          <div class="reveal"><ul class="ticks"><li>Live CPU, memory, NVIDIA GPU, network and disk, what's open on screen, and whether someone is using the PC.</li><li>A screenshot or a live view of the screen.</li><li>Running programs grouped by name, with a button to end them.</li><li>Media keys, volume, lock, screen off, sleep, restart and shut down, plus a two-way shared clipboard.</li><li>One-tap buttons for your own scripts, set in a JSON file.</li></ul></div>
+          <h2 id="safe" class="reveal"><span class="n">02</span>Kept private</h2>
+          <div class="reveal"><p>Access needs a token. Instead of opening a port on the router, it's reached from anywhere through <b>Tailscale</b>, so only your own devices can connect. Added to the phone's home screen, it works like an app.</p><ul class="ticks"><li>After 5 wrong tokens, that device is blocked for 5 minutes.</li><li>Buttons only run the commands listed in <code>actions.json</code>; there's no box for running anything else.</li><li>Core Windows processes and Microsoft Defender can't be ended from the phone.</li></ul></div>
+          <h2 id="limits" class="reveal"><span class="n">03</span>Known limits</h2>
+          <div class="reveal"><p>Volume buttons press the volume keys, about 10% a tap, so there's no exact slider. GPU stats need an NVIDIA card, and CPU temperature isn't shown because Windows doesn't expose it without admin tools. Screenshots come back black while the PC is locked or showing an admin prompt.</p></div>
+          <a class="next" href="../pocket-budget/"><div><span>Next project</span><b>Pocket</b></div><i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> Hok Wai Chan</span><a href="https://github.com/hokwaichan" target="_blank" rel="noopener">github.com/hokwaichan</a></div>
+    </footer>
+
+    <script src="../../../js/main.js"></script>
+  </body>
+</html>

@@ -3,137 +3,76 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Digital Ammunition Counter - Hok Wai Chan</title>
+    <title>Digital Ammunition Counter · Hok Wai Chan</title>
+    <meta name="description" content="Counting ammunition by hand is slow, inconsistent and easy to get wrong. We built a digital counter for the 25th Infantry Division." />
+    <meta property="og:title" content="Digital Ammunition Counter · Hok Wai Chan" />
+    <meta property="og:description" content="Counting ammunition by hand is slow, inconsistent and easy to get wrong. We built a digital counter for the 25th Infantry Division." />
+    <meta property="og:image" content="https://github.com/hokwaichan.png" />
+    <meta name="theme-color" content="#0a0e13" />
+    <link rel="icon" href="https://github.com/hokwaichan.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="../../../styles/main.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
+    <script src="../../../js/theme.js"></script>
   </head>
-  <body>
-    <header class="header-container">
-      <nav>
-        <ul>
-          <li><a href="../../../index.html#about">About</a></li>
-          <li><a href="../../../projects.html">Projects</a></li>
-          <li><a href="../../../papers.html">Papers</a></li>
-          <li><a href="../../../index.html#experience">Experience</a></li>
-          <li>
-            <a href="../../../content/resume/Resume.pdf" target="_blank"
-              >Resume</a
-            >
-          </li>
-        </ul>
-      </nav>
-    </header>
+  <body data-page="projects">
+    <a class="skip" href="#main">Skip to content</a>
 
-    <main>
-      <div class="project-detail">
-        <a href="../../../projects.html" class="back-button">
-          <i class="fas fa-arrow-left"></i> Back to Projects
-        </a>
-
-        <h2>Digital Ammunition Counter</h2>
-        <p class="project-meta">
-          <span class="tag">Arduino</span>
-          <span class="tag">Tensorflow</span>
-          <span class="tag">Python</span>
-        </p>
-
-        <div class="project-content">
-          <div class="project-images">
-            <img
-              src="images/IMG_4180.jpg"
-              alt="Digital Ammunition Counter Prototype"
-            />
-            <img
-              src="images/IMG_4181.jpg"
-              alt="Digital Ammunition Counter Components"
-            />
-            <img
-              src="images/IMG_4182.jpg"
-              alt="Digital Ammunition Counter Testing"
-            />
-          </div>
-
-          <h3>Project Overview</h3>
-          <p>
-            The Digital Ammunition Counter is an innovative solution developed
-            for the 25th Infantry Division, designed to enhance the accuracy and
-            efficiency of ammunition counting processes. This project combines
-            hardware and software components to create a reliable and
-            user-friendly system for tracking ammunition inventory.
-          </p>
-
-          <h3>Key Features</h3>
-          <p>
-            The system features a sophisticated object detection algorithm
-            powered by TensorFlow, capable of accurately identifying and
-            counting different types of ammunition. The hardware component,
-            built with Arduino, provides a stable platform for the camera and
-            processing unit, while the Python-based software ensures reliable
-            data processing and storage.
-          </p>
-
-          <p>
-            The user interface is designed for simplicity and efficiency,
-            allowing operators to quickly view current counts, historical data,
-            and generate reports. The system also includes error detection
-            mechanisms to ensure accurate counting and alert operators of any
-            discrepancies.
-          </p>
-
-          <h3>Technical Implementation</h3>
-          <p>
-            The project utilizes a combination of computer vision and machine
-            learning techniques to achieve high accuracy in ammunition counting.
-            The TensorFlow model was trained on a diverse dataset of ammunition
-            images, enabling it to recognize various types and conditions of
-            ammunition. The Arduino microcontroller manages the hardware
-            components, including the camera module and display interface, while
-            the Python backend handles data processing and storage.
-          </p>
-
-          <p>
-            The system architecture is modular, allowing for easy updates and
-            maintenance. The hardware components are designed to be durable and
-            suitable for field conditions, while the software implementation
-            prioritizes reliability and ease of use. Data is stored securely and
-            can be accessed through a simple interface, making it easy for
-            operators to track inventory changes over time.
-          </p>
-
-          <h3>Development Process</h3>
-          <p>
-            The development process began with extensive research into existing
-            ammunition counting methods and their limitations. This was followed
-            by the design and implementation of the hardware prototype, which
-            underwent multiple iterations to ensure reliability and durability.
-            The software development phase focused on creating an accurate and
-            efficient counting algorithm, with particular attention to edge
-            cases and error handling.
-          </p>
-
-          <p>
-            Testing was conducted in various conditions to ensure the system's
-            reliability and accuracy. The feedback from these tests was used to
-            refine both the hardware and software components, resulting in a
-            robust and user-friendly system.
-          </p>
-
-          <h3>Results</h3>
-          <p>
-            The Digital Ammunition Counter has demonstrated significant
-            improvements in counting accuracy and efficiency. The system reduces
-            the time required for inventory checks while maintaining high
-            accuracy levels. User feedback has been positive, with operators
-            noting the system's reliability and ease of use. The project has
-            successfully met its objectives of improving the ammunition counting
-            process for the 25th Infantry Division.
-          </p>
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a href="../../../index.html" class="mark" aria-label="Hok Wai Chan, home">hwc<span>.dev</span></a>
+        <div class="nav-links" id="nav-links">
+          <a href="../../../index.html#experience" data-nav="experience">Experience</a>
+          <a href="../../../projects.html" data-nav="projects">Projects</a>
+          <a href="../../../papers.html" data-nav="papers">Research</a>
+          <a href="../../../life.html" data-nav="life">Life</a>
+          <a href="../../../index.html#contact">Contact</a>
+          <a href="../../../content/resume/Resume.pdf" target="_blank" class="only-mobile">Résumé</a>
+        </div>
+        <div class="nav-end">
+          <a href="../../../content/resume/Resume.pdf" class="btn btn-ghost btn-sm" target="_blank"><i class="fas fa-file-arrow-down"></i> Résumé</a>
+          <button class="theme-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"><i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i></button>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
         </div>
       </div>
+    </nav>
+
+    <header class="page-head">
+      <canvas class="net" aria-hidden="true"></canvas>
+      <div class="wrap" data-enter>
+        <a href="../../../projects.html" class="back"><i class="fas fa-arrow-left"></i> All projects</a>
+        <p class="eyebrow">Hardware · Machine learning · Team of 3</p>
+        <h1>Digital ammo counter</h1>
+        <p class="lede">Counting ammunition by hand is slow, inconsistent and easy to get wrong. We built a digital counter for the 25th Infantry Division.</p>
+        <div class="facts"><div><span>Type</span><b>Team project</b></div><div><span>Team</span><b>3</b></div><div><span>For</span><b>25th Infantry Division</b></div><div><span>Stack</span><b>Arduino · TensorFlow · Python</b></div></div>
+        
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="detail">
+        <div class="wrap">
+          <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#built">What we built</a><a href="#learned">What I learned</a></nav>
+          <article class="prose">
+          <figure class="shot reveal"><img src="images/IMG_4180.jpg" alt="Digital ammunition counter prototype" loading="lazy" /></figure>
+          <h2 id="problem" class="reveal"><span class="n">01</span>The problem</h2>
+          <div class="reveal"><p>Soldiers count rounds by hand. It takes time, two people rarely get the same number, and mistakes are easy to make.</p></div>
+          <h2 id="built" class="reveal"><span class="n">02</span>What we built</h2>
+          <div class="reveal"><ul class="ticks"><li>An <b>Arduino</b> counting device that uses <b>infrared sensors</b> to count rounds and shows the total on an <b>LCD</b>.</li><li>A first <b>TensorFlow</b> object detection model for recognizing ammunition in images.</li></ul><div class="shots"><figure class="shot reveal"><img src="images/IMG_4181.jpg" alt="Inside the counter prototype" loading="lazy" /></figure><figure class="shot reveal"><img src="images/IMG_4182.jpg" alt="Testing the counter" loading="lazy" /></figure><figure class="shot reveal"><img src="images/IMG_4183.jpg" alt="Counter prototype with its display" loading="lazy" /></figure><figure class="shot reveal"><img src="images/IMG_4184.jpg" alt="Counter prototype from another angle" loading="lazy" /></figure></div></div>
+          <h2 id="learned" class="reveal"><span class="n">03</span>What I learned</h2>
+          <div class="reveal"><p>Arduino programming, object detection with TensorFlow, checking data quality before training, and evaluating a model honestly.</p></div>
+          <a class="next" href="../sha-1/"><div><span>Next project</span><b>SHA-1 from scratch</b></div><i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </section>
     </main>
+
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> Hok Wai Chan</span><a href="https://github.com/hokwaichan" target="_blank" rel="noopener">github.com/hokwaichan</a></div>
+    </footer>
+
     <script src="../../../js/main.js"></script>
   </body>
 </html>
