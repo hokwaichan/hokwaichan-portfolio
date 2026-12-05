@@ -880,37 +880,37 @@ PROJECTS += [
 
 # Cards on projects.html. img is relative to the project's folder; glyph (inner HTML) replaces the image.
 CARDS = {
-    "skyshard-online": dict(img="images/cover.jpg", alt="Skyshard Online on a floating isle", kind="3D action MMORPG · 2026",
+    "skyshard-online": dict(img="images/combat.jpg", alt="Skyshard Online: a player in the village on a floating isle", kind="3D action MMORPG · 2026",
                             text="Climb floating sky-isles and beat each floor's guardian, alone or with friends. Realistic Three.js rendering and a Node.js WebSocket server.",
                             chips=["Three.js", "WebGL2", "Node.js", "WebSockets"]),
-    "emberfall": dict(img="images/cover.jpg", alt="Emberfall forest scene", kind="Pixel-art RPG · 2026",
+    "emberfall": dict(img="images/dragon.jpg", alt="Emberfall: a red dragon breathing fire in a boss fight", kind="Pixel-art RPG · 2026",
                       text="A 16-bit sword-and-magic RPG with touch and gamepad controls, cloud saves and a shared online world with permadeath.",
                       chips=["JavaScript", "Canvas", "Postgres"]),
     "3d-chess": dict(img="images/cover.jpg", alt="3D chess board floating in space", kind="3D · 2026",
                      text="Play the computer, a friend, or someone online, on a board floating in space. The AI searches in a Web Worker.",
                      chips=["Three.js", "chess.js", "WebSockets"]),
-    "mahjong-table": dict(img="images/cover.jpg", alt="Mahjong Table lobby", kind="Multiplayer · 2026",
+    "mahjong-table": dict(img="images/game.jpg", alt="Mahjong Table: a game in progress with four walls of tiles", kind="Multiplayer · 2026",
                           text="Hong Kong-style mahjong for four: share a link and bots fill the empty seats. Runs in the host's browser over an encrypted relay.",
                           chips=["JavaScript", "MQTT", "AES-GCM"]),
-    "red-sector": dict(img="images/cover.jpg", alt="Red Sector title screen", kind="FPS · WebGL2 · 2026",
+    "red-sector": dict(img="images/level.jpg", alt="Red Sector: aiming a rifle down a sandstone corridor", kind="FPS · WebGL2 · 2026",
                        text="A first-person shooter with bots that patrol, hear your footsteps and hunt you down. Raw WebGL2, no libraries.",
                        chips=["WebGL2", "GLSL", "Game AI"]),
-    "neon-drift": dict(img="images/cover.jpg", alt="Neon Drift synthwave runner", kind="Runner · WebGL2 · 2026",
+    "neon-drift": dict(img="images/run.jpg", alt="Neon Drift: a ship racing towards a synthwave sun", kind="Runner · WebGL2 · 2026",
                        text="A synthwave runner with an anti-aliased neon grid and instanced rendering, in one HTML file.",
                        chips=["WebGL2", "GLSL"]),
     "archers-quest": dict(img="images/combat.png", alt="Boss fight in Archer's Quest", kind="Unity · 2024",
                           text="Choose two of three training grounds, earn the skills they teach, then take them into a boss fight.",
                           chips=["Unity", "C#"]),
-    "mintmark": dict(img="images/cover.jpg", alt="Mintmark welcome screen", kind="Full stack · 2026",
+    "mintmark": dict(img="images/thumb.jpg", alt="Three Mintmark screens: today's plan, practice and a word card", kind="Full stack · 2026",
                      text="Learn English vocabulary through real sentences and famous quotes. An installable app in five interface languages, built first for Hong Kong learners.",
                      chips=["Next.js", "TypeScript", "Neon", "PWA"]),
-    "hibi-japanese": dict(img="images/cover.jpg", alt="Hibi Today screen", kind="Japanese · 2026",
+    "hibi-japanese": dict(img="images/thumb.jpg", alt="Three Hibi screens: learn, practice and read", kind="Japanese · 2026",
                           text="Zero to JLPT N4 for Cantonese speakers: FSRS reviews, 754 kanji with Cantonese readings, graded stories and a Claude tutor.",
                           chips=["JavaScript", "FSRS", "Claude"]),
-    "nihongo-nest": dict(img="images/cover.jpg", alt="Nihongo Nest sign-in screen", kind="Japanese · 2026",
+    "nihongo-nest": dict(img="images/thumb.jpg", alt="Three Nihongo Nest screens: home, kana chart and phrasebook", kind="Japanese · 2026",
                          text="Kana, beginner words, travel phrases and first kanji in short lessons and games, in English and 繁體中文.",
                          chips=["React", "TypeScript", "Supabase"]),
-    "tradeschool": dict(img="images/cover.jpg", alt="TradeSchool home screen", kind="Trading · 2026",
+    "tradeschool": dict(img="images/charts.jpg", alt="TradeSchool candlestick chart with indicators", kind="Trading · 2026",
                         text="86 lessons, real charts and paper trading with simulated money, all in the browser, in English and 繁體中文.",
                         chips=["React", "TypeScript", "Charts"]),
     "slowly-tech": dict(img="images/cover.jpg", alt="Slowly Tech homepage", kind="Small business · 2026",
@@ -919,7 +919,7 @@ CARDS = {
     "gather-church": dict(img="images/cover.jpg", alt="Gather homepage", kind="Full stack · 2026",
                           text="Churches post events, members follow along, and visitors find a church on the map. Four languages, with Supabase row-level security.",
                           chips=["Next.js", "Supabase", "Leaflet"]),
-    "inspiralor": dict(glyph='<span class="c">// abandoned ideas, adopted</span>'
+    "inspiralor": dict(img="images/home.jpg", alt="Inspiralor homepage: revive, adopt and remix unfinished ideas", glyph='<span class="c">// abandoned ideas, adopted</span>'
                              '<span><span class="k">project</span>.status = <span class="s">"abandoned"</span></span>'
                              '<span><span class="k">you</span>.adopt(project)</span>'
                              '<span><span class="k">project</span>.status = <span class="s">"alive"</span> ✦</span>',
@@ -929,16 +929,16 @@ CARDS = {
     "voluntree": dict(img="images/landing-page.png", alt="Voluntree landing page", kind="Full stack · Team of 8",
                       text="Volunteers search for opportunities; organizations post events and track their numbers.",
                       chips=["Meteor", "React", "MongoDB"]),
-    "manoa-trade-your-stuff": dict(glyph='<span class="big">⇄</span>'
+    "manoa-trade-your-stuff": dict(img="images/landing.jpg", alt="Mānoa Trade Your Stuff homepage over a photo of the UH Mānoa campus", glyph='<span class="big">⇄</span>'
                                          '<span><span class="k">buy</span> · <span class="k">sell</span> · <span class="k">trade</span></span>'
                                          '<span class="c">// for the UH Mānoa campus</span>',
                                    kind="Full stack · ICS 314",
                                    text="A campus marketplace for UH students. I built the profile pages and reworked how items are listed and browsed.",
                                    chips=["Meteor", "React", "TestCafe"]),
-    "national-science-foundation-geopaths-impact": dict(img="images/stem1.png", alt="KCC STEM event", kind="Web design · Leadership · 2021–22",
+    "national-science-foundation-geopaths-impact": dict(img="images/thumb.jpg", alt="KCC STEM event cards: Open House, SURF and a superconductivity conference", kind="Web design · Leadership · 2021–22",
                                                         text="Designed the event pages for the KCC STEM website and helped run the STEM Expo and SURF research fair.",
                                                         chips=["Elementor", "SEO"]),
-    "relay": dict(img="images/cover.jpg", alt="Relay team graph", kind="Developer tool · 2026",
+    "relay": dict(img="images/pixels.jpg", alt="Relay pixel-art office view of the team", kind="Developer tool · 2026",
                   text="See an AI agent team at work as a live graph, a pixel-art office and a timeline, from a simulation or your own Claude Code sessions.",
                   chips=["JavaScript", "Python"]),
     "pc-remote": dict(glyph='<span class="c">$ start.bat</span>'
@@ -947,7 +947,7 @@ CARDS = {
                       kind="Python · 2026",
                       text="Check CPU, GPU and apps, see the screen, and control media and power from your phone. Token access over Tailscale.",
                       chips=["Python", "FastAPI", "psutil"]),
-    "pocket-budget": dict(glyph='<span class="c">// safe to spend today</span><span class="big">$42.18</span>'
+    "pocket-budget": dict(img="images/thumb.jpg", alt="Three Pocket Budget screens: budgets, home and history", glyph='<span class="c">// safe to spend today</span><span class="big">$42.18</span>'
                                 '<span><span class="k">budget</span> left ÷ <span class="k">days</span> left</span>',
                           kind="React Native · 2026",
                           text="Shows what's safe to spend today from your monthly budget. Offline-first; the data never leaves the phone.",
@@ -956,10 +956,10 @@ CARDS = {
                                                             kind="Computer vision · Research · 2024",
                                                             text="Rovers need to know rock from sand. I fine-tuned DeepLabV3, LRASPP and SAM on Mars imagery, reached 74% validation accuracy, and rebuilt scenes in 3D with COLMAP.",
                                                             chips=["PyTorch", "DeepLabV3", "SAM", "COLMAP"]),
-    "distortion-generation-and-restoration": dict(img="images/example1.png", alt="An image beside its warped version", kind="Deep learning · 2024–25",
+    "distortion-generation-and-restoration": dict(img="images/thumb.jpg", alt="An original landscape beside its warped version", kind="Deep learning · 2024–25",
                                                   text="A pipeline that warps images in controlled ways, and a ResNet model trained to predict the warp so it can be undone.",
                                                   chips=["OpenCV", "PyTorch", "ResNet"]),
-    "digital-ammo-counter": dict(img="images/IMG_4180.jpg", alt="Digital ammunition counter prototype", kind="Hardware · ML · Team of 3",
+    "digital-ammo-counter": dict(img="images/thumb.jpg", alt="The ammo counter prototype: wiring, breadboard and display", kind="Hardware · ML · Team of 3",
                                  text="Counting rounds by hand is slow and error-prone. We built an Arduino counter with infrared sensors for the 25th Infantry Division.",
                                  chips=["Arduino", "TensorFlow", "Python"]),
     "sha-1": dict(glyph='<span class="c">$ ./sha1 "abc"</span><span class="s">a9993e36 4706816a</span>'
@@ -1090,7 +1090,7 @@ def page(proj, nxt):
 def card(proj, wide):
     c = CARDS[proj["slug"]]
     base = f"content/projects/{proj['slug']}/"
-    if "glyph" in c:
+    if "glyph" in c and "img" not in c:   # a photo, when there is one, wins over the code art
         visual = f'<div class="img glyph" aria-hidden="true">{c["glyph"]}</div>'
     else:
         visual = f'<div class="img"><img src="{base}{c["img"]}" alt="{esc(c["alt"])}" loading="lazy" /></div>'
