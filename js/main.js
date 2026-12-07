@@ -281,6 +281,17 @@
     });
   });
 
+  // ---- life: the activity chips dim every tile outside the chosen group ----
+  document.querySelectorAll('.act-chips').forEach((bar) => {
+    const sec = bar.closest('section');
+    const chips = bar.querySelectorAll('button');
+    chips.forEach((b) => b.addEventListener('click', () => {
+      chips.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      const f = b.dataset.f;
+      sec.querySelectorAll('[data-g]').forEach((t) => t.classList.toggle('dim', f !== 'all' && t.dataset.g !== f));
+    }));
+  });
+
   // ---- screenshots open full size; click, Esc or the backdrop closes ----
   const shotImgs = document.querySelectorAll('.prose .shot img, .trip-photos img, .tk-grid img');
   if (shotImgs.length && window.HTMLDialogElement) {

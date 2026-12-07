@@ -53,10 +53,7 @@
 
           <nav class="life-jump" aria-label="Sections on this page">
             <a href="#travel"><i class="fas fa-plane-departure" aria-hidden="true"></i>Travel</a>
-            <a href="#music"><i class="fas fa-music" aria-hidden="true"></i>Music</a>
-            <a href="#sports"><i class="fas fa-basketball" aria-hidden="true"></i>Sports</a>
-            <a href="#water"><i class="fas fa-water" aria-hidden="true"></i>On the water</a>
-            <a href="#art"><i class="fas fa-pencil" aria-hidden="true"></i>Art</a>
+            <a href="#activities"><i class="fas fa-shapes" aria-hidden="true"></i>Activities</a>
           </nav>
 
           <!-- ============================ TRAVEL ============================
@@ -290,154 +287,179 @@
             </ol>
           </section>
 
-          <!-- ============================ MUSIC ============================
-            Each instrument is an .inst card: a photo with the label, title and text over its lower part.
-            The three cards share rows, so their labels, titles and text line up.
-          -->
-          <section class="cat life-cat" id="music">
-            <div class="cat-head reveal"><h2>Music</h2><span class="rule"></span><span class="cat-n">3 instruments</span></div>
-            <p class="cat-intro reveal">Graded exams, orchestras in Hong Kong and Honolulu, and music contests on all three.</p>
-            <div class="inst-grid">
-              <article class="inst reveal">
-                <img src="content/life/violin.jpg" alt="A violin and bow on a small table" loading="lazy" decoding="async" style="object-position: 70% center" />
-                <span class="inst-tag">Orchestra 2016 – 2017 · Contests</span>
-                <h3>Violin</h3>
-                <p>I reached Grade 8 on violin. I played in the McKinley High School orchestra in Honolulu from 2016 to 2017, and in music contests.</p>
-              </article>
-              <article class="inst reveal">
-                <img src="content/life/erhu.jpg" alt="An erhu and its bow against a plain grey background" loading="lazy" decoding="async" style="object-position: center top" />
-                <span class="inst-tag">Chinese orchestra 2011 – 2015 · Contests</span>
-                <h3>Erhu <span lang="zh-Hant">二胡</span></h3>
-                <p>A two-string Chinese fiddle. I hold the Performance Grade (<span lang="zh-Hant">演奏級</span>), played in the Chinese orchestras at Hon Wah College and City University of Hong Kong from 2011 to 2015, and in music contests.</p>
-              </article>
-              <article class="inst reveal">
-                <img src="content/life/piano.jpg" alt="A black grand piano on a stage in front of a warm-lit curtain" loading="lazy" decoding="async" style="object-position: center top" />
-                <span class="inst-tag">Contests</span>
-                <h3>Piano</h3>
-                <p>I reached Grade 5 on piano, and have played it in music contests too.</p>
-              </article>
-            </div>
-          </section>
-
-          <!-- ============================ SPORTS ============================
+          <!-- ============================ ACTIVITIES ============================
+            Music, sports, water sports and art in one section, with no photos. Every activity has a line drawing
+            (an inline <svg class="m-svg"> drawn in the accent colours) that moves on hover.
+            Each activity is a .tile in the .act-bento grid: 4 columns. .s2 makes a tile 2 columns wide and .s4
+            the whole row; .m-tall makes it 2 rows tall, and .m-wide makes it 2 columns with the drawing on the left.
+            data-g on a tile names its group (music, sports, water or art). The chips above the grid dim
+            every tile outside the chosen group (js/main.js). To add an activity, copy a tile of the same
+            kind, set its data-g, and update the count in .cat-n. Short facts go in .m-tags pills.
             The .lanes chart runs from 2006 to 2015. Each year is 10% of the track, so a run's --a and --b
             are the middle of its first and last year: 2006 is 5%, 2007 is 15%, ... 2015 is 95%.
+            A .rider in a run travels along it when the sports tile is hovered (.rider-sw is the swimmer,
+            content/life/swimmer-line.png used as a mask; .rider-bb the basketball; .rider-sh the shuttlecock).
+            The four columns under the chart (.m-why4) are the write-ups, one per sport.
           -->
-          <section class="cat life-cat" id="sports">
-            <div class="cat-head reveal"><h2>Sports</h2><span class="rule"></span><span class="cat-n">3 sports</span></div>
-            <p class="cat-intro reveal">Ten years of school teams in Hong Kong, and tennis.</p>
-
-            <figure class="lanes reveal" aria-label="Years on school teams in Hong Kong: swimming 2006 to 2010, basketball 2011 to 2015, badminton 2011 to 2015">
-              <figcaption><span class="kind">School teams · Hong Kong</span><span class="lanes-span">2006 <i></i> 2015</span></figcaption>
-              <a class="lane" href="#water" style="--c: #4cc3ff; --a: 5%; --b: 45%">
-                <span class="lane-n">01</span>
-                <span class="lane-name"><span><b>Swimming</b><small>Elementary school team</small></span></span>
-                <span class="track"><span class="run"><em>2006</em><em>2010</em></span></span>
-              </a>
-              <div class="lane" style="--c: #f5a524; --a: 55%; --b: 95%">
-                <span class="lane-n">02</span>
-                <span class="lane-name"><span><b>Basketball</b><small>School team</small></span></span>
-                <span class="track"><span class="run"><em>2011</em><em>2015</em></span></span>
-              </div>
-              <div class="lane" style="--c: #3ee6b0; --a: 55%; --b: 95%">
-                <span class="lane-n">03</span>
-                <span class="lane-name"><span><b>Badminton</b><small>School team</small></span></span>
-                <span class="track"><span class="run"><em>2011</em><em>2015</em></span></span>
-              </div>
-              <div class="lanes-axis" aria-hidden="true"><span></span><span class="axis"><b>2006</b><b>07</b><b>08</b><b>09</b><b>10</b><b>2011</b><b>12</b><b>13</b><b>14</b><b>15</b></span></div>
-            </figure>
-
-            <div class="sport-grid">
-              <article class="sport reveal">
-                <div class="sport-img"><img src="content/life/basketball.jpg" alt="A basketball in the air above a hoop against a blue sky" loading="lazy" decoding="async" /><span class="board">2011<i>–</i>2015</span></div>
-                <div class="sport-body">
-                  <span class="kind">School team</span>
-                  <h3>Basketball</h3>
-                  <p>I played on my school's basketball team in Hong Kong from 2011 to 2015.</p>
-                </div>
-              </article>
-              <article class="sport reveal">
-                <div class="sport-img"><img src="content/life/badminton.jpg" alt="A badminton racket and two shuttlecocks on a green court" loading="lazy" decoding="async" /><span class="board">2011<i>–</i>2015</span></div>
-                <div class="sport-body">
-                  <span class="kind">School team</span>
-                  <h3>Badminton</h3>
-                  <p>I played on my school's badminton team in Hong Kong from 2011 to 2015.</p>
-                </div>
-              </article>
-              <article class="sport reveal">
-                <div class="sport-img"><img src="content/life/tennis.jpg" alt="A tennis racket and two balls on a court" loading="lazy" decoding="async" /></div>
-                <div class="sport-body">
-                  <span class="kind">Sport</span>
-                  <h3>Tennis</h3>
-                  <p>I play tennis as well.</p>
-                </div>
-              </article>
+          <section class="cat life-cat" id="activities">
+            <div class="cat-head reveal"><h2>Activities</h2><span class="rule"></span><span class="cat-n">10 activities</span></div>
+            <p class="cat-intro reveal">Orchestras in Hong Kong and Honolulu, ten years on school teams in Hong Kong, windsurfing and kayaking courses with the LCSD, and drawing.</p>
+            <div class="act-chips reveal" role="group" aria-label="Filter activities">
+              <button type="button" data-f="all" aria-pressed="true">All</button>
+              <button type="button" data-f="music" aria-pressed="false"><i class="fas fa-music" aria-hidden="true"></i>Music</button>
+              <button type="button" data-f="sports" aria-pressed="false"><i class="fas fa-basketball" aria-hidden="true"></i>Sports</button>
+              <button type="button" data-f="water" aria-pressed="false"><i class="fas fa-water" aria-hidden="true"></i>Water</button>
+              <button type="button" data-f="art" aria-pressed="false"><i class="fas fa-pencil" aria-hidden="true"></i>Art</button>
             </div>
-          </section>
 
-          <!-- ============================ ON THE WATER ============================
-            Each .feature has a photo and a .ladder of the levels finished, lowest first.
-          -->
-          <section class="cat life-cat" id="water">
-            <div class="cat-head reveal"><h2>On the water</h2><span class="rule"></span><span class="cat-n">3 sports</span></div>
-            <p class="cat-intro reveal">Windsurfing and kayaking courses with Hong Kong's Leisure and Cultural Services Department (LCSD), and a swimming team.</p>
+            <div class="act-bento">
+              <article class="tile m-draw m-tall reveal" data-g="music">
+                <span class="grp"><i class="fas fa-music" aria-hidden="true"></i>Music</span>
+                <svg class="m-svg" viewBox="0 0 260 70" aria-hidden="true">
+                  <g class="bow"><path d="M46 8 Q150 1 252 6" /><path d="M54 11 L248 9" stroke-width="1" /><path d="M46 7 h9 v6 h-9 Z" /><path d="M252 6 l-3 4" /></g>
+                  <path d="M118 35 C118 23 127 15 141 15 C153 15 162 16 166 19 Q176 26 186 18 C196 12 206 11 218 11 C238 11 250 22 250 35 C250 48 238 59 218 59 C206 59 196 58 186 52 Q176 44 166 51 C162 54 153 55 141 55 C127 55 118 47 118 35 Z" />
+                  <path d="M52 32 L176 30 L176 40 L52 38 Z" />
+                  <path d="M30 31 L52 32 L52 38 L30 39 Z" /><path d="M36 31 V25 M44 31.5 V26 M40 38.6 V45 M48 38.2 V44" />
+                  <circle cx="22" cy="35" r="7" /><path d="M22 35 m-3 0 a3 3 0 1 1 3 3" />
+                  <path d="M184 26 C190 23 198 31 206 27 M184 44 C190 47 198 39 206 43" /><circle cx="184" cy="26" r="1.2" /><circle cx="206" cy="27" r="1.2" /><circle cx="184" cy="44" r="1.2" /><circle cx="206" cy="43" r="1.2" /><path d="M195 29.5 V40.5" stroke-width="2" />
+                  <path d="M222 30.5 L240 32 Q243 35 240 38 L222 39.5 Z" />
+                  <path class="str" d="M52 33.2 L222 32.6 M52 34.5 L222 34.3 M52 35.5 L222 35.7 M52 36.8 L222 37.4" />
+                </svg>
+                <h3>Violin</h3>
+                <p>I started learning the violin at five. In Hong Kong I took the ABRSM (Associated Board of the Royal Schools of Music) graded exams, which run from Grade 1 to Grade 8, and passed Grade 8. From 2016 to 2017 I played in the orchestra at McKinley High School in Honolulu, and I have taken part in music contests.</p>
+                <div class="m-tags"><span class="chip">ABRSM Grade 8</span><span class="chip">Orchestra · 2016 – 2017</span><span class="chip">Contests</span></div>
+              </article>
+              <article class="tile m-draw m-tall reveal" data-g="music">
+                <span class="grp"><i class="fas fa-music" aria-hidden="true"></i>Music</span>
+                <svg class="m-svg" viewBox="0 0 260 70" aria-hidden="true">
+                  <path d="M14 30 c-6 -2 -6 -12 2 -12" /><path d="M14 30 H226" stroke-width="2.4" />
+                  <path d="M34 22 V38 M48 22 V38" /><circle cx="34" cy="20" r="2.5" /><circle cx="48" cy="20" r="2.5" />
+                  <rect x="226" y="20" width="28" height="28" rx="3" /><path d="M232 20 V48 M248 20 V48" />
+                  <path class="str" d="M40 36 L226 38" /><path class="str" d="M54 39 L226 41" />
+                  <g class="ebow"><path d="M60 62 Q150 50 246 60" /><path d="M60 58 Q150 46 246 56" opacity=".5" /></g>
+                  <g transform="translate(232 16)"><g class="note" style="--i: 0"><ellipse cx="0" cy="0" rx="3" ry="2.2" transform="rotate(-20)" /><path d="M2.8 -.8 V-12 q4.5 2 3.8 7.5" /></g></g><g transform="translate(243 12)"><g class="note" style="--i: 1"><ellipse cx="0" cy="0" rx="3" ry="2.2" transform="rotate(-20)" /><path d="M2.8 -.8 V-12 q4.5 2 3.8 7.5" /></g></g><g transform="translate(252 17)"><g class="note" style="--i: 2"><ellipse cx="0" cy="0" rx="3" ry="2.2" transform="rotate(-20)" /><path d="M2.8 -.8 V-12 q4.5 2 3.8 7.5" /></g></g>
+                </svg>
+                <h3>Erhu <span class="zh" lang="zh-Hant">二胡</span></h3>
+                <p>I started learning the erhu, a two-string Chinese fiddle, in elementary school. In Hong Kong I passed the Performance Grade of the Central Conservatory of Music, Beijing, the level above Grade 10 in its exams. From 2011 to 2015 I played in Chinese orchestras at Hon Wah College and, for one year, at City University of Hong Kong. I have also taken part in contests.</p>
+                <div class="m-tags"><span class="chip">Performance Grade <span lang="zh-Hant">演奏級</span></span><span class="chip">Orchestras · 2011 – 2015</span><span class="chip">Contests</span></div>
+              </article>
+              <article class="tile m-draw m-wide reveal" data-g="music">
+                <span class="grp"><i class="fas fa-music" aria-hidden="true"></i>Music</span>
+                <svg class="m-svg" viewBox="0 0 260 70" aria-hidden="true">
+                  <rect class="wk" style="--d: 0.00s" x="8.0" y="12" width="17.4" height="48" />
+                  <rect class="wk" style="--d: 0.04s" x="25.4" y="12" width="17.4" height="48" />
+                  <rect class="wk" style="--d: 0.08s" x="42.9" y="12" width="17.4" height="48" />
+                  <rect class="wk" style="--d: 0.12s" x="60.3" y="12" width="17.4" height="48" />
+                  <rect class="wk" style="--d: 0.16s" x="77.7" y="12" width="17.4" height="48" />
+                  <rect class="wk" style="--d: 0.20s" x="95.1" y="12" width="17.4" height="48" />
+                  <rect class="wk" style="--d: 0.24s" x="112.6" y="12" width="17.4" height="48" />
+                  <rect class="wk" style="--d: 0.28s" x="130.0" y="12" width="17.4" height="48" />
+                  <rect class="wk" style="--d: 0.32s" x="147.4" y="12" width="17.4" height="48" />
+                  <rect class="wk" style="--d: 0.36s" x="164.9" y="12" width="17.4" height="48" />
+                  <rect class="wk" style="--d: 0.40s" x="182.3" y="12" width="17.4" height="48" />
+                  <rect class="wk" style="--d: 0.44s" x="199.7" y="12" width="17.4" height="48" />
+                  <rect class="wk" style="--d: 0.48s" x="217.1" y="12" width="17.4" height="48" />
+                  <rect class="wk" style="--d: 0.52s" x="234.6" y="12" width="17.4" height="48" />
+                  <rect class="bk" x="20.4" y="12" width="10" height="29" rx="1" />
+                  <rect class="bk" x="37.9" y="12" width="10" height="29" rx="1" />
+                  <rect class="bk" x="72.7" y="12" width="10" height="29" rx="1" />
+                  <rect class="bk" x="90.1" y="12" width="10" height="29" rx="1" />
+                  <rect class="bk" x="107.6" y="12" width="10" height="29" rx="1" />
+                  <rect class="bk" x="142.4" y="12" width="10" height="29" rx="1" />
+                  <rect class="bk" x="159.9" y="12" width="10" height="29" rx="1" />
+                  <rect class="bk" x="194.7" y="12" width="10" height="29" rx="1" />
+                  <rect class="bk" x="212.1" y="12" width="10" height="29" rx="1" />
+                  <rect class="bk" x="229.6" y="12" width="10" height="29" rx="1" />
+                </svg>
+                <h3>Piano</h3>
+                <p>I started learning the piano in high school and passed ABRSM Grade 5 in Hong Kong.</p>
+                <div class="m-tags"><span class="chip">ABRSM Grade 5</span></div>
+              </article>
+              <article class="tile act-art m-wide reveal" data-g="art">
+                <span class="grp"><i class="fas fa-pencil" aria-hidden="true"></i>Art</span>
+                <svg class="m-svg" viewBox="0 0 260 70" aria-hidden="true"><path class="sq" d="M8 52 C 48 30, 78 64, 118 46 S 176 30, 196 40" /><g class="pc"><g transform="rotate(-32 196 40)"><path d="M196 40 L210 34 V46 Z" /><rect x="210" y="34" width="46" height="12" rx="1" /><path d="M246 34 V46" /></g></g></svg>
+                <h3>Drawing</h3>
+                <p>I learned drawing from elementary school through high school, and pencil sketching is the kind I like most. I was an art major, and I have taken part in drawing contests.</p>
+                <div class="m-tags"><span class="chip">Pencil sketching</span><span class="chip">Art major</span><span class="chip">Drawing contests</span></div>
+              </article>
 
-            <article class="feature reveal">
-              <div class="feature-img"><img src="content/life/windsurfing.jpg" alt="Windsurfers on choppy sea water" loading="lazy" decoding="async" /></div>
-              <div class="feature-body">
-                <span class="kind">LCSD courses · Hong Kong</span>
-                <h3>Windsurfing</h3>
-                <ol class="ladder">
+              <article class="tile act-teams s4 reveal" data-g="sports">
+                <span class="grp"><i class="fas fa-basketball" aria-hidden="true"></i>Sports</span>
+                <figure class="lanes reveal" aria-label="Years on school teams in Hong Kong: swimming 2006 to 2010, basketball 2011 to 2015, badminton 2011 to 2015; and tennis">
+                  <div class="lane has-rider lane-swim" style="--c: #4cc3ff; --a: 5%; --b: 45%">
+                    <span class="lane-n">01</span>
+                    <span class="lane-name"><span><b>Swimming</b><small>Elementary school team</small></span></span>
+                    <span class="track"><span class="run"><svg class="m-wave" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="m-swg"><stop offset="0" stop-color="#4cc3ff" stop-opacity=".45" /><stop offset="1" stop-color="#4cc3ff" /></linearGradient></defs><path d="M0 5 q3.125 -4.5 6.25 0 t6.25 0 t6.25 0 t6.25 0 t6.25 0 t6.25 0 t6.25 0 t6.25 0 t6.25 0 t6.25 0 t6.25 0 t6.25 0 t6.25 0 t6.25 0 t6.25 0 t6.25 0" /></svg><span class="rider rider-sw" aria-hidden="true"></span><em>2006</em><em>2010</em></span></span>
+                  </div>
+                  <div class="lane has-rider" style="--c: #f5a524; --a: 55%; --b: 95%">
+                    <span class="lane-n">02</span>
+                    <span class="lane-name"><span><b>Basketball</b><small>School team</small></span></span>
+                    <span class="track"><span class="run"><svg class="rider rider-bb" viewBox="34 4 52 52" aria-hidden="true"><circle cx="60" cy="30" r="24" /><path d="M60 6 V54 M36 30 H84" /><path d="M43 13 Q55 30 43 47 M77 13 Q65 30 77 47" /></svg><em>2011</em><em>2015</em></span></span>
+                  </div>
+                  <div class="lane has-rider" style="--c: #3ee6b0; --a: 55%; --b: 95%">
+                    <span class="lane-n">03</span>
+                    <span class="lane-name"><span><b>Badminton</b><small>School team</small></span></span>
+                    <span class="track"><span class="run"><svg class="rider rider-sh" viewBox="36 2 48 52" aria-hidden="true"><path class="ck" d="M52 46 a8 8 0 0 0 16 0 Z" /><path d="M52 46 L40 10 M68 46 L80 10 M56 46 L52 10 M64 46 L68 10" /><path d="M40 10 Q60 4 80 10 M45 26 Q60 22 75 26" /></svg><em>2011</em><em>2015</em></span></span>
+                  </div>
+                  <div class="lane m-tennis" style="--c: #c084fc">
+                    <span class="lane-n">04</span>
+                    <span class="lane-name"><span><b>Tennis</b><small>Free time</small></span></span>
+                    <span class="track"><svg class="ball" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="26" /><path d="M10 13 C 22 24, 22 36, 10 47" /><path d="M50 13 C 38 24, 38 36, 50 47" /></svg></span>
+                  </div>
+                  <div class="lanes-axis" aria-hidden="true"><span></span><span class="axis"><b>2006</b><b>07</b><b>08</b><b>09</b><b>10</b><b>2011</b><b>12</b><b>13</b><b>14</b><b>15</b></span></div>
+                </figure>
+                <div class="m-why m-why4">
+                  <div style="--c: #4cc3ff"><span class="m-ico m-swim-img" aria-hidden="true"></span><h3>Swimming</h3><p>I swam on my elementary school team in Hong Kong from 2006 to 2010 and took part in swimming contests.</p></div>
+                  <div style="--c: #f5a524"><svg class="m-ico" viewBox="34 4 52 52" aria-hidden="true">
+                    <g class="bb"><circle cx="60" cy="30" r="24" /><path d="M60 6 V54 M36 30 H84" /><path d="M43 13 Q55 30 43 47 M77 13 Q65 30 77 47" /></g>
+                  </svg><h3>Basketball</h3><p>I played on my school basketball team in Hong Kong from 2011 to 2015.</p></div>
+                  <div style="--c: #3ee6b0"><svg class="m-ico" viewBox="36 2 48 52" aria-hidden="true">
+                    <g class="sh"><path d="M52 46 a8 8 0 0 0 16 0 Z" /><path d="M52 46 L40 10 M68 46 L80 10 M56 46 L52 10 M64 46 L68 10" /><path d="M40 10 Q60 4 80 10 M45 26 Q60 22 75 26" /></g>
+                  </svg><h3>Badminton</h3><p>I played on my school badminton team in Hong Kong from 2011 to 2015.</p></div>
+                  <div style="--c: #c084fc"><svg class="m-ico" viewBox="2 0 98 66" aria-hidden="true">
+                    <defs><clipPath id="m-rk-head"><ellipse cx="34" cy="26" rx="14" ry="18" /></clipPath></defs>
+                    <g class="rk"><g transform="rotate(-38 34 40)">
+                      <ellipse cx="34" cy="26" rx="16" ry="20" /><ellipse cx="34" cy="26" rx="14" ry="18" stroke-width=".8" />
+                      <g clip-path="url(#m-rk-head)" stroke-width=".7"><path d="M24 4 V48 M28 4 V48 M32 4 V48 M36 4 V48 M40 4 V48 M44 4 V48 M16 12 H52 M16 16.5 H52 M16 21 H52 M16 25.5 H52 M16 30 H52 M16 34.5 H52 M16 39 H52" /></g>
+                      <path d="M27 44 L32 54 M41 44 L36 54 M28 46 Q34 50 40 46" />
+                      <path d="M31.5 54 H36.5 V74 H31.5 Z" /><path d="M31.5 60 L36.5 57 M31.5 65 L36.5 62 M31.5 70 L36.5 67" stroke-width=".8" />
+                    </g></g>
+                    <g class="tb"><circle cx="88" cy="14" r="7" /><path d="M82.5 9.5 Q87 14 82.5 18.5 M93.5 9.5 Q89 14 93.5 18.5" stroke-width=".9" /></g><path d="M68 12 h8 M70 17 h5" stroke-width=".9" opacity=".6" />
+                  </svg><h3>Tennis</h3><p>I play tennis in my free time.</p></div>
+                </div>
+              </article>
+
+              <article class="tile s2 reveal" data-g="water">
+                <span class="grp"><i class="fas fa-water" aria-hidden="true"></i>Water</span>
+                <svg class="m-svg" viewBox="0 0 260 70" aria-hidden="true">
+                  <path class="wv" d="M0 64 q10 -5 20 0 q10 -5 20 0 q10 -5 20 0 q10 -5 20 0 q10 -5 20 0 q10 -5 20 0 q10 -5 20 0 q10 -5 20 0 q10 -5 20 0 q10 -5 20 0 q10 -5 20 0 q10 -5 20 0 q10 -5 20 0" />
+                  <path d="M40 56 Q130 62 220 54 Q130 50 40 56 Z" />
+                  <g class="sail"><path d="M128 54 L138 6" /><path d="M138 6 Q176 28 180 50 L130 50 Z" /><path d="M132 34 L178 38" /></g>
+                </svg>
+                <div class="act-head"><h3>Windsurfing</h3><span class="act-k">LCSD courses · Hong Kong</span></div>
+                <ol class="act-steps">
                   <li><b>Basic</b><span>Launching, landing, stance, rigging, self-rescue, tacking and gybing in lighter winds</span></li>
-                  <li><b>Intermediate</b><span>Stronger winds, harness and harness lines, foot straps, mast track adjustments</span></li>
-                  <li><b>Short Board / Fun Board</b><span>Around Beaufort Force 3+, water starts and carve gybes</span></li>
+                  <li><b>Intermediate</b><span>Stronger winds, harness and harness lines, foot straps, mast track adjustment</span></li>
+                  <li><b>Short Board / Fun Board</b><span>Winds of about Beaufort Force 3 and above, water starts and carve gybes</span></li>
                   <li class="top"><b>Advanced &amp; Wave Board</b></li>
                 </ol>
-              </div>
-            </article>
-
-            <article class="feature flip reveal">
-              <div class="feature-img"><img src="content/life/kayak.jpg" alt="The bow of a yellow kayak on a calm bay with mountains behind" loading="lazy" decoding="async" /></div>
-              <div class="feature-body">
-                <span class="kind">LCSD Kayak Star Award · Hong Kong</span>
-                <h3>Kayaking</h3>
-                <ol class="ladder">
+              </article>
+              <article class="tile s2 reveal" data-g="water">
+                <span class="grp"><i class="fas fa-water" aria-hidden="true"></i>Water</span>
+                <svg class="m-svg" viewBox="0 0 260 70" aria-hidden="true">
+                  <path class="wv" d="M0 60 q10 -5 20 0 q10 -5 20 0 q10 -5 20 0 q10 -5 20 0 q10 -5 20 0 q10 -5 20 0 q10 -5 20 0 q10 -5 20 0 q10 -5 20 0 q10 -5 20 0 q10 -5 20 0 q10 -5 20 0 q10 -5 20 0" />
+                  <path d="M20 42 Q130 58 240 42 Q130 30 20 42 Z" /><ellipse cx="130" cy="41" rx="16" ry="4" />
+                  <g class="pdl"><path d="M86 14 L174 62" /><ellipse cx="80" cy="11" rx="10" ry="4" transform="rotate(29 80 11)" /><ellipse cx="180" cy="65" rx="10" ry="4" transform="rotate(29 180 65)" /></g>
+                </svg>
+                <div class="act-head"><h3>Kayaking</h3><span class="act-k">LCSD Kayak Star Award · Hong Kong</span></div>
+                <ol class="act-steps">
                   <li><b>Kayak 1 Star</b><span>Basic paddling strokes on sheltered water</span></li>
-                  <li><b>Kayak 2 Star</b><span>More strokes and skills, including lifejacket knowledge</span></li>
+                  <li><b>Kayak 2 Star</b><span>Further strokes and skills, including lifejacket knowledge</span></li>
                   <li><b>Kayak 3 Star</b><span>The highest level of the Kayak Star Award scheme</span></li>
-                  <li class="top"><b>Elementary Kayak Clinic</b><span>The course for paddlers who already hold the 3 Star award</span></li>
+                  <li class="top"><b>Elementary Kayak Clinic</b><span>A follow-on course for holders of the 3 Star award</span></li>
                 </ol>
-              </div>
-            </article>
-
-            <article class="feature reveal">
-              <div class="feature-img"><img src="content/life/swimming.jpg" alt="A row of starting blocks along the lanes of an empty pool" loading="lazy" decoding="async" /></div>
-              <div class="feature-body">
-                <span class="kind">School team · Hong Kong</span>
-                <h3>Swimming</h3>
-                <ol class="ladder">
-                  <li><b>Elementary school swimming team</b><span>2006 – 2010</span></li>
-                  <li class="top"><b>Swimming contests</b></li>
-                </ol>
-              </div>
-            </article>
-          </section>
-
-          <!-- ============================ ART ============================ -->
-          <section class="cat life-cat" id="art">
-            <div class="cat-head reveal"><h2>Art</h2><span class="rule"></span><span class="cat-n">1</span></div>
-            <p class="cat-intro reveal">Drawing: I was an art major, and have entered drawing contests.</p>
-            <article class="feature sketch reveal">
-              <div class="feature-img"><figure class="taped"><img src="content/life/drawing.jpg" alt="A row of coloured pencils on a pink surface" loading="lazy" decoding="async" /></figure></div>
-              <div class="feature-body">
-                <span class="kind">Art major · Contests</span>
-                <h3>Drawing</h3>
-                <ol class="ladder">
-                  <li><b>Art major</b></li>
-                  <li class="top"><b>Drawing contests</b></li>
-                </ol>
-              </div>
-            </article>
+              </article>
+            </div>
           </section>
 
         </div>
@@ -447,15 +469,6 @@
     <footer>
       <div class="wrap">
         <span>© <span data-year>2026</span> Hok Wai Chan</span><a href="https://github.com/hokwaichan" target="_blank" rel="noopener">github.com/hokwaichan</a>
-        <p class="credits">Photos from Wikimedia Commons:
-          <a href="https://commons.wikimedia.org/wiki/File:Whee_(2347991073).jpg" target="_blank" rel="noopener">basketball</a> by Marcus Quigmire (<a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener">CC BY-SA 2.0</a>),
-          <a href="https://commons.wikimedia.org/wiki/File:Badminton_Palembang.jpg" target="_blank" rel="noopener">badminton</a> by Nasywaaf (<a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>),
-          <a href="https://commons.wikimedia.org/wiki/File:Tennis_Racket_and_Balls.jpg" target="_blank" rel="noopener">tennis</a> by Vladsinger (<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>),
-          <a href="https://commons.wikimedia.org/wiki/File:Kayaking_in_Deep_Cove_(31673692778).jpg" target="_blank" rel="noopener">kayak</a> by Jennifer C. (<a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a>),
-          <a href="https://commons.wikimedia.org/wiki/File:Swimming_Pool_lanes_and_starting_blocks_at_AIS.jpg" target="_blank" rel="noopener">swimming</a> by KeepActive Australia (<a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>),
-          <a href="https://commons.wikimedia.org/wiki/File:Lulu_windsurfing_d.JPG" target="_blank" rel="noopener">windsurfing</a> by Windsurf ro (<a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>);
-          <a href="https://commons.wikimedia.org/wiki/File:Erhu_in_the_Mets.jpg" target="_blank" rel="noopener">erhu</a>, <a href="https://commons.wikimedia.org/wiki/File:Young_Chang_grand_pianos_on_the_stage_(2016-08-27_11.22.27_pxhere_1380087).jpg" target="_blank" rel="noopener">piano</a>, <a href="https://commons.wikimedia.org/wiki/File:%C4%8Celo_and_Violin_with_bow_on_the_small_table_(2019-06-30_13.00.34_by_Marko_Milivojevic_@PIXNIO_2590929).jpg" target="_blank" rel="noopener">violin</a> and <a href="https://commons.wikimedia.org/wiki/File:Colored_pencils_lined_up_on_pink_surface.jpg" target="_blank" rel="noopener">pencils</a> are public domain.
-        </p>
       </div>
     </footer>
 
