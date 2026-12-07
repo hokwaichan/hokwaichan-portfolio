@@ -272,8 +272,6 @@ section { padding: 110px 0; }
 footer { border-top: 1px solid var(--line); padding: 2rem 0; font-family: var(--mono); font-size: .8rem; color: var(--muted); }
 footer .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 footer a:hover { color: var(--accent); }
-footer .credits { flex-basis: 100%; margin: .4rem 0 0; font-size: .7rem; line-height: 1.7; opacity: .8; }
-footer .credits a { text-decoration: underline; text-underline-offset: 2px; }
 
 /* ---------- project detail ---------- */
 .back { display: inline-flex; align-items: center; gap: .5rem; font-family: var(--mono); font-size: .85rem; color: var(--muted); margin-bottom: 1.6rem; min-height: 44px; transition: color .2s; }
@@ -476,32 +474,61 @@ footer .credits a { text-decoration: underline; text-underline-offset: 2px; }
 .lightbox-nav[hidden] { display: none; }
 
 
-/* music: instrument cards with the grade on the photo */
-/* the three cards share rows (subgrid), so labels, titles and text line up across them */
-.inst-grid { display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: minmax(280px, auto) auto auto auto; gap: 1.5rem; }
-.inst { position: relative; display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; isolation: isolate; color: #e6edf3; background: #05080c; transition: transform .3s var(--ease), border-color .3s; }
-.inst:hover { transform: translateY(-2px); border-color: rgba(62, 230, 176, .55); }
-.inst > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform .6s var(--ease); }
-.inst:hover > img { transform: scale(1.03); }
-.inst::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgba(5, 8, 12, .97) 0%, rgba(5, 8, 12, .88) 45%, rgba(5, 8, 12, .25) 70%, rgba(5, 8, 12, 0) 100%); }
-.inst-tag { grid-row: 2; align-self: end; padding: 0 1.6rem; font-family: var(--mono); font-size: .74rem; color: #8fe9cc; }
-.inst h3 { grid-row: 3; padding: .45rem 1.6rem 0; font-size: 1.55rem; line-height: 1.2; }
-.inst p { grid-row: 4; align-self: start; padding: .4rem 1.6rem 1.6rem; color: rgba(230, 237, 243, .74); font-size: .92rem; }
-@supports not (grid-template-rows: subgrid) {
-  .inst { display: flex; flex-direction: column; justify-content: flex-end; min-height: 470px; }
+/* activities: one section of tiles, filtered by the chips above it (life.html) */
+.act-chips { display: flex; flex-wrap: wrap; gap: .45rem; margin: -.6rem 0 1.4rem; }
+.act-chips button { display: inline-flex; align-items: center; gap: .45rem; min-height: 36px; font: 500 .78rem var(--mono); color: var(--muted); background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: .42rem .85rem; cursor: pointer; transition: color .2s, border-color .2s, background .2s; }
+.act-chips button:hover { color: var(--ink); border-color: color-mix(in srgb, var(--accent) 50%, var(--line)); }
+.act-chips button[aria-pressed="true"] { color: var(--ink); border-color: var(--accent); background: var(--accent-soft); }
+.act-k { font-family: var(--mono); font-size: .72rem; letter-spacing: .04em; color: var(--accent); }
+.grp { display: inline-flex; align-items: center; gap: .45rem; font: 500 .7rem var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.grp i { color: var(--accent); font-size: .8rem; }
+.act-bento { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.act-bento .s2 { grid-column: span 2; }
+.act-bento .s3 { grid-column: span 3; }
+.tile { position: relative; padding: 1.4rem 1.5rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-2); overflow: hidden; transition: transform .3s var(--ease), border-color .3s, opacity .5s var(--ease), filter .35s var(--ease); }
+.tile:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--accent) 40%, var(--line)); }
+.tile h3 { font-size: 1.3rem; line-height: 1.2; }
+.act-bento .tile.dim { opacity: .18; filter: grayscale(1); }
+.zh { font-weight: 400; color: var(--muted); margin-left: .35rem; font-size: .8em; }
+
+/* art: graph paper and a pencil line that draws itself */
+.act-art { display: flex; flex-direction: column; background-color: var(--bg-2); background-image: linear-gradient(rgba(var(--accent-2-rgb), .08) 1px, transparent 1px), linear-gradient(90deg, rgba(var(--accent-2-rgb), .08) 1px, transparent 1px); background-size: 22px 22px; }
+.act-art h3 { font-size: 1.3rem; line-height: 1.2; letter-spacing: normal; margin-top: .7rem; }
+.act-art p { color: var(--prose); font-size: .9rem; margin-top: .4rem; }
+.act-art path { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 420; stroke-dashoffset: 420; }
+.act-art.in path { animation: pencil 1.6s .3s var(--ease) forwards; }
+@keyframes pencil { to { stroke-dashoffset: 0; } }
+
+/* sports: the school-team lanes inside a tile */
+.act-teams .lanes { margin: .8rem 0 0; padding: 0; border: 0; background: none; }
+.act-teams .lane, .act-teams .lanes-axis { grid-template-columns: 34px 190px 1fr; }
+
+/* water: the levels finished, lowest first, the last one starred */
+.act-head { display: flex; justify-content: space-between; align-items: baseline; gap: .6rem 1rem; flex-wrap: wrap; margin-top: .9rem; }
+.act-steps { position: relative; display: grid; gap: 1rem; margin-top: 1.2rem; list-style: none; counter-reset: s; }
+.act-steps li { position: relative; padding-left: 2.4rem; counter-increment: s; }
+/* the line joins each circle to the next one (1rem gap + 12px to its centre), so it stops at the last circle */
+.act-steps li:not(:last-child)::after { content: ""; position: absolute; left: 11px; top: 12px; bottom: calc(-1rem - 12px); width: 2px; background: linear-gradient(180deg, var(--accent-2), var(--accent)); }
+.act-steps li::before { content: counter(s); position: absolute; z-index: 1; top: 0; left: 0; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font: 500 .7rem var(--mono); color: var(--on-accent); background: var(--accent); box-shadow: 0 0 0 4px var(--bg-2); }
+.act-steps li.top::before { content: "★"; background: var(--accent-2); box-shadow: 0 0 0 4px var(--bg-2), 0 0 16px var(--accent-2); }
+.act-steps b { display: block; font-size: .96rem; line-height: 1.3; }
+.act-steps span { display: block; margin-top: .2rem; font-size: .84rem; color: var(--muted); }
+
+@media (max-width: 1000px) {
+  .act-bento { grid-template-columns: repeat(2, 1fr); }
+  .act-bento .s3 { grid-column: span 2; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .act-art path { stroke-dashoffset: 0; }
 }
 
 
 /* sports: school-team years as swimming-pool lanes */
 .lanes { margin: 0 0 1.5rem; padding: 1.5rem 1.8rem 1.2rem; border: 1px solid var(--line); border-radius: var(--radius); background: radial-gradient(90% 140% at 100% 0%, rgba(var(--accent-2-rgb), .07), transparent 60%), var(--bg-2); }
-.lanes figcaption { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: .6rem; }
-.lanes-span { font-family: var(--mono); font-size: .75rem; color: var(--muted); }
-.lanes-span i { display: inline-block; width: 36px; height: 1px; margin: 0 .4rem; vertical-align: middle; background: var(--muted); }
 .lane { display: grid; grid-template-columns: 44px 210px 1fr; align-items: center; gap: 1rem; padding: 1.15rem 0; border-top: 1px dashed var(--line); color: inherit; }
 .lane-n { font-family: var(--mono); font-size: 1.5rem; line-height: 1; color: var(--c); }
 .lane-name b { display: block; font-size: 1.05rem; line-height: 1.3; transition: color .2s; }
 .lane-name small { display: block; font-family: var(--mono); font-size: .72rem; color: var(--muted); }
-a.lane:hover .lane-name b { color: var(--c); }
 .track { position: relative; height: 46px; background: repeating-linear-gradient(90deg, transparent 0 calc(10% - 1px), var(--line) calc(10% - 1px) 10%); }
 .track::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 1px dashed rgba(139, 152, 165, .25); }
 .run { position: absolute; left: var(--a); width: calc(var(--b) - var(--a)); top: 50%; height: 4px; margin-top: -2px; border-radius: 2px; background: linear-gradient(90deg, color-mix(in srgb, var(--c) 45%, transparent), var(--c)); box-shadow: 0 0 14px color-mix(in srgb, var(--c) 50%, transparent); }
@@ -512,59 +539,15 @@ a.lane:hover .lane-name b { color: var(--c); }
 .run em:first-child { left: 0; }
 .run em:last-child { left: 100%; }
 .lanes.in .run { animation: draw 1.1s var(--ease) both; }
-.lanes.in .lane:nth-child(3) .run { animation-delay: .15s; }
-.lanes.in .lane:nth-child(4) .run { animation-delay: .3s; }
+.lanes.in .lane:nth-child(2) .run { animation-delay: .15s; }
+.lanes.in .lane:nth-child(3) .run { animation-delay: .3s; }
 @keyframes draw { from { clip-path: inset(-30px 100% -30px -30px); } to { clip-path: inset(-30px -30px -30px -30px); } }
 .lanes-axis { display: grid; grid-template-columns: 44px 210px 1fr; gap: 1rem; padding-top: .7rem; border-top: 1px solid var(--line); }
 .lanes-axis > span:first-child { grid-column: 1 / 3; }
 .axis { display: grid; grid-template-columns: repeat(10, 1fr); text-align: center; font-family: var(--mono); font-size: .7rem; color: var(--muted); }
 .axis b { font-weight: 400; }
 
-/* sports: cards with a scoreboard on the photo */
-.sport-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
-.sport { display: flex; flex-direction: column; background: var(--bg-2); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; transition: transform .3s var(--ease), border-color .3s; }
-.sport:hover { transform: translateY(-2px); border-color: rgba(var(--accent-rgb), .5); }
-.sport-img { position: relative; aspect-ratio: 4 / 3; overflow: hidden; }
-.sport-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease); }
-.sport:hover .sport-img img { transform: scale(1.03); }
-.board { position: absolute; left: 1rem; bottom: 1rem; font-family: var(--mono); font-size: 1.05rem; font-weight: 500; letter-spacing: .08em; color: #ffcf70; text-shadow: 0 0 10px rgba(255, 207, 112, .65); background: rgba(5, 8, 12, .85); border: 1px solid rgba(255, 207, 112, .35); padding: .35rem .75rem; border-radius: 8px; }
-.board i { font-style: normal; color: rgba(255, 255, 255, .45); margin: 0 .2rem; }
-.sport-body { padding: 1.3rem 1.4rem 1.5rem; display: flex; flex-direction: column; gap: .35rem; }
-.sport-body h3 { font-size: 1.25rem; }
-.sport-body p { color: var(--muted); font-size: .92rem; }
-
-/* water and art: photo beside a ladder of levels */
-.feature { display: grid; grid-template-columns: 1.05fr 1fr; min-height: 360px; margin-bottom: 1.5rem; background: var(--bg-2); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; transition: transform .3s var(--ease), border-color .3s; }
-.feature:hover { transform: translateY(-2px); border-color: rgba(var(--accent-rgb), .5); }
-.feature.flip .feature-img { order: 2; }
-.feature-img { position: relative; overflow: hidden; background: var(--panel); }
-.feature-img > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease); }
-.feature:hover .feature-img > img { transform: scale(1.03); }
-.feature-body { display: flex; flex-direction: column; justify-content: center; padding: 2rem 2.2rem; }
-.feature-body h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 1.15; margin-top: .3rem; letter-spacing: -.01em; }
-.feature-body > p { color: var(--muted); margin-top: .5rem; }
-.ladder { margin-top: 1.5rem; list-style: none; }
-.ladder li { position: relative; padding: .1rem 0 1.15rem 2.7rem; }
-.ladder li:last-child { padding-bottom: 0; }
-.ladder li::before { content: "\f00c"; font-family: "Font Awesome 6 Free"; font-weight: 900; position: absolute; left: 0; top: 0; width: 28px; height: 28px; display: grid; place-items: center; font-size: .72rem; border-radius: 50%; color: var(--accent); background: rgba(var(--accent-rgb), .12); border: 1px solid rgba(var(--accent-rgb), .5); }
-.ladder li:not(:last-child)::after { content: ""; position: absolute; left: 13px; top: 30px; bottom: 2px; width: 2px; background: linear-gradient(to bottom, rgba(var(--accent-rgb), .6), rgba(var(--accent-2-rgb), .3)); }
-.ladder li.top::before { content: "\f005"; color: var(--on-accent); background: linear-gradient(135deg, var(--accent), var(--accent-2)); border-color: transparent; box-shadow: 0 0 0 5px rgba(var(--accent-rgb), .15), 0 0 16px rgba(var(--accent-rgb), .45); }
-.ladder b { display: block; font-weight: 600; line-height: 1.35; }
-.ladder span { display: block; color: var(--muted); font-size: .86rem; margin-top: .1rem; }
-.feature.in .ladder li { animation: rise .5s var(--ease) both; }
-.feature.in .ladder li:nth-child(2) { animation-delay: .1s; } .feature.in .ladder li:nth-child(3) { animation-delay: .2s; }
-.feature.in .ladder li:nth-child(4) { animation-delay: .3s; }
-@keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
-
-/* art: the photo taped to a sketchbook page */
-.sketch .feature-img { display: grid; place-items: center; padding: 2.6rem; background: radial-gradient(rgba(var(--accent-2-rgb), .22) 1px, transparent 1.5px) 0 0 / 18px 18px, var(--panel); }
-.taped { position: relative; margin: 0; width: min(100%, 420px); padding: .7rem .7rem 2.4rem; background: #fbfaf6; box-shadow: 0 18px 40px rgba(0, 0, 0, .35); transform: rotate(-2.5deg); transition: transform .4s var(--ease); }
-.taped::before { content: ""; position: absolute; top: -13px; left: 50%; width: 110px; height: 28px; transform: translateX(-50%) rotate(3deg); background: rgba(255, 230, 150, .7); box-shadow: 0 1px 3px rgba(0, 0, 0, .15); }
-.taped img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-.sketch:hover .taped { transform: rotate(-.5deg) scale(1.02); }
-
 @media (max-width: 960px) {
-  .inst-grid, .sport-grid { grid-template-columns: 1fr 1fr; }
   .trips { --tw: 92px; }
   .trip { gap: 2rem; }
   .tk { grid-template-columns: 1fr; }
@@ -596,18 +579,144 @@ a.lane:hover .lane-name b { color: var(--c); }
   .tk-grid .big, .tk-grid.alt .big { grid-column: 1 / -1; }
   .trip-photos { grid-template-columns: 1fr 1fr; }
   .lightbox-nav { top: auto; bottom: 3vh; translate: none; }
-  .inst-grid, .sport-grid { grid-template-columns: 1fr; }
   .lanes { padding: 1.2rem 1.1rem 1rem; }
-  .lanes-span { display: none; }
   .lane { grid-template-columns: 34px 1fr; gap: .2rem .6rem; padding: .9rem 0 .4rem; }
   .lane-n { font-size: 1.15rem; }
   .track { grid-column: 1 / -1; margin-top: .9rem; }
   .lanes-axis { grid-template-columns: 1fr; }
   .lanes-axis > span:first-child { display: none; }
   .axis { font-size: .6rem; }
-  .feature { grid-template-columns: 1fr; min-height: 0; }
-  .feature-img { aspect-ratio: 16 / 10; }
-  .feature.flip .feature-img { order: 0; }
-  .feature-body { padding: 1.5rem; }
-  .sketch .feature-img { aspect-ratio: auto; padding: 2rem 1.5rem; }
+  .act-chips { margin-top: -.3rem; }
+  .act-bento { grid-template-columns: 1fr; }
+  .act-bento .s2, .act-bento .s3 { grid-column: auto; }
+  .act-teams .lane, .act-teams .lanes-axis { grid-template-columns: 28px 1fr; }
+  .act-teams .track { grid-column: 1 / -1; }
+  .act-teams .lanes-axis { display: none; }
+}
+
+/* activities: a line drawing for every activity, moving on hover (life.html #activities) */
+.m-draw { display: flex; flex-direction: column; }
+.m-svg { width: 100%; height: 76px; margin: 1.1rem 0 .4rem; overflow: visible; }
+.m-svg * { fill: none; stroke: var(--accent); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.m-svg .str { stroke: var(--accent-2); stroke-width: 1.1; }
+.m-draw:hover .str { animation: buzz .09s linear 6; }
+@keyframes buzz { 50% { transform: translateY(.8px); } }
+.m-svg .wk { stroke: var(--accent); fill: transparent; transition: fill .2s; }
+.m-svg .bk { fill: var(--accent); stroke: none; }
+.m-draw:hover .wk { animation: press .5s var(--d) both; }
+@keyframes press { 40% { fill: rgba(var(--accent-rgb), .35); } }
+.m-draw h3 { margin-top: .7rem; }
+.m-draw p { color: var(--prose); font-size: .9rem; margin-top: .4rem; }
+.act-art h3 { font-size: 1.3rem; line-height: 1.2; letter-spacing: normal; margin-top: .7rem; }
+.act-art p { color: var(--prose); font-size: .9rem; margin-top: .4rem; }
+.m-tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: auto; padding-top: 1.1rem; }
+.m-tags .chip { line-height: 1.5; white-space: nowrap; }
+/* the write-ups under the sports chart, one column per sport */
+.m-why { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; margin-top: 1.1rem; padding-top: 1.1rem; border-top: 1px dashed var(--line); }
+.m-why h3 { font-size: 1.1rem; }
+.m-why p { margin-top: .35rem; color: var(--prose); font-size: .88rem; }
+.m-why4 { grid-template-columns: repeat(4, 1fr); }
+.m-why4 h3 { margin-top: 0; }
+
+/* violin and erhu: the same three tags, one per line, so the rows line up across the two cards */
+.m-tall .m-tags { flex-direction: column; align-items: flex-start; }
+
+/* sports: the chart spans the row, tennis is its fourth row, with a ball that rolls across on hover */
+.act-bento .s4 { grid-column: 1 / -1; }
+.m-tennis .ball { position: absolute; top: 50%; left: 5%; width: 22px; height: 22px; transform: translate(-50%, calc(-100% - 7px)); transition: left 1.4s var(--ease), transform 1.4s var(--ease); }
+.m-tennis .ball circle, .m-tennis .ball path { fill: none; stroke: #c084fc; stroke-width: 2.4; vector-effect: non-scaling-stroke; }
+.m-tennis .ball circle { fill: rgba(192, 132, 252, .12); }
+.act-teams:hover .m-tennis .ball { left: 95%; transform: translate(-50%, calc(-100% - 7px)) rotate(720deg); }
+
+/* the sport on each bar: it sits on top of the bar at the start and travels to the end on hover;
+   the years go under the bar so nothing covers them */
+.act-teams .run em { bottom: auto; top: 12px; }
+.act-teams .lanes.in .run { animation-name: draw-tall; }
+/* room above each bar for the shuttlecock's lob, so it stays inside its own row */
+@media (min-width: 641px) { .act-teams .lane { padding-top: calc(1.15rem + 18px); } }
+@keyframes draw-tall { from { clip-path: inset(-64px 100% -30px -30px); } to { clip-path: inset(-64px -60px -30px -60px); } }
+.rider { position: absolute; top: 50%; left: 0; z-index: 1; height: 22px; width: auto; overflow: visible; transform: translate(-50%, calc(-100% - 7px)); transition: left 1.4s var(--ease), transform 1.4s var(--ease); }
+.rider * { fill: none; stroke: var(--c); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.rider-bb circle, .rider-sh .ck { fill: var(--bg-2); }
+/* swimming: the user's picture, coloured by a mask; it starts at the left end of the wave and swims to the right end */
+.rider-sw { width: 120px; height: 31px; background: var(--c); -webkit-mask: url(../content/life/swimmer-line.png) center / contain no-repeat; mask: url(../content/life/swimmer-line.png) center / contain no-repeat; transform: translate(0, -88%); }
+.act-teams:hover .rider-sw { transform: translate(-100%, -88%); animation: bob .35s ease-in-out 4 alternate; }
+@keyframes bob { to { translate: 0 -2px; } }
+.lane-swim .run { height: 12px; margin-top: -6px; background: none; box-shadow: none; }
+.m-wave { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 0 5px color-mix(in srgb, var(--c) 60%, transparent)); }
+.m-wave path { fill: none; stroke: url(#m-swg); stroke-width: 3; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.m-ico.m-swim-img { width: 160px; max-width: 100%; height: 42px; margin-top: 14px; background: var(--c); -webkit-mask: url(../content/life/swimmer-line.png) left center / contain no-repeat; mask: url(../content/life/swimmer-line.png) left center / contain no-repeat; transition: transform .6s var(--ease); }
+.m-why4 > div:hover .m-swim-img { transform: translateX(10px); }
+.act-teams:hover .rider { left: 100%; }
+.act-teams:hover .rider-bb { transform: translate(-50%, calc(-100% - 7px)) rotate(720deg); }
+.rider-sh { transform: translate(-50%, calc(-100% - 7px)) rotate(-90deg); }
+.rider-sh { transition: left 1.4s cubic-bezier(.45, 0, .55, 1); }
+.act-teams:hover .rider-sh { animation: fly 1.4s linear both; }
+@keyframes fly {
+  0% { transform: translate(-50%, calc(-100% - 7px)) rotate(-125deg); }
+  12.5% { transform: translate(-50%, calc(-100% - 18px)) rotate(-116deg); }
+  25% { transform: translate(-50%, calc(-100% - 27px)) rotate(-108deg); }
+  37.5% { transform: translate(-50%, calc(-100% - 31px)) rotate(-99deg); }
+  50% { transform: translate(-50%, calc(-100% - 33px)) rotate(-90deg); }
+  62.5% { transform: translate(-50%, calc(-100% - 31px)) rotate(-81deg); }
+  75% { transform: translate(-50%, calc(-100% - 27px)) rotate(-72deg); }
+  87.5% { transform: translate(-50%, calc(-100% - 18px)) rotate(-64deg); }
+  100% { transform: translate(-50%, calc(-100% - 7px)) rotate(-55deg); }
+}
+
+
+/* sports, water and art drawings */
+.m-ico { display: block; width: auto; height: 56px; margin-bottom: .6rem; overflow: visible; }
+.m-ico * { fill: none; stroke: var(--c); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.m-ico .bb, .m-ico .sh, .m-ico .rk, .m-svg .sail, .m-svg .pdl, .m-ico .wv, .m-svg .wv { transform-box: fill-box; transform-origin: center; transition: transform .6s var(--ease); }
+.m-svg .wv, .m-ico .wv { stroke: var(--accent-2); opacity: .7; }
+.m-why4 > div:hover .bb { transform: translateY(-8px); }
+.m-why4 > div:hover .sh { transform: translateY(-6px) rotate(-14deg); }
+.m-why4 > div:hover .rk { transform: rotate(-14deg); }
+.m-why4 > div:hover .wv, .tile:hover .m-svg .wv { transform: translateX(-10px); }
+.tile:hover .sail { transform: rotate(-6deg); }
+.tile:hover .pdl { transform: rotate(10deg); }
+.m-svg .bow { transform-box: fill-box; transition: transform .8s var(--ease); }
+.m-draw:hover .bow { transform: translateX(-24px); }
+/* erhu: on hover the bow saws back and forth under the strings, and notes float up out of the drum */
+.m-svg .ebow { transform-box: fill-box; }
+.m-draw:hover .ebow { animation: bowing 1.1s ease-in-out infinite alternate; }
+@keyframes bowing { from { transform: translateX(14px); } to { transform: translateX(-34px); } }
+.m-svg .note { opacity: 0; transform-box: fill-box; transform-origin: center; }
+.m-svg .note ellipse { fill: var(--accent-2); stroke: var(--accent-2); }
+.m-svg .note path { stroke: var(--accent-2); stroke-width: 1.3; }
+.m-draw:hover .note { animation: note-up 1.8s ease-out calc(var(--i) * .5s) infinite; }
+@keyframes note-up {
+  0% { opacity: 0; transform: translate(0, 4px) rotate(-8deg); }
+  25% { opacity: 1; }
+  100% { opacity: 0; transform: translate(6px, -26px) rotate(10deg); }
+}
+.m-ico .tb circle { fill: color-mix(in srgb, var(--c) 18%, transparent); }
+.m-ico .tb { transform-box: fill-box; transform-origin: center; transition: transform .6s var(--ease); }
+.m-why4 > div:hover .tb { transform: translate(8px, -4px) rotate(90deg); }
+.act-art .m-svg { height: 76px; margin: 1.1rem 0 .4rem; }
+.act-art .m-svg .pc * { stroke-width: 1.6; stroke-dasharray: none; stroke-dashoffset: 0; animation: none; }
+.act-art .m-svg .pc { transition: transform .6s var(--ease); }
+
+/* violin and erhu stand two rows tall; piano and drawing are wide cards stacked beside them,
+   drawing on the left, words on the right */
+.act-bento .m-tall { grid-row: span 2; }
+.act-bento .m-wide { grid-column: span 2; display: grid; grid-template-columns: minmax(150px, 36%) 1fr; grid-template-rows: auto auto auto 1fr; column-gap: 1.6rem; }
+.act-bento .m-wide > .grp { grid-column: 1 / -1; }
+.act-bento .m-wide > .m-svg { grid-column: 1; grid-row: 2 / span 3; align-self: center; margin: .6rem 0 0; }
+.act-bento .m-wide > h3, .act-bento .m-wide > p, .act-bento .m-wide > .m-tags { grid-column: 2; }
+.act-bento .m-wide > h3 { margin-top: .9rem; }
+.act-art:hover .pc { transform: translate(-6px, 3px); }
+.act-art .m-svg + h3 { margin-top: .7rem; }
+
+@media (max-width: 1000px) {
+  .m-why4 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .rider-sw { width: 90px; height: 23px; }
+  .act-bento .m-tall { grid-row: auto; }
+  .act-bento .m-wide { grid-column: auto; display: flex; flex-direction: column; }
+  .act-bento .m-wide > .m-svg { margin: 1.1rem 0 .4rem; }
+  .act-bento .m-wide > h3 { margin-top: .7rem; }
+  .m-why, .m-why4 { grid-template-columns: 1fr; }
 }
