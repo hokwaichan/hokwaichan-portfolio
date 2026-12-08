@@ -383,6 +383,45 @@ CODE = "fab fa-github"
 PROJECTS += [
     # ---------------- games ----------------
     dict(
+        slug="rune-realm",
+        title="Rune Realm",
+        page_title="Rune Realm",
+        kind="Game · First-person spell-casting",
+        lede="A first-person spell-casting game in the browser. Raiders pour out of the fortress across the river, and you hold the village of Millbrook "
+             "with nine spells, cast by making hand signs at your webcam or by pressing the number keys.",
+        facts=[("When", "Dec 2026"), ("Type", "Personal project"), ("Stack", "Three.js · Rapier · MediaPipe")],
+        actions=[("Play now", PLAY, "https://rune-realm.vercel.app"), ("Code", CODE, "https://github.com/hokwaichan/rune-realm")],
+        hero=shot("images/cover.jpg", "Rune Realm: a Nuclear Blast going off in the village, throwing two houses into the air in pieces"),
+        sections=[
+            ("play", "The game", p(
+                "Waves of raiders come from the fortress across the river, and you defend Millbrook on foot. "
+                "Everything is breakable: buildings come apart piece by piece, people ragdoll, and fire spreads. "
+                "The villagers are breakable too, so you have to mind your aim.")
+                + wide([
+                    ("images/village.jpg", "Rune Realm: the road into Millbrook before the first wave, with the spell bar along the bottom"),
+                    ("images/collapse.jpg", "Rune Realm: a house breaking apart after a fireball, with pieces flying into the sky"),
+                ])),
+            ("spells", "Nine spells, cast by hand", ticks([
+                "Fireball, Chain Lightning, Earth Spikes, Force Push, Water Wave, Tornado and Black Hole, each on its own hand sign: a fist, a finger gun, a claw, an open palm and so on.",
+                "Two ultimates, <b>Nuclear Blast</b> and <b>Void Collapse</b>, need a lot of mana before they start charging. Nuclear Blast is cast with both hands in a triangle.",
+                "Hold a sign to charge a spell and let go to fire it. Signs read the same however your hand is tilted, and a V sign or a thumbs up casts nothing, so you can rest your hand.",
+            ]) + wide([
+                ("images/tornado.jpg", "Rune Realm: a glowing tornado spinning up the village road"),
+                ("images/title.jpg", "Rune Realm title card, The Siege of Millbrook, listing the controls and the nine spells"),
+            ])),
+            ("webcam", "The webcam", p(
+                "The <b>MediaPipe hand landmarker</b> reads your hand signs from the webcam. It all runs in the browser, so no video leaves your computer. "
+                "The webcam is optional: without it, you cast with the number keys 1 to 9.",
+                "The default graphics are tuned to stay smooth on a laptop. Adding <code>?quality=high</code> to the address turns on sharper shadows, "
+                "ambient occlusion, denser grass, 2K textures and more detailed trees.")),
+            ("built", "How it's built", ticks([
+                "<b>three.js</b> for the 3D graphics and <b>Rapier</b> for the physics.",
+                "<b>three-pinata</b> breaks the buildings into pieces, and <b>ez-tree</b> grows the trees. Textures and sky are public-domain (CC0) files from Poly Haven.",
+                "Built with Vite and tested with Vitest. Every push to <code>main</code> redeploys the live site on Vercel.",
+            ])),
+        ],
+    ),
+    dict(
         slug="skyshard-online",
         title="Skyshard Online",
         page_title="Skyshard Online",
@@ -880,6 +919,9 @@ PROJECTS += [
 
 # Cards on projects.html. img is relative to the project's folder; glyph (inner HTML) replaces the image.
 CARDS = {
+    "rune-realm": dict(img="images/cover.jpg", alt="Rune Realm: a Nuclear Blast throwing houses into the air", kind="Spell-casting · 3D · 2026",
+                       text="Defend a village with nine spells cast by hand signs at your webcam. Buildings break apart piece by piece and fire spreads.",
+                       chips=["Three.js", "Rapier", "MediaPipe"]),
     "skyshard-online": dict(img="images/combat.jpg", alt="Skyshard Online: a player in the village on a floating isle", kind="3D action MMORPG · 2026",
                             text="Climb floating sky-isles and beat each floor's guardian, alone or with friends. Realistic Three.js rendering and a Node.js WebSocket server.",
                             chips=["Three.js", "WebGL2", "Node.js", "WebSockets"]),
@@ -976,7 +1018,7 @@ CARDS = {
 CATEGORIES = [
     ("games", "Games", "Games",
      "Browser games, from raw WebGL2 to an online 3D MMORPG. Most are playable right now.",
-     ["skyshard-online", "emberfall", "3d-chess", "mahjong-table", "red-sector", "neon-drift", "archers-quest"]),
+     ["rune-realm", "skyshard-online", "emberfall", "3d-chess", "mahjong-table", "red-sector", "neon-drift", "archers-quest"]),
     ("learning", "Learning apps", "Learning apps",
      "Apps for learning languages and trading, built around spaced repetition and real examples.",
      ["mintmark", "hibi-japanese", "nihongo-nest", "tradeschool"]),

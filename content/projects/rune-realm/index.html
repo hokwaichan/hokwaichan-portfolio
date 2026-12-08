@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rune Realm · Hok Wai Chan</title>
+    <meta name="description" content="A first-person spell-casting game in the browser. Raiders pour out of the fortress across the river, and you hold the village of Millbrook with nine spells, cast by making hand signs at your webcam or by pressing the number keys." />
+    <meta property="og:title" content="Rune Realm · Hok Wai Chan" />
+    <meta property="og:description" content="A first-person spell-casting game in the browser. Raiders pour out of the fortress across the river, and you hold the village of Millbrook with nine spells, cast by making hand signs at your webcam or by pressing the number keys." />
+    <meta property="og:image" content="https://github.com/hokwaichan.png" />
+    <meta name="theme-color" content="#0a0e13" />
+    <link rel="icon" href="https://github.com/hokwaichan.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="../../../styles/main.css" />
+    <script src="../../../js/theme.js"></script>
+  </head>
+  <body data-page="projects">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a href="../../../index.html" class="mark" aria-label="Hok Wai Chan, home">hwc<span>.dev</span></a>
+        <div class="nav-links" id="nav-links">
+          <a href="../../../index.html#experience" data-nav="experience">Experience</a>
+          <a href="../../../projects.html" data-nav="projects">Projects</a>
+          <a href="../../../papers.html" data-nav="papers">Research</a>
+          <a href="../../../life.html" data-nav="life">Life</a>
+          <a href="../../../index.html#contact">Contact</a>
+          <a href="../../../content/resume/Resume.pdf" target="_blank" class="only-mobile">Résumé</a>
+        </div>
+        <div class="nav-end">
+          <a href="../../../content/resume/Resume.pdf" class="btn btn-ghost btn-sm" target="_blank"><i class="fas fa-file-arrow-down"></i> Résumé</a>
+          <button class="theme-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"><i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i></button>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
+        </div>
+      </div>
+    </nav>
+
+    <header class="page-head">
+      <canvas class="net" aria-hidden="true"></canvas>
+      <div class="wrap" data-enter>
+        <a href="../../../projects.html" class="back"><i class="fas fa-arrow-left"></i> All projects</a>
+        <p class="eyebrow">Game · First-person spell-casting</p>
+        <h1>Rune Realm</h1>
+        <p class="lede">A first-person spell-casting game in the browser. Raiders pour out of the fortress across the river, and you hold the village of Millbrook with nine spells, cast by making hand signs at your webcam or by pressing the number keys.</p>
+        <div class="facts"><div><span>When</span><b>Dec 2026</b></div><div><span>Type</span><b>Personal project</b></div><div><span>Stack</span><b>Three.js · Rapier · MediaPipe</b></div></div>
+        <div class="detail-actions"><a class="btn btn-primary" href="https://rune-realm.vercel.app" target="_blank" rel="noopener"><i class="fas fa-play"></i> Play now</a><a class="btn btn-ghost" href="https://github.com/hokwaichan/rune-realm" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a></div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="detail">
+        <div class="wrap">
+          <nav class="toc" aria-label="On this page"><a href="#play">The game</a><a href="#spells">Nine spells, cast by hand</a><a href="#webcam">The webcam</a><a href="#built">How it&#x27;s built</a></nav>
+          <article class="prose">
+          <figure class="shot reveal"><img src="images/cover.jpg" alt="Rune Realm: a Nuclear Blast going off in the village, throwing two houses into the air in pieces" loading="lazy" /></figure>
+          <h2 id="play" class="reveal"><span class="n">01</span>The game</h2>
+          <div class="reveal"><p>Waves of raiders come from the fortress across the river, and you defend Millbrook on foot. Everything is breakable: buildings come apart piece by piece, people ragdoll, and fire spreads. The villagers are breakable too, so you have to mind your aim.</p><div class="shots wide"><figure class="shot reveal"><img src="images/village.jpg" alt="Rune Realm: the road into Millbrook before the first wave, with the spell bar along the bottom" loading="lazy" /></figure><figure class="shot reveal"><img src="images/collapse.jpg" alt="Rune Realm: a house breaking apart after a fireball, with pieces flying into the sky" loading="lazy" /></figure></div></div>
+          <h2 id="spells" class="reveal"><span class="n">02</span>Nine spells, cast by hand</h2>
+          <div class="reveal"><ul class="ticks"><li>Fireball, Chain Lightning, Earth Spikes, Force Push, Water Wave, Tornado and Black Hole, each on its own hand sign: a fist, a finger gun, a claw, an open palm and so on.</li><li>Two ultimates, <b>Nuclear Blast</b> and <b>Void Collapse</b>, need a lot of mana before they start charging. Nuclear Blast is cast with both hands in a triangle.</li><li>Hold a sign to charge a spell and let go to fire it. Signs read the same however your hand is tilted, and a V sign or a thumbs up casts nothing, so you can rest your hand.</li></ul><div class="shots wide"><figure class="shot reveal"><img src="images/tornado.jpg" alt="Rune Realm: a glowing tornado spinning up the village road" loading="lazy" /></figure><figure class="shot reveal"><img src="images/title.jpg" alt="Rune Realm title card, The Siege of Millbrook, listing the controls and the nine spells" loading="lazy" /></figure></div></div>
+          <h2 id="webcam" class="reveal"><span class="n">03</span>The webcam</h2>
+          <div class="reveal"><p>The <b>MediaPipe hand landmarker</b> reads your hand signs from the webcam. It all runs in the browser, so no video leaves your computer. The webcam is optional: without it, you cast with the number keys 1 to 9.</p><p>The default graphics are tuned to stay smooth on a laptop. Adding <code>?quality=high</code> to the address turns on sharper shadows, ambient occlusion, denser grass, 2K textures and more detailed trees.</p></div>
+          <h2 id="built" class="reveal"><span class="n">04</span>How it&#x27;s built</h2>
+          <div class="reveal"><ul class="ticks"><li><b>three.js</b> for the 3D graphics and <b>Rapier</b> for the physics.</li><li><b>three-pinata</b> breaks the buildings into pieces, and <b>ez-tree</b> grows the trees. Textures and sky are public-domain (CC0) files from Poly Haven.</li><li>Built with Vite and tested with Vitest. Every push to <code>main</code> redeploys the live site on Vercel.</li></ul></div>
+          <a class="next" href="../skyshard-online/"><div><span>Next project</span><b>Skyshard Online</b></div><i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> Hok Wai Chan</span><a href="https://github.com/hokwaichan" target="_blank" rel="noopener">github.com/hokwaichan</a></div>
+    </footer>
+
+    <script src="../../../js/main.js"></script>
+  </body>
+</html>
