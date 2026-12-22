@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Squadup · Hok Wai Chan</title>
+    <meta name="description" content="Plan the whole night out with one link. The host offers a few nights and places, friends RSVP and vote, and the same link holds the plan, the chat, the photos and the bill." />
+    <meta property="og:title" content="Squadup · Hok Wai Chan" />
+    <meta property="og:description" content="Plan the whole night out with one link. The host offers a few nights and places, friends RSVP and vote, and the same link holds the plan, the chat, the photos and the bill." />
+    <meta property="og:image" content="https://github.com/hokwaichan.png" />
+    <meta name="theme-color" content="#0a0e13" />
+    <link rel="icon" href="https://github.com/hokwaichan.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="../../../styles/main.css" />
+    <script src="../../../js/theme.js"></script>
+  </head>
+  <body data-page="projects">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a href="../../../index.html" class="mark" aria-label="Hok Wai Chan, home">hwc<span>.dev</span></a>
+        <div class="nav-links" id="nav-links">
+          <a href="../../../index.html#experience" data-nav="experience">Experience</a>
+          <a href="../../../projects.html" data-nav="projects">Projects</a>
+          <a href="../../../papers.html" data-nav="papers">Research</a>
+          <a href="../../../life.html" data-nav="life">Life</a>
+          <a href="../../../index.html#contact">Contact</a>
+          <a href="../../../content/resume/Resume.pdf" target="_blank" class="only-mobile">Résumé</a>
+        </div>
+        <div class="nav-end">
+          <a href="../../../content/resume/Resume.pdf" class="btn btn-ghost btn-sm" target="_blank"><i class="fas fa-file-arrow-down"></i> Résumé</a>
+          <button class="theme-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"><i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i></button>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
+        </div>
+      </div>
+    </nav>
+
+    <header class="page-head">
+      <canvas class="net" aria-hidden="true"></canvas>
+      <div class="wrap" data-enter>
+        <a href="../../../projects.html" class="back"><i class="fas fa-arrow-left"></i> All projects</a>
+        <p class="eyebrow">Web app · Full stack</p>
+        <h1>Squadup</h1>
+        <p class="lede">Plan the whole night out with one link. The host offers a few nights and places, friends RSVP and vote, and the same link holds the plan, the chat, the photos and the bill.</p>
+        <div class="facts"><div><span>When</span><b>Dec 2026</b></div><div><span>Type</span><b>Personal project</b></div><div><span>Stack</span><b>Next.js · Postgres · Tailwind CSS</b></div></div>
+        <div class="detail-actions"><a class="btn btn-primary" href="https://squadup-party.vercel.app" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Visit the app</a><a class="btn btn-ghost" href="https://squadup-party.vercel.app/e/maya-25" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Sample invite</a></div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="detail">
+        <div class="wrap">
+          <nav class="toc" aria-label="On this page"><a href="#host">Hosting a party</a><a href="#guests">Joining from the link</a><a href="#bill">Splitting the bill</a><a href="#built">How it&#x27;s built</a></nav>
+          <article class="prose">
+          <figure class="shot reveal"><img src="images/cover.jpg" alt="Squadup homepage: plan the whole night out with one link, with a route from picking a night to splitting the bill" loading="lazy" /></figure>
+          <h2 id="host" class="reveal"><span class="n">01</span>Hosting a party</h2>
+          <div class="reveal"><p>A host signs in with an email code or Google and creates a party in four steps: its name, up to 5 nights picked on a calendar, up to 4 stops with places to vote on, and the details. A stop can be dinner, drinks, karaoke, bowling or an escape room. Then they share the link, watch the votes, and confirm the night and each place.</p><figure class="shot reveal"><img src="images/host.jpg" alt="Squadup host page: the party as a big ticket, with calendar pages to confirm a night and a guest list printed like a receipt" loading="lazy" /></figure></div>
+          <h2 id="guests" class="reveal"><span class="n">02</span>Joining from the link</h2>
+          <div class="reveal"><p>Guests answer Going, Maybe or Can't make it, with no app or account. After that they vote and get five tabs:</p><ul class="ticks"><li><b>Plan</b>: the night and its stops, the votes, who's coming and what to bring. Once things are confirmed, it adds calendar links and directions.</li><li><b>Chat</b>: messages, photos and places to talk over.</li><li><b>Places</b>: search for places near the party and add them to a vote.</li><li><b>Photos</b>: a shared album of the night.</li><li><b>Bill</b>: receipts, who owes whom, and links to pay each person.</li></ul><div class="shots wide"><figure class="shot reveal"><img src="images/plan.jpg" alt="Squadup plan tab: votes for the night and for dinner, next to the list of who&#x27;s coming" loading="lazy" /></figure><figure class="shot reveal"><img src="images/places.jpg" alt="Squadup places tab: karaoke places in a list and as numbered pins on a map" loading="lazy" /></figure></div><div class="shots phones"><figure class="shot reveal"><img src="images/phone-plan.jpg" alt="Squadup on a phone: voting for a night and a dinner place" loading="lazy" /></figure><figure class="shot reveal"><img src="images/phone-chat.jpg" alt="Squadup on a phone: the group chat, with a karaoke place shared in it" loading="lazy" /></figure><figure class="shot reveal"><img src="images/phone-bill.jpg" alt="Squadup on a phone: the bill, showing who owes you" loading="lazy" /></figure></div></div>
+          <h2 id="bill" class="reveal"><span class="n">03</span>Splitting the bill</h2>
+          <div class="reveal"><p>Anyone in the party can add a receipt for something they paid. It's split evenly between the people who were there, or by item, where each person ticks what they had and tax and tip are shared in proportion. Shares are in whole cents that add up to the exact total.</p><p>The Bill tab works out the fewest payments that settle everyone, with pay buttons for Venmo, PayPal and Cash App.</p><figure class="shot reveal"><img src="images/bill.jpg" alt="Squadup bill tab: what you&#x27;re owed, next to a dinner receipt where each person ticks what they had" loading="lazy" /></figure></div>
+          <h2 id="built" class="reveal"><span class="n">04</span>How it&#x27;s built</h2>
+          <div class="reveal"><ul class="ticks"><li><b>Next.js 16</b>, React 19 and Tailwind CSS 4 on Vercel, with plain <b>Postgres</b> and photo storage on Neon.</li><li>Open pages ask the server for changes every 4 seconds. That costs one tiny query, and the full party is sent only when something changed.</li><li>Guests are recognised by a signed cookie, and only people who RSVP'd can see the guest list, votes, chat, photos and bill.</li><li>Place search uses Foursquare, and maps use MapLibre with OpenFreeMap.</li><li>16 languages, and light or dark mode to match the device.</li></ul></div>
+          <a class="next" href="../slowly-tech/"><div><span>Next project</span><b>Slowly Tech</b></div><i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> Hok Wai Chan</span><a href="https://github.com/hokwaichan" target="_blank" rel="noopener">github.com/hokwaichan</a></div>
+    </footer>
+
+    <script src="../../../js/main.js"></script>
+  </body>
+</html>
