@@ -760,6 +760,52 @@ PROJECTS += [
     ),
     # ---------------- websites & web apps ----------------
     dict(
+        slug="squadup",
+        title="Squadup",
+        page_title="Squadup",
+        kind="Web app · Full stack",
+        lede="Plan the whole night out with one link. The host offers a few nights and places, friends RSVP and vote, "
+             "and the same link holds the plan, the chat, the photos and the bill.",
+        facts=[("When", "Dec 2026"), ("Type", "Personal project"), ("Stack", "Next.js · Postgres · Tailwind CSS")],
+        actions=[("Visit the app", VISIT, "https://squadup-party.vercel.app"), ("Sample invite", VISIT, "https://squadup-party.vercel.app/e/maya-25")],
+        hero=shot("images/cover.jpg", "Squadup homepage: plan the whole night out with one link, with a route from picking a night to splitting the bill"),
+        sections=[
+            ("host", "Hosting a party", p(
+                "A host signs in with an email code or Google and creates a party in four steps: its name, up to 5 nights picked on a calendar, "
+                "up to 4 stops with places to vote on, and the details. A stop can be dinner, drinks, karaoke, bowling or an escape room. "
+                "Then they share the link, watch the votes, and confirm the night and each place.")
+                + shot("images/host.jpg", "Squadup host page: the party as a big ticket, with calendar pages to confirm a night and a guest list printed like a receipt")),
+            ("guests", "Joining from the link", p(
+                "Guests answer Going, Maybe or Can't make it, with no app or account. After that they vote and get five tabs:")
+                + ticks([
+                    "<b>Plan</b>: the night and its stops, the votes, who's coming and what to bring. Once things are confirmed, it adds calendar links and directions.",
+                    "<b>Chat</b>: messages, photos and places to talk over.",
+                    "<b>Places</b>: search for places near the party and add them to a vote.",
+                    "<b>Photos</b>: a shared album of the night.",
+                    "<b>Bill</b>: receipts, who owes whom, and links to pay each person.",
+                ]) + wide([
+                    ("images/plan.jpg", "Squadup plan tab: votes for the night and for dinner, next to the list of who's coming"),
+                    ("images/places.jpg", "Squadup places tab: karaoke places in a list and as numbered pins on a map"),
+                ]) + phones([
+                    ("images/phone-plan.jpg", "Squadup on a phone: voting for a night and a dinner place"),
+                    ("images/phone-chat.jpg", "Squadup on a phone: the group chat, with a karaoke place shared in it"),
+                    ("images/phone-bill.jpg", "Squadup on a phone: the bill, showing who owes you"),
+                ])),
+            ("bill", "Splitting the bill", p(
+                "Anyone in the party can add a receipt for something they paid. It's split evenly between the people who were there, or by item, "
+                "where each person ticks what they had and tax and tip are shared in proportion. Shares are in whole cents that add up to the exact total.",
+                "The Bill tab works out the fewest payments that settle everyone, with pay buttons for Venmo, PayPal and Cash App.")
+                + shot("images/bill.jpg", "Squadup bill tab: what you're owed, next to a dinner receipt where each person ticks what they had")),
+            ("built", "How it's built", ticks([
+                "<b>Next.js 16</b>, React 19 and Tailwind CSS 4 on Vercel, with plain <b>Postgres</b> and photo storage on Neon.",
+                "Open pages ask the server for changes every 4 seconds. That costs one tiny query, and the full party is sent only when something changed.",
+                "Guests are recognised by a signed cookie, and only people who RSVP'd can see the guest list, votes, chat, photos and bill.",
+                "Place search uses Foursquare, and maps use MapLibre with OpenFreeMap.",
+                "16 languages, and light or dark mode to match the device.",
+            ])),
+        ],
+    ),
+    dict(
         slug="slowly-tech",
         title="Slowly Tech",
         page_title="Slowly Tech",
@@ -955,6 +1001,9 @@ CARDS = {
     "tradeschool": dict(img="images/charts.jpg", alt="TradeSchool candlestick chart with indicators", kind="Trading · 2026",
                         text="86 lessons, real charts and paper trading with simulated money, all in the browser, in English and 繁體中文.",
                         chips=["React", "TypeScript", "Charts"]),
+    "squadup": dict(img="images/thumb.jpg", alt="Squadup host page: a birthday dinner as a big ticket, above calendar pages with votes", kind="Full stack · 2026",
+                    text="Plan a night out from one link: friends RSVP, vote on the night and places, chat, share photos and split the bill. In 16 languages.",
+                    chips=["Next.js", "Postgres", "Tailwind"]),
     "slowly-tech": dict(img="images/cover.jpg", alt="Slowly Tech homepage", kind="Small business · 2026",
                         text="In-home tech help for seniors on Oʻahu, in three languages. A static site with a private admin dashboard on Neon Postgres.",
                         chips=["HTML", "Vercel", "Neon"]),
@@ -1023,8 +1072,8 @@ CATEGORIES = [
      "Apps for learning languages and trading, built around spaced repetition and real examples.",
      ["mintmark", "hibi-japanese", "nihongo-nest", "tradeschool"]),
     ("web", "Websites & web apps", "Websites & web apps",
-     "Sites and full-stack apps for a small business, churches, volunteers and campus life.",
-     ["slowly-tech", "gather-church", "inspiralor", "voluntree", "manoa-trade-your-stuff", "national-science-foundation-geopaths-impact"]),
+     "Sites and full-stack apps for nights out, a small business, churches, volunteers and campus life.",
+     ["squadup", "slowly-tech", "gather-church", "inspiralor", "voluntree", "manoa-trade-your-stuff", "national-science-foundation-geopaths-impact"]),
     ("tools", "Tools", "Tools",
      "Small utilities I built for myself and kept using.",
      ["relay", "pc-remote", "pocket-budget"]),
